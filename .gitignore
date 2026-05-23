@@ -22,11 +22,15 @@ data/cache/
 reports/package_staging/
 *.zip
 
+# Local writing and submission folders excluded from GitHub.
+docs/
+manuscript/
+FINAL_SUBMISSION_MLWA/
+JOURNAL_ALTERNATIVES_NO_APC_OPTIONS/
+
 # Operational duplicate submission folder.
-# The clean handoff package is kept in FINAL_SUBMISSION_MLWA/.
 submission/
 
 # Office lock files
 ~$*.docx
 ~$*.xlsx
-
