@@ -1,0 +1,133 @@
+{
+  "required_files": [
+    {
+      "path": "submission\\MLWA_PM25_submission_manuscript.md",
+      "exists": true,
+      "bytes": 66122
+    },
+    {
+      "path": "submission\\MLWA_PM25_submission_manuscript.docx",
+      "exists": true,
+      "bytes": 767053
+    },
+    {
+      "path": "submission\\MLWA_PM25_submission_manuscript_formatted.docx",
+      "exists": true,
+      "bytes": 767053
+    },
+    {
+      "path": "submission\\MLWA_PM25_reproducibility_supplement.md",
+      "exists": true,
+      "bytes": 5106
+    },
+    {
+      "path": "submission\\MLWA_PM25_reproducibility_supplement.docx",
+      "exists": true,
+      "bytes": 38655
+    },
+    {
+      "path": "submission\\cover_letter_mlwa.md",
+      "exists": true,
+      "bytes": 2278
+    },
+    {
+      "path": "submission\\cover_letter_mlwa.docx",
+      "exists": true,
+      "bytes": 37790
+    },
+    {
+      "path": "submission\\highlights_mlwa.md",
+      "exists": true,
+      "bytes": 388
+    },
+    {
+      "path": "submission\\highlights_mlwa.docx",
+      "exists": true,
+      "bytes": 10878
+    },
+    {
+      "path": "submission\\title_page_mlwa.md",
+      "exists": true,
+      "bytes": 686
+    },
+    {
+      "path": "submission\\title_page_mlwa.docx",
+      "exists": true,
+      "bytes": 37038
+    },
+    {
+      "path": "submission\\author_biography_mlwa.md",
+      "exists": true,
+      "bytes": 828
+    },
+    {
+      "path": "submission\\author_biography_mlwa.docx",
+      "exists": true,
+      "bytes": 37106
+    },
+    {
+      "path": "submission\\submission_declarations_mlwa.md",
+      "exists": true,
+      "bytes": 1578
+    },
+    {
+      "path": "submission\\submission_declarations_mlwa.docx",
+      "exists": true,
+      "bytes": 37423
+    },
+    {
+      "path": "submission\\graphical_abstract_mlwa.png",
+      "exists": true,
+      "bytes": 134945
+    },
+    {
+      "path": "submission\\graphical_abstract_mlwa.tiff",
+      "exists": true,
+      "bytes": 3513102
+    },
+    {
+      "path": "submission\\graphical_abstract_mlwa.pdf",
+      "exists": true,
+      "bytes": 30148
+    },
+    {
+      "path": "submission\\submission_checklist.md",
+      "exists": true,
+      "bytes": 2480
+    },
+    {
+      "path": "submission\\README_submission_package.md",
+      "exists": true,
+      "bytes": 2862
+    },
+    {
+      "path": "submission\\stage4_5_final_integrity_report.md",
+      "exists": true,
+      "bytes": 4943
+    },
+    {
+      "path": "submission\\integrated_submission_package_audit.md",
+      "exists": true,
+      "bytes": 981
+    },
+    {
+      "path": "submission\\submission_package_manifest.json",
+      "exists": true,
+      "bytes": 4501
+    },
+    {
+      "path": "submission\\MLWA_PM25_submission_package.zip",
+      "exists": true,
+      "bytes": 2720083
+    }
+  ],
+  "inline_table_count": 12,
+  "inline_figure_count": 6,
+  "docx_media_count": 6,
+  "docx_table_count": 12,
+  "raw_pipeline_label_count": 0,
+  "upload_internal_marker_count": 0,
+  "api_key_exposure_count": 0,
+  "required_zip_entries_missing": [],
+  "package_zip_exists": true
+}

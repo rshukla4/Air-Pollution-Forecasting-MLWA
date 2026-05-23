@@ -1,0 +1,13 @@
+horizon_hours,model,folds,mae,rmse,mae_skill_vs_persistence
+6,persistence,30,2.959,6.155,0.0
+6,source_only_hgb_full_spatial,30,2.741,5.426,0.074
+6,source_only_hgb_no_absolute_spatial,30,2.733,5.425,0.076
+6,source_plus_target_unweighted_hgb,30,2.633,5.301,0.11
+24,persistence,30,3.887,7.367,0.0
+24,source_only_hgb_full_spatial,30,3.519,6.427,0.095
+24,source_only_hgb_no_absolute_spatial,30,3.54,6.457,0.089
+24,source_plus_target_unweighted_hgb,30,3.471,6.385,0.107
+48,persistence,30,4.615,8.43,0.0
+48,source_only_hgb_full_spatial,30,4.016,6.894,0.13
+48,source_only_hgb_no_absolute_spatial,30,3.96,6.863,0.142
+48,source_plus_target_unweighted_hgb,30,3.877,6.753,0.16

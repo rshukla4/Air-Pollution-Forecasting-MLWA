@@ -1,0 +1,5 @@
+horizon_hours,best_model,test_rows,best_mae,best_rmse,best_r2,best_mae_skill_vs_persistence,persistence_mae
+1,random_forest,114036,1.121,2.816,0.836,0.027,1.152
+6,hist_gradient_boosting,113541,2.577,5.221,0.461,0.129,2.959
+24,hist_gradient_boosting,112486,3.392,6.335,0.219,0.127,3.887
+48,hist_gradient_boosting,111177,3.795,6.717,0.118,0.178,4.615

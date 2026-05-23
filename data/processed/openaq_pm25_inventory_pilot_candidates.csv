@@ -1,0 +1,3 @@
+first_datetime_sampled,last_datetime_sampled,lat,location,location_id,lon,max_value_sampled,metadata_source,min_value_sampled,parameters_seen,s3_location_prefix,sampled_files,sensor_ids_seen,target_months_seen,target_parameter,target_rows_invalid,target_rows_observed,target_rows_valid,target_years_seen,unique_utc_hours_sampled,units
+2024-01-01T01:00:00+05:30,2024-01-04T00:00:00+05:30,28.63576,New Delhi-8118,8118,77.22445,304.0,s3_rows,145.0,pm25,records/csv.gz/locationid=8118/,3,23534,2024-01,pm25,0,69,69,2024,69,ug/m3
+2024-01-01T01:00:00-05:00,2024-01-03T23:00:00-05:00,46.682299,Presque Isle Riversi-1000,1000,-68.016195,14.7,s3_rows,1.4,pm10;pm25,records/csv.gz/locationid=1000/,3,1802;1803,2024-01,pm25,0,69,69,2024,69,ug/m3

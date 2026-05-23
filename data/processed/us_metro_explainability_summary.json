@@ -1,0 +1,198 @@
+{
+  "summary_by_horizon": [
+    {
+      "horizon_hours": 1,
+      "metros": 30,
+      "median_best_skill_vs_persistence": 0.0,
+      "mean_best_skill_vs_persistence": 0.018599266600498498,
+      "negative_skill_metros": 0,
+      "adaptation_improved_source_metros": 26,
+      "median_adaptation_delta_mae_vs_source": 0.030764911538856354,
+      "most_common_best_model": "persistence"
+    },
+    {
+      "horizon_hours": 6,
+      "metros": 30,
+      "median_best_skill_vs_persistence": 0.1104862190057984,
+      "mean_best_skill_vs_persistence": 0.11454951099597667,
+      "negative_skill_metros": 0,
+      "adaptation_improved_source_metros": 30,
+      "median_adaptation_delta_mae_vs_source": 0.06520275413405074,
+      "most_common_best_model": "source_plus_target_2025_6m_hist_gradient_boosting"
+    },
+    {
+      "horizon_hours": 24,
+      "metros": 30,
+      "median_best_skill_vs_persistence": 0.1370726374490438,
+      "mean_best_skill_vs_persistence": 0.12961688786107298,
+      "negative_skill_metros": 0,
+      "adaptation_improved_source_metros": 27,
+      "median_adaptation_delta_mae_vs_source": 0.061763627598860005,
+      "most_common_best_model": "source_plus_target_2025_6m_hist_gradient_boosting"
+    },
+    {
+      "horizon_hours": 48,
+      "metros": 30,
+      "median_best_skill_vs_persistence": 0.18753208880304206,
+      "mean_best_skill_vs_persistence": 0.18286013230465858,
+      "negative_skill_metros": 0,
+      "adaptation_improved_source_metros": 26,
+      "median_adaptation_delta_mae_vs_source": 0.10477223740368125,
+      "most_common_best_model": "source_plus_target_2025_3m_hist_gradient_boosting"
+    }
+  ],
+  "feature_group_importance": [
+    {
+      "horizon_hours": 1,
+      "feature_group": "pm25_history",
+      "importance": 0.9657882640084418
+    },
+    {
+      "horizon_hours": 1,
+      "feature_group": "weather",
+      "importance": 0.0196227992481773
+    },
+    {
+      "horizon_hours": 1,
+      "feature_group": "calendar",
+      "importance": 0.0094035847063529
+    },
+    {
+      "horizon_hours": 1,
+      "feature_group": "station_context",
+      "importance": 0.0051853520370268
+    },
+    {
+      "horizon_hours": 6,
+      "feature_group": "pm25_history",
+      "importance": 0.7369546578645159
+    },
+    {
+      "horizon_hours": 6,
+      "feature_group": "weather",
+      "importance": 0.14325329754808971
+    },
+    {
+      "horizon_hours": 6,
+      "feature_group": "calendar",
+      "importance": 0.0837910486213186
+    },
+    {
+      "horizon_hours": 6,
+      "feature_group": "station_context",
+      "importance": 0.0360009959660743
+    },
+    {
+      "horizon_hours": 24,
+      "feature_group": "pm25_history",
+      "importance": 0.5652032007742843
+    },
+    {
+      "horizon_hours": 24,
+      "feature_group": "weather",
+      "importance": 0.196670087147663
+    },
+    {
+      "horizon_hours": 24,
+      "feature_group": "calendar",
+      "importance": 0.1714852488746684
+    },
+    {
+      "horizon_hours": 24,
+      "feature_group": "station_context",
+      "importance": 0.0666414632033827
+    },
+    {
+      "horizon_hours": 48,
+      "feature_group": "pm25_history",
+      "importance": 0.4469592955488846
+    },
+    {
+      "horizon_hours": 48,
+      "feature_group": "calendar",
+      "importance": 0.22218458048607548
+    },
+    {
+      "horizon_hours": 48,
+      "feature_group": "weather",
+      "importance": 0.2187256561838714
+    },
+    {
+      "horizon_hours": 48,
+      "feature_group": "station_context",
+      "importance": 0.1121304677811671
+    }
+  ],
+  "strongest_descriptor_correlations": [
+    {
+      "horizon_hours": 1,
+      "descriptor": "max_value_sampled",
+      "corr_with_best_skill": 0.656835753764089,
+      "corr_with_adaptation_gain": -0.2826282376007096,
+      "n": 30
+    },
+    {
+      "horizon_hours": 1,
+      "descriptor": "pm25_mean",
+      "corr_with_best_skill": 0.6387244737889763,
+      "corr_with_adaptation_gain": -0.27839660914175496,
+      "n": 30
+    },
+    {
+      "horizon_hours": 6,
+      "descriptor": "pm25_mean",
+      "corr_with_best_skill": 0.6109504277668774,
+      "corr_with_adaptation_gain": 0.16751946607341492,
+      "n": 30
+    },
+    {
+      "horizon_hours": 1,
+      "descriptor": "rh_mean",
+      "corr_with_best_skill": -0.6068486210327778,
+      "corr_with_adaptation_gain": 0.1908687152275872,
+      "n": 30
+    },
+    {
+      "horizon_hours": 6,
+      "descriptor": "moderate_event_rate",
+      "corr_with_best_skill": 0.6051636477588852,
+      "corr_with_adaptation_gain": 0.13281423804226916,
+      "n": 30
+    },
+    {
+      "horizon_hours": 6,
+      "descriptor": "rh_mean",
+      "corr_with_best_skill": -0.60382823698781,
+      "corr_with_adaptation_gain": -0.2992213570634038,
+      "n": 30
+    },
+    {
+      "horizon_hours": 1,
+      "descriptor": "moderate_event_rate",
+      "corr_with_best_skill": 0.5742483170775748,
+      "corr_with_adaptation_gain": -0.16681524819773955,
+      "n": 30
+    },
+    {
+      "horizon_hours": 6,
+      "descriptor": "pm25_p95",
+      "corr_with_best_skill": 0.567835312675754,
+      "corr_with_adaptation_gain": 0.3791300501822846,
+      "n": 30
+    },
+    {
+      "horizon_hours": 48,
+      "descriptor": "rh_mean",
+      "corr_with_best_skill": 0.5428857526084356,
+      "corr_with_adaptation_gain": -0.24565716790668454,
+      "n": 30
+    },
+    {
+      "horizon_hours": 1,
+      "descriptor": "pm25_p95",
+      "corr_with_best_skill": 0.5261308396079428,
+      "corr_with_adaptation_gain": 0.01091436120163789,
+      "n": 30
+    }
+  ]
+}

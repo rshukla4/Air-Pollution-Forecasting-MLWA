@@ -1,0 +1,4 @@
+model,horizon_hours,split,regime,n,folds,mae,rmse,smape,r2,location_id,mae_skill_vs_persistence
+source_only_hgb_no_absolute_spatial,6,test,all,113541,30,2.733018039602091,5.424779262194608,35.44216041233543,0.3794036358274417,,
+source_only_lstm_sequence,6,test,all,113541,30,4.131630759548252,7.136878077348517,53.13366861105944,-0.08734719642105762,,
+source_plus_target_event_weighted_hgb,6,test,all,113541,30,3.112272139919368,5.721516180106663,38.8163291205291,0.2533143840354747,,

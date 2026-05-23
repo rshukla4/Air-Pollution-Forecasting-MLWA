@@ -1,0 +1,26 @@
+{
+  "inputs": [
+    "data/processed/us_metro_pm25_weather_2024.csv",
+    "data/processed/us_metro_pm25_weather_2025.csv"
+  ],
+  "roster": "data/processed/us_metro_roster_2024_2025.csv",
+  "horizons": [
+    1,
+    6,
+    24,
+    48
+  ],
+  "windows": {
+    "target_2025_3m": "2025-04-01T00:00:00Z",
+    "target_2025_6m": "2025-07-01T00:00:00Z"
+  },
+  "model": "hist_gradient_boosting",
+  "train_end": "2025-01-01T00:00:00Z",
+  "test_start": "2025-07-01T00:00:00Z",
+  "outputs": [
+    "data/processed/us_metro_local_only_fold_metrics.csv",
+    "data/processed/us_metro_local_only_aggregate_metrics.csv",
+    "data/processed/us_metro_local_transfer_comparison.csv"
+  ],
+  "interpretation": "Local-only controls train HGB only on held-out target-metro 2025 adaptation-window rows and test on the same held-out metro in July-December 2025."
+}

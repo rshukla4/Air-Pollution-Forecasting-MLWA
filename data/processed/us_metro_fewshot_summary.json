@@ -1,0 +1,58 @@
+{
+  "inputs": [
+    "data/processed/us_metro_pm25_weather_2024.csv",
+    "data/processed/us_metro_pm25_weather_2025.csv"
+  ],
+  "roster": "data/processed/us_metro_roster_2024_2025.csv",
+  "horizons": [
+    1,
+    6,
+    24,
+    48
+  ],
+  "model": "hist_gradient_boosting",
+  "train_end": "2025-01-01T00:00:00Z",
+  "test_start": "2025-07-01T00:00:00Z",
+  "windows": {
+    "target_2025_1w": "2025-01-08T00:00:00Z",
+    "target_2025_1m": "2025-02-01T00:00:00Z",
+    "target_2025_3m": "2025-04-01T00:00:00Z",
+    "target_2025_6m": "2025-07-01T00:00:00Z"
+  },
+  "folds": 30,
+  "rows": 840,
+  "feature_columns": [
+    "location_id",
+    "lat",
+    "lon",
+    "hour_sin",
+    "hour_cos",
+    "dow_sin",
+    "dow_cos",
+    "month_sin",
+    "month_cos",
+    "is_weekend",
+    "dayofyear",
+    "T2M",
+    "RH2M",
+    "WS2M",
+    "WD2M",
+    "PRECTOTCORR",
+    "PS",
+    "pm25_lag_0h",
+    "pm25_lag_1h",
+    "pm25_lag_2h",
+    "pm25_lag_3h",
+    "pm25_lag_6h",
+    "pm25_lag_12h",
+    "pm25_lag_24h",
+    "pm25_lag_48h",
+    "pm25_roll_mean_3h",
+    "pm25_roll_std_3h",
+    "pm25_roll_mean_6h",
+    "pm25_roll_std_6h",
+    "pm25_roll_mean_24h",
+    "pm25_roll_std_24h"
+  ],
+  "interpretation": "Few-shot models retrain HGB on source-metro 2024 rows plus target-metro 2025 adaptation-window rows, then test on target-metro July-December 2025 rows."
+}

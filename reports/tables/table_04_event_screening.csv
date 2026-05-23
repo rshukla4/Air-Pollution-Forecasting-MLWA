@@ -1,0 +1,9 @@
+horizon_hours,threshold_pm25_ug_m3,best_model_by_auprc,n,positives,prevalence,auroc,auprc,precision_at_pm25_threshold,recall_at_pm25_threshold,recall_at_fpr_10
+1,12.0,source_plus_best_fewshot_hist_gradient_boosting,114036,17669,0.155,0.971,0.888,0.843,0.798,0.934
+1,35.0,persistence,114036,1075,0.009,0.99,0.834,0.813,0.813,0.974
+6,12.0,source_plus_best_fewshot_hist_gradient_boosting,113541,17578,0.155,0.889,0.646,0.675,0.493,0.668
+6,35.0,source_plus_best_fewshot_hist_gradient_boosting,113541,1077,0.009,0.919,0.37,0.675,0.077,0.795
+24,12.0,persistence,112486,17229,0.153,0.779,0.423,0.436,0.439,0.432
+24,35.0,persistence,112486,1014,0.009,0.827,0.159,0.255,0.267,0.595
+48,12.0,source_plus_best_fewshot_hist_gradient_boosting,111177,16907,0.152,0.719,0.297,0.379,0.142,0.289
+48,35.0,persistence,111177,1002,0.009,0.722,0.075,0.165,0.174,0.375

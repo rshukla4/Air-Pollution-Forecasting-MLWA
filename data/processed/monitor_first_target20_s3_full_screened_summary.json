@@ -1,0 +1,60 @@
+{
+  "input_rows": 57,
+  "expected_hours_2024_2025": 17544,
+  "status_counts": {
+    "coverage_pass_metadata_needed": 32,
+    "coverage_fail": 13,
+    "conditional_coverage_metadata_needed": 10,
+    "outlier_review": 2
+  },
+  "coverage_pass_location_ids": [
+    216,
+    157,
+    220,
+    221,
+    73,
+    26,
+    45,
+    54,
+    72,
+    65,
+    25,
+    68,
+    27,
+    155,
+    210,
+    69,
+    218,
+    223,
+    191,
+    213,
+    186,
+    164,
+    226,
+    219,
+    187,
+    173,
+    217,
+    212,
+    222,
+    152,
+    148,
+    135
+  ],
+  "conditional_location_ids": [
+    93,
+    71,
+    55,
+    41,
+    153,
+    47,
+    159,
+    154,
+    146,
+    141
+  ],
+  "outlier_review_location_ids": [
+    17,
+    50
+  ]
+}

@@ -1,0 +1,31 @@
+urban_area_rank,urban_area_name,urban_area_population_2020,selected_roster_monitor_count,eligible_candidate_monitor_count,selected_location_ids,eligible_candidate_location_ids,interpretation
+1,"New York--Jersey City--Newark, NY--NJ Urban Area",19426449,1,1,384,384,selected
+2,"Los Angeles--Long Beach--Anaheim, CA Urban Area",12237376,0,0,,,not_in_eligible_candidate_pool
+3,"Chicago, IL--IN Urban Area",8671746,0,1,,218,eligible_not_selected
+4,"Miami--Fort Lauderdale, FL Urban Area",6077522,1,1,334,334,selected
+5,"Houston, TX Urban Area",5853575,0,4,,191;186;164;187,eligible_not_selected
+6,"Dallas--Fort Worth--Arlington, TX Urban Area",5732354,0,0,,,not_in_eligible_candidate_pool
+7,"Philadelphia, PA--NJ--DE--MD Urban Area",5696125,0,0,,,not_in_eligible_candidate_pool
+8,"Washington--Arlington, DC--VA--MD Urban Area",5174759,0,0,,,not_in_eligible_candidate_pool
+9,"Atlanta, GA Urban Area",4999259,0,0,,,not_in_eligible_candidate_pool
+10,"Boston, MA--NH Urban Area",4382009,0,0,,,not_in_eligible_candidate_pool
+11,"Phoenix--Mesa--Scottsdale, AZ Urban Area",3976313,1,8,605,605;550;541;526;514;442;410;564,selected
+12,"Detroit, MI Urban Area",3776890,0,0,,,not_in_eligible_candidate_pool
+13,"Seattle--Tacoma, WA Urban Area",3544011,0,0,,,not_in_eligible_candidate_pool
+14,"San Francisco--Oakland, CA Urban Area",3515933,0,0,,,not_in_eligible_candidate_pool
+15,"San Diego, CA Urban Area",3070300,0,0,,,not_in_eligible_candidate_pool
+16,"Minneapolis--St. Paul, MN Urban Area",2914866,0,0,,,not_in_eligible_candidate_pool
+17,"Tampa--St. Petersburg, FL Urban Area",2783045,0,0,,,not_in_eligible_candidate_pool
+18,"Denver--Aurora, CO Urban Area",2686147,0,0,,,not_in_eligible_candidate_pool
+19,"Riverside--San Bernardino, CA Urban Area",2276703,0,0,,,not_in_eligible_candidate_pool
+20,"Baltimore, MD Urban Area",2212038,0,0,,,not_in_eligible_candidate_pool
+21,"Las Vegas--Henderson--Paradise, NV Urban Area",2196623,1,1,344,344,selected
+22,"St. Louis, MO--IL Urban Area",2156323,0,0,,,not_in_eligible_candidate_pool
+23,"Portland, OR--WA Urban Area",2104238,0,0,,,not_in_eligible_candidate_pool
+24,"San Antonio, TX Urban Area",1992689,0,0,,,not_in_eligible_candidate_pool
+25,"Sacramento, CA Urban Area",1946618,0,0,,,not_in_eligible_candidate_pool
+26,"Orlando, FL Urban Area",1853896,0,0,,,not_in_eligible_candidate_pool
+27,"San Juan, PR Urban Area",1844410,0,0,,,not_in_eligible_candidate_pool
+28,"San Jose, CA Urban Area",1837446,0,0,,,not_in_eligible_candidate_pool
+29,"Austin, TX Urban Area",1809888,0,0,,,not_in_eligible_candidate_pool
+30,"Pittsburgh, PA Urban Area",1745039,0,0,,,not_in_eligible_candidate_pool

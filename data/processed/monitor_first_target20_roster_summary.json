@@ -1,0 +1,41 @@
+{
+  "target": 20,
+  "available_benchmark_candidates": 32,
+  "selected_count": 20,
+  "selected_location_ids": [
+    216,
+    157,
+    220,
+    221,
+    73,
+    26,
+    45,
+    54,
+    72,
+    65,
+    25,
+    68,
+    27,
+    155,
+    210,
+    69,
+    218,
+    223,
+    191,
+    213
+  ],
+  "country_counts": {
+    "CL": 11,
+    "US": 7,
+    "GB": 2
+  },
+  "provider_counts": {
+    "Chile - SINCA": 11,
+    "AirNow": 7,
+    "London Air Quality Network": 1,
+    "EEA": 1
+  },
+  "coverage_min_pct": 92.82,
+  "coverage_median_pct": 95.495,
+  "coverage_max_pct": 98.92
+}

@@ -1,0 +1,6281 @@
+{
+  "472": {
+    "meta": {
+      "name": "openaq-api",
+      "website": "/",
+      "page": 1,
+      "limit": 100,
+      "found": 1
+    },
+    "results": [
+      {
+        "id": 472,
+        "name": "Portsmouth",
+        "locality": "Boston-Cambridge-Quincy",
+        "timezone": "America/New_York",
+        "country": {
+          "id": 155,
+          "code": "US",
+          "name": "United States"
+        },
+        "owner": {
+          "id": 4,
+          "name": "Unknown Governmental Organization"
+        },
+        "provider": {
+          "id": 119,
+          "name": "AirNow"
+        },
+        "isMobile": false,
+        "isMonitor": true,
+        "instruments": [
+          {
+            "id": 2,
+            "name": "Government Monitor"
+          }
+        ],
+        "sensors": [
+          {
+            "id": 1917,
+            "name": "o3 ppm",
+            "parameter": {
+              "id": 10,
+              "name": "o3",
+              "units": "ppm",
+              "displayName": "O\u2083"
+            }
+          },
+          {
+            "id": 816,
+            "name": "pm10 \u00b5g/m\u00b3",
+            "parameter": {
+              "id": 1,
+              "name": "pm10",
+              "units": "\u00b5g/m\u00b3",
+              "displayName": "PM10"
+            }
+          },
+          {
+            "id": 814,
+            "name": "pm25 \u00b5g/m\u00b3",
+            "parameter": {
+              "id": 2,
+              "name": "pm25",
+              "units": "\u00b5g/m\u00b3",
+              "displayName": "PM2.5"
+            }
+          },
+          {
+            "id": 1918,
+            "name": "so2 ppm",
+            "parameter": {
+              "id": 9,
+              "name": "so2",
+              "units": "ppm",
+              "displayName": "SO\u2082"
+            }
+          }
+        ],
+        "coordinates": {
+          "latitude": 43.075371,
+          "longitude": -70.748017
+        },
+        "licenses": [
+          {
+            "id": 33,
+            "name": "US Public Domain",
+            "attribution": {
+              "name": "Unknown Governmental Organization",
+              "url": null
+            },
+            "dateFrom": "2016-01-30",
+            "dateTo": null
+          }
+        ],
+        "bounds": [
+          -70.748017,
+          43.075371,
+          -70.748017,
+          43.075371
+        ],
+        "distance": null,
+        "datetimeFirst": {
+          "utc": "2016-03-06T20:00:00Z",
+          "local": "2016-03-06T15:00:00-05:00"
+        },
+        "datetimeLast": {
+          "utc": "2026-05-19T17:00:00Z",
+          "local": "2026-05-19T13:00:00-04:00"
+        }
+      }
+    ]
+  },
+  "216": {
+    "meta": {
+      "name": "openaq-api",
+      "website": "/",
+      "page": 1,
+      "limit": 100,
+      "found": 1
+    },
+    "results": [
+      {
+        "id": 216,
+        "name": "South Bend-Shields D",
+        "locality": "South Bend-Mishawaka",
+        "timezone": "America/Indiana/Indianapolis",
+        "country": {
+          "id": 155,
+          "code": "US",
+          "name": "United States"
+        },
+        "owner": {
+          "id": 4,
+          "name": "Unknown Governmental Organization"
+        },
+        "provider": {
+          "id": 119,
+          "name": "AirNow"
+        },
+        "isMobile": false,
+        "isMonitor": true,
+        "instruments": [
+          {
+            "id": 2,
+            "name": "Government Monitor"
+          }
+        ],
+        "sensors": [
+          {
+            "id": 3314,
+            "name": "no2 ppm",
+            "parameter": {
+              "id": 7,
+              "name": "no2",
+              "units": "ppm",
+              "displayName": "NO\u2082"
+            }
+          },
+          {
+            "id": 1217,
+            "name": "o3 ppm",
+            "parameter": {
+              "id": 10,
+              "name": "o3",
+              "units": "ppm",
+              "displayName": "O\u2083"
+            }
+          },
+          {
+            "id": 359,
+            "name": "pm25 \u00b5g/m\u00b3",
+            "parameter": {
+              "id": 2,
+              "name": "pm25",
+              "units": "\u00b5g/m\u00b3",
+              "displayName": "PM2.5"
+            }
+          }
+        ],
+        "coordinates": {
+          "latitude": 41.696667,
+          "longitude": -86.214722
+        },
+        "licenses": [
+          {
+            "id": 33,
+            "name": "US Public Domain",
+            "attribution": {
+              "name": "Unknown Governmental Organization",
+              "url": null
+            },
+            "dateFrom": "2016-01-30",
+            "dateTo": null
+          }
+        ],
+        "bounds": [
+          -86.214722,
+          41.696667,
+          -86.214722,
+          41.696667
+        ],
+        "distance": null,
+        "datetimeFirst": {
+          "utc": "2016-03-06T20:00:00Z",
+          "local": "2016-03-06T15:00:00-05:00"
+        },
+        "datetimeLast": {
+          "utc": "2026-05-19T17:00:00Z",
+          "local": "2026-05-19T13:00:00-04:00"
+        }
+      }
+    ]
+  },
+  "220": {
+    "meta": {
+      "name": "openaq-api",
+      "website": "/",
+      "page": 1,
+      "limit": 100,
+      "found": 1
+    },
+    "results": [
+      {
+        "id": 220,
+        "name": "Larwill",
+        "locality": "WHITLEY",
+        "timezone": "America/Indiana/Indianapolis",
+        "country": {
+          "id": 155,
+          "code": "US",
+          "name": "United States"
+        },
+        "owner": {
+          "id": 4,
+          "name": "Unknown Governmental Organization"
+        },
+        "provider": {
+          "id": 119,
+          "name": "AirNow"
+        },
+        "isMobile": false,
+        "isMonitor": true,
+        "instruments": [
+          {
+            "id": 2,
+            "name": "Government Monitor"
+          }
+        ],
+        "sensors": [
+          {
+            "id": 531,
+            "name": "no2 ppm",
+            "parameter": {
+              "id": 7,
+              "name": "no2",
+              "units": "ppm",
+              "displayName": "NO\u2082"
+            }
+          },
+          {
+            "id": 363,
+            "name": "pm25 \u00b5g/m\u00b3",
+            "parameter": {
+              "id": 2,
+              "name": "pm25",
+              "units": "\u00b5g/m\u00b3",
+              "displayName": "PM2.5"
+            }
+          },
+          {
+            "id": 533,
+            "name": "so2 ppm",
+            "parameter": {
+              "id": 9,
+              "name": "so2",
+              "units": "ppm",
+              "displayName": "SO\u2082"
+            }
+          }
+        ],
+        "coordinates": {
+          "latitude": 41.169722,
+          "longitude": -85.629444
+        },
+        "licenses": [
+          {
+            "id": 33,
+            "name": "US Public Domain",
+            "attribution": {
+              "name": "Unknown Governmental Organization",
+              "url": null
+            },
+            "dateFrom": "2016-01-30",
+            "dateTo": null
+          }
+        ],
+        "bounds": [
+          -85.629444,
+          41.169722,
+          -85.629444,
+          41.169722
+        ],
+        "distance": null,
+        "datetimeFirst": {
+          "utc": "2016-03-06T20:00:00Z",
+          "local": "2016-03-06T15:00:00-05:00"
+        },
+        "datetimeLast": {
+          "utc": "2026-05-19T17:00:00Z",
+          "local": "2026-05-19T13:00:00-04:00"
+        }
+      }
+    ]
+  },
+  "342": {
+    "meta": {
+      "name": "openaq-api",
+      "website": "/",
+      "page": 1,
+      "limit": 100,
+      "found": 1
+    },
+    "results": [
+      {
+        "id": 342,
+        "name": "Lancaster",
+        "locality": "Lancaster",
+        "timezone": "America/New_York",
+        "country": {
+          "id": 155,
+          "code": "US",
+          "name": "United States"
+        },
+        "owner": {
+          "id": 4,
+          "name": "Unknown Governmental Organization"
+        },
+        "provider": {
+          "id": 119,
+          "name": "AirNow"
+        },
+        "isMobile": false,
+        "isMonitor": true,
+        "instruments": [
+          {
+            "id": 2,
+            "name": "Government Monitor"
+          }
+        ],
+        "sensors": [
+          {
+            "id": 1767,
+            "name": "o3 ppm",
+            "parameter": {
+              "id": 10,
+              "name": "o3",
+              "units": "ppm",
+              "displayName": "O\u2083"
+            }
+          },
+          {
+            "id": 588,
+            "name": "pm25 \u00b5g/m\u00b3",
+            "parameter": {
+              "id": 2,
+              "name": "pm25",
+              "units": "\u00b5g/m\u00b3",
+              "displayName": "PM2.5"
+            }
+          }
+        ],
+        "coordinates": {
+          "latitude": 40.0467,
+          "longitude": -76.2833
+        },
+        "licenses": [
+          {
+            "id": 33,
+            "name": "US Public Domain",
+            "attribution": {
+              "name": "Unknown Governmental Organization",
+              "url": null
+            },
+            "dateFrom": "2016-01-30",
+            "dateTo": null
+          }
+        ],
+        "bounds": [
+          -76.2833,
+          40.0467,
+          -76.2833,
+          40.0467
+        ],
+        "distance": null,
+        "datetimeFirst": {
+          "utc": "2016-03-07T15:00:00Z",
+          "local": "2016-03-07T10:00:00-05:00"
+        },
+        "datetimeLast": {
+          "utc": "2026-05-19T17:00:00Z",
+          "local": "2026-05-19T13:00:00-04:00"
+        }
+      }
+    ]
+  },
+  "221": {
+    "meta": {
+      "name": "openaq-api",
+      "website": "/",
+      "page": 1,
+      "limit": 100,
+      "found": 1
+    },
+    "results": [
+      {
+        "id": 221,
+        "name": "Indpls-Washington Pa",
+        "locality": "Indianapolis",
+        "timezone": "America/Indiana/Indianapolis",
+        "country": {
+          "id": 155,
+          "code": "US",
+          "name": "United States"
+        },
+        "owner": {
+          "id": 4,
+          "name": "Unknown Governmental Organization"
+        },
+        "provider": {
+          "id": 119,
+          "name": "AirNow"
+        },
+        "isMobile": false,
+        "isMonitor": true,
+        "instruments": [
+          {
+            "id": 2,
+            "name": "Government Monitor"
+          }
+        ],
+        "sensors": [
+          {
+            "id": 5077870,
+            "name": "co ppm",
+            "parameter": {
+              "id": 8,
+              "name": "co",
+              "units": "ppm",
+              "displayName": "CO"
+            }
+          },
+          {
+            "id": 5077612,
+            "name": "no2 ppm",
+            "parameter": {
+              "id": 7,
+              "name": "no2",
+              "units": "ppm",
+              "displayName": "NO\u2082"
+            }
+          },
+          {
+            "id": 5077534,
+            "name": "o3 ppm",
+            "parameter": {
+              "id": 10,
+              "name": "o3",
+              "units": "ppm",
+              "displayName": "O\u2083"
+            }
+          },
+          {
+            "id": 5077715,
+            "name": "pm10 \u00b5g/m\u00b3",
+            "parameter": {
+              "id": 1,
+              "name": "pm10",
+              "units": "\u00b5g/m\u00b3",
+              "displayName": "PM10"
+            }
+          },
+          {
+            "id": 5077753,
+            "name": "pm25 \u00b5g/m\u00b3",
+            "parameter": {
+              "id": 2,
+              "name": "pm25",
+              "units": "\u00b5g/m\u00b3",
+              "displayName": "PM2.5"
+            }
+          },
+          {
+            "id": 5077595,
+            "name": "so2 ppm",
+            "parameter": {
+              "id": 9,
+              "name": "so2",
+              "units": "ppm",
+              "displayName": "SO\u2082"
+            }
+          }
+        ],
+        "coordinates": {
+          "latitude": 39.810833,
+          "longitude": -86.114444
+        },
+        "licenses": [
+          {
+            "id": 33,
+            "name": "US Public Domain",
+            "attribution": {
+              "name": "Unknown Governmental Organization",
+              "url": null
+            },
+            "dateFrom": "2016-01-30",
+            "dateTo": null
+          }
+        ],
+        "bounds": [
+          -86.114444,
+          39.810833,
+          -86.114444,
+          39.810833
+        ],
+        "distance": null,
+        "datetimeFirst": {
+          "utc": "2023-05-07T01:00:00Z",
+          "local": "2023-05-06T21:00:00-04:00"
+        },
+        "datetimeLast": {
+          "utc": "2026-05-19T17:00:00Z",
+          "local": "2026-05-19T13:00:00-04:00"
+        }
+      }
+    ]
+  },
+  "240": {
+    "meta": {
+      "name": "openaq-api",
+      "website": "/",
+      "page": 1,
+      "limit": 100,
+      "found": 1
+    },
+    "results": [
+      {
+        "id": 240,
+        "name": "Waterbury",
+        "locality": "New Haven-Milford",
+        "timezone": "America/New_York",
+        "country": {
+          "id": 155,
+          "code": "US",
+          "name": "United States"
+        },
+        "owner": {
+          "id": 4,
+          "name": "Unknown Governmental Organization"
+        },
+        "provider": {
+          "id": 119,
+          "name": "AirNow"
+        },
+        "isMobile": false,
+        "isMonitor": true,
+        "instruments": [
+          {
+            "id": 2,
+            "name": "Government Monitor"
+          }
+        ],
+        "sensors": [
+          {
+            "id": 5077787,
+            "name": "pm10 \u00b5g/m\u00b3",
+            "parameter": {
+              "id": 1,
+              "name": "pm10",
+              "units": "\u00b5g/m\u00b3",
+              "displayName": "PM10"
+            }
+          },
+          {
+            "id": 5077675,
+            "name": "pm25 \u00b5g/m\u00b3",
+            "parameter": {
+              "id": 2,
+              "name": "pm25",
+              "units": "\u00b5g/m\u00b3",
+              "displayName": "PM2.5"
+            }
+          }
+        ],
+        "coordinates": {
+          "latitude": 41.5503,
+          "longitude": -73.0442
+        },
+        "licenses": [
+          {
+            "id": 33,
+            "name": "US Public Domain",
+            "attribution": {
+              "name": "Unknown Governmental Organization",
+              "url": null
+            },
+            "dateFrom": "2016-01-30",
+            "dateTo": null
+          }
+        ],
+        "bounds": [
+          -73.0442,
+          41.5503,
+          -73.0442,
+          41.5503
+        ],
+        "distance": null,
+        "datetimeFirst": {
+          "utc": "2022-10-04T18:00:00Z",
+          "local": "2022-10-04T14:00:00-04:00"
+        },
+        "datetimeLast": {
+          "utc": "2026-05-19T17:00:00Z",
+          "local": "2026-05-19T13:00:00-04:00"
+        }
+      }
+    ]
+  },
+  "530": {
+    "meta": {
+      "name": "openaq-api",
+      "website": "/",
+      "page": 1,
+      "limit": 100,
+      "found": 1
+    },
+    "results": [
+      {
+        "id": 530,
+        "name": "Ware",
+        "locality": "Springfield",
+        "timezone": "America/New_York",
+        "country": {
+          "id": 155,
+          "code": "US",
+          "name": "United States"
+        },
+        "owner": {
+          "id": 4,
+          "name": "Unknown Governmental Organization"
+        },
+        "provider": {
+          "id": 119,
+          "name": "AirNow"
+        },
+        "isMobile": false,
+        "isMonitor": true,
+        "instruments": [
+          {
+            "id": 2,
+            "name": "Government Monitor"
+          }
+        ],
+        "sensors": [
+          {
+            "id": 4272448,
+            "name": "no ppm",
+            "parameter": {
+              "id": 35,
+              "name": "no",
+              "units": "ppm",
+              "displayName": "NO"
+            }
+          },
+          {
+            "id": 919,
+            "name": "no2 ppm",
+            "parameter": {
+              "id": 7,
+              "name": "no2",
+              "units": "ppm",
+              "displayName": "NO\u2082"
+            }
+          },
+          {
+            "id": 4272173,
+            "name": "nox ppm",
+            "parameter": {
+              "id": 19840,
+              "name": "nox",
+              "units": "ppm",
+              "displayName": "NOx"
+            }
+          },
+          {
+            "id": 924,
+            "name": "o3 ppm",
+            "parameter": {
+              "id": 10,
+              "name": "o3",
+              "units": "ppm",
+              "displayName": "O\u2083"
+            }
+          },
+          {
+            "id": 2888713,
+            "name": "pm10 \u00b5g/m\u00b3",
+            "parameter": {
+              "id": 1,
+              "name": "pm10",
+              "units": "\u00b5g/m\u00b3",
+              "displayName": "PM10"
+            }
+          },
+          {
+            "id": 936,
+            "name": "pm25 \u00b5g/m\u00b3",
+            "parameter": {
+              "id": 2,
+              "name": "pm25",
+              "units": "\u00b5g/m\u00b3",
+              "displayName": "PM2.5"
+            }
+          },
+          {
+            "id": 934,
+            "name": "so2 ppm",
+            "parameter": {
+              "id": 9,
+              "name": "so2",
+              "units": "ppm",
+              "displayName": "SO\u2082"
+            }
+          }
+        ],
+        "coordinates": {
+          "latitude": 42.298302,
+          "longitude": -72.33439599999998
+        },
+        "licenses": [
+          {
+            "id": 33,
+            "name": "US Public Domain",
+            "attribution": {
+              "name": "Unknown Governmental Organization",
+              "url": null
+            },
+            "dateFrom": "2016-01-30",
+            "dateTo": null
+          }
+        ],
+        "bounds": [
+          -72.33439599999998,
+          42.298302,
+          -72.33439599999998,
+          42.298302
+        ],
+        "distance": null,
+        "datetimeFirst": {
+          "utc": "2016-03-10T08:00:00Z",
+          "local": "2016-03-10T03:00:00-05:00"
+        },
+        "datetimeLast": {
+          "utc": "2026-05-19T17:00:00Z",
+          "local": "2026-05-19T13:00:00-04:00"
+        }
+      }
+    ]
+  },
+  "288": {
+    "meta": {
+      "name": "openaq-api",
+      "website": "/",
+      "page": 1,
+      "limit": 100,
+      "found": 1
+    },
+    "results": [
+      {
+        "id": 288,
+        "name": "Hawthorne",
+        "locality": "Salt Lake City",
+        "timezone": "America/Denver",
+        "country": {
+          "id": 155,
+          "code": "US",
+          "name": "United States"
+        },
+        "owner": {
+          "id": 4,
+          "name": "Unknown Governmental Organization"
+        },
+        "provider": {
+          "id": 119,
+          "name": "AirNow"
+        },
+        "isMobile": false,
+        "isMonitor": true,
+        "instruments": [
+          {
+            "id": 2,
+            "name": "Government Monitor"
+          }
+        ],
+        "sensors": [
+          {
+            "id": 478,
+            "name": "co ppm",
+            "parameter": {
+              "id": 8,
+              "name": "co",
+              "units": "ppm",
+              "displayName": "CO"
+            }
+          },
+          {
+            "id": 4272083,
+            "name": "no ppm",
+            "parameter": {
+              "id": 35,
+              "name": "no",
+              "units": "ppm",
+              "displayName": "NO"
+            }
+          },
+          {
+            "id": 3729,
+            "name": "no2 ppm",
+            "parameter": {
+              "id": 7,
+              "name": "no2",
+              "units": "ppm",
+              "displayName": "NO\u2082"
+            }
+          },
+          {
+            "id": 4272193,
+            "name": "nox ppm",
+            "parameter": {
+              "id": 19840,
+              "name": "nox",
+              "units": "ppm",
+              "displayName": "NOx"
+            }
+          },
+          {
+            "id": 3726,
+            "name": "o3 ppm",
+            "parameter": {
+              "id": 10,
+              "name": "o3",
+              "units": "ppm",
+              "displayName": "O\u2083"
+            }
+          },
+          {
+            "id": 559,
+            "name": "pm10 \u00b5g/m\u00b3",
+            "parameter": {
+              "id": 1,
+              "name": "pm10",
+              "units": "\u00b5g/m\u00b3",
+              "displayName": "PM10"
+            }
+          },
+          {
+            "id": 3724,
+            "name": "pm25 \u00b5g/m\u00b3",
+            "parameter": {
+              "id": 2,
+              "name": "pm25",
+              "units": "\u00b5g/m\u00b3",
+              "displayName": "PM2.5"
+            }
+          },
+          {
+            "id": 3725,
+            "name": "so2 ppm",
+            "parameter": {
+              "id": 9,
+              "name": "so2",
+              "units": "ppm",
+              "displayName": "SO\u2082"
+            }
+          }
+        ],
+        "coordinates": {
+          "latitude": 40.733501,
+          "longitude": -111.87169600000001
+        },
+        "licenses": [
+          {
+            "id": 33,
+            "name": "US Public Domain",
+            "attribution": {
+              "name": "Unknown Governmental Organization",
+              "url": null
+            },
+            "dateFrom": "2016-01-30",
+            "dateTo": null
+          }
+        ],
+        "bounds": [
+          -111.87169600000001,
+          40.733501,
+          -111.87169600000001,
+          40.733501
+        ],
+        "distance": null,
+        "datetimeFirst": {
+          "utc": "2016-03-06T20:00:00Z",
+          "local": "2016-03-06T13:00:00-07:00"
+        },
+        "datetimeLast": {
+          "utc": "2026-05-19T17:00:00Z",
+          "local": "2026-05-19T11:00:00-06:00"
+        }
+      }
+    ]
+  },
+  "344": {
+    "meta": {
+      "name": "openaq-api",
+      "website": "/",
+      "page": 1,
+      "limit": 100,
+      "found": 1
+    },
+    "results": [
+      {
+        "id": 344,
+        "name": "Sunrise Acres",
+        "locality": "Las Vegas-Paradise",
+        "timezone": "America/Los_Angeles",
+        "country": {
+          "id": 155,
+          "code": "US",
+          "name": "United States"
+        },
+        "owner": {
+          "id": 4,
+          "name": "Unknown Governmental Organization"
+        },
+        "provider": {
+          "id": 119,
+          "name": "AirNow"
+        },
+        "isMobile": false,
+        "isMonitor": true,
+        "instruments": [
+          {
+            "id": 2,
+            "name": "Government Monitor"
+          }
+        ],
+        "sensors": [
+          {
+            "id": 14015,
+            "name": "co ppm",
+            "parameter": {
+              "id": 8,
+              "name": "co",
+              "units": "ppm",
+              "displayName": "CO"
+            }
+          },
+          {
+            "id": 591,
+            "name": "no2 ppm",
+            "parameter": {
+              "id": 7,
+              "name": "no2",
+              "units": "ppm",
+              "displayName": "NO\u2082"
+            }
+          },
+          {
+            "id": 3051,
+            "name": "pm10 \u00b5g/m\u00b3",
+            "parameter": {
+              "id": 1,
+              "name": "pm10",
+              "units": "\u00b5g/m\u00b3",
+              "displayName": "PM10"
+            }
+          },
+          {
+            "id": 3050,
+            "name": "pm25 \u00b5g/m\u00b3",
+            "parameter": {
+              "id": 2,
+              "name": "pm25",
+              "units": "\u00b5g/m\u00b3",
+              "displayName": "PM2.5"
+            }
+          }
+        ],
+        "coordinates": {
+          "latitude": 36.163962,
+          "longitude": -115.11393
+        },
+        "licenses": [
+          {
+            "id": 33,
+            "name": "US Public Domain",
+            "attribution": {
+              "name": "Unknown Governmental Organization",
+              "url": null
+            },
+            "dateFrom": "2016-01-30",
+            "dateTo": null
+          }
+        ],
+        "bounds": [
+          -115.11393,
+          36.163962,
+          -115.11393,
+          36.163962
+        ],
+        "distance": null,
+        "datetimeFirst": {
+          "utc": "2016-03-06T20:00:00Z",
+          "local": "2016-03-06T12:00:00-08:00"
+        },
+        "datetimeLast": {
+          "utc": "2026-05-19T17:00:00Z",
+          "local": "2026-05-19T10:00:00-07:00"
+        }
+      }
+    ]
+  },
+  "314": {
+    "meta": {
+      "name": "openaq-api",
+      "website": "/",
+      "page": 1,
+      "limit": 100,
+      "found": 1
+    },
+    "results": [
+      {
+        "id": 314,
+        "name": "Indpls - I-70 E",
+        "locality": "Indianapolis",
+        "timezone": "America/Indiana/Indianapolis",
+        "country": {
+          "id": 155,
+          "code": "US",
+          "name": "United States"
+        },
+        "owner": {
+          "id": 4,
+          "name": "Unknown Governmental Organization"
+        },
+        "provider": {
+          "id": 119,
+          "name": "AirNow"
+        },
+        "isMobile": false,
+        "isMonitor": true,
+        "instruments": [
+          {
+            "id": 2,
+            "name": "Government Monitor"
+          }
+        ],
+        "sensors": [
+          {
+            "id": 21563,
+            "name": "bc \u00b5g/m\u00b3",
+            "parameter": {
+              "id": 11,
+              "name": "bc",
+              "units": "\u00b5g/m\u00b3",
+              "displayName": "BC"
+            }
+          },
+          {
+            "id": 538,
+            "name": "co ppm",
+            "parameter": {
+              "id": 8,
+              "name": "co",
+              "units": "ppm",
+              "displayName": "CO"
+            }
+          },
+          {
+            "id": 541,
+            "name": "no2 ppm",
+            "parameter": {
+              "id": 7,
+              "name": "no2",
+              "units": "ppm",
+              "displayName": "NO\u2082"
+            }
+          },
+          {
+            "id": 544,
+            "name": "o3 ppm",
+            "parameter": {
+              "id": 10,
+              "name": "o3",
+              "units": "ppm",
+              "displayName": "O\u2083"
+            }
+          },
+          {
+            "id": 527,
+            "name": "pm25 \u00b5g/m\u00b3",
+            "parameter": {
+              "id": 2,
+              "name": "pm25",
+              "units": "\u00b5g/m\u00b3",
+              "displayName": "PM2.5"
+            }
+          }
+        ],
+        "coordinates": {
+          "latitude": 39.787933,
+          "longitude": -86.13088
+        },
+        "licenses": [
+          {
+            "id": 33,
+            "name": "US Public Domain",
+            "attribution": {
+              "name": "Unknown Governmental Organization",
+              "url": null
+            },
+            "dateFrom": "2016-01-30",
+            "dateTo": null
+          }
+        ],
+        "bounds": [
+          -86.13088,
+          39.787933,
+          -86.13088,
+          39.787933
+        ],
+        "distance": null,
+        "datetimeFirst": {
+          "utc": "2016-03-06T20:00:00Z",
+          "local": "2016-03-06T15:00:00-05:00"
+        },
+        "datetimeLast": {
+          "utc": "2026-05-19T17:00:00Z",
+          "local": "2026-05-19T13:00:00-04:00"
+        }
+      }
+    ]
+  },
+  "331": {
+    "meta": {
+      "name": "openaq-api",
+      "website": "/",
+      "page": 1,
+      "limit": 100,
+      "found": 1
+    },
+    "results": [
+      {
+        "id": 331,
+        "name": "Lindon",
+        "locality": "Provo-Orem",
+        "timezone": "America/Denver",
+        "country": {
+          "id": 155,
+          "code": "US",
+          "name": "United States"
+        },
+        "owner": {
+          "id": 4,
+          "name": "Unknown Governmental Organization"
+        },
+        "provider": {
+          "id": 119,
+          "name": "AirNow"
+        },
+        "isMobile": false,
+        "isMonitor": true,
+        "instruments": [
+          {
+            "id": 2,
+            "name": "Government Monitor"
+          }
+        ],
+        "sensors": [
+          {
+            "id": 25180,
+            "name": "co ppm",
+            "parameter": {
+              "id": 8,
+              "name": "co",
+              "units": "ppm",
+              "displayName": "CO"
+            }
+          },
+          {
+            "id": 4272247,
+            "name": "no ppm",
+            "parameter": {
+              "id": 35,
+              "name": "no",
+              "units": "ppm",
+              "displayName": "NO"
+            }
+          },
+          {
+            "id": 16258,
+            "name": "no2 ppm",
+            "parameter": {
+              "id": 7,
+              "name": "no2",
+              "units": "ppm",
+              "displayName": "NO\u2082"
+            }
+          },
+          {
+            "id": 4272067,
+            "name": "nox ppm",
+            "parameter": {
+              "id": 19840,
+              "name": "nox",
+              "units": "ppm",
+              "displayName": "NOx"
+            }
+          },
+          {
+            "id": 16257,
+            "name": "o3 ppm",
+            "parameter": {
+              "id": 10,
+              "name": "o3",
+              "units": "ppm",
+              "displayName": "O\u2083"
+            }
+          },
+          {
+            "id": 561,
+            "name": "pm10 \u00b5g/m\u00b3",
+            "parameter": {
+              "id": 1,
+              "name": "pm10",
+              "units": "\u00b5g/m\u00b3",
+              "displayName": "PM10"
+            }
+          },
+          {
+            "id": 2654,
+            "name": "pm25 \u00b5g/m\u00b3",
+            "parameter": {
+              "id": 2,
+              "name": "pm25",
+              "units": "\u00b5g/m\u00b3",
+              "displayName": "PM2.5"
+            }
+          }
+        ],
+        "coordinates": {
+          "latitude": 40.3414,
+          "longitude": -111.71360000000001
+        },
+        "licenses": [
+          {
+            "id": 33,
+            "name": "US Public Domain",
+            "attribution": {
+              "name": "Unknown Governmental Organization",
+              "url": null
+            },
+            "dateFrom": "2016-01-30",
+            "dateTo": null
+          }
+        ],
+        "bounds": [
+          -111.71360000000001,
+          40.3414,
+          -111.71360000000001,
+          40.3414
+        ],
+        "distance": null,
+        "datetimeFirst": {
+          "utc": "2016-03-06T20:00:00Z",
+          "local": "2016-03-06T13:00:00-07:00"
+        },
+        "datetimeLast": {
+          "utc": "2026-05-19T17:00:00Z",
+          "local": "2026-05-19T11:00:00-06:00"
+        }
+      }
+    ]
+  },
+  "362": {
+    "meta": {
+      "name": "openaq-api",
+      "website": "/",
+      "page": 1,
+      "limit": 100,
+      "found": 1
+    },
+    "results": [
+      {
+        "id": 362,
+        "name": "Chicopee",
+        "locality": "Springfield",
+        "timezone": "America/New_York",
+        "country": {
+          "id": 155,
+          "code": "US",
+          "name": "United States"
+        },
+        "owner": {
+          "id": 4,
+          "name": "Unknown Governmental Organization"
+        },
+        "provider": {
+          "id": 119,
+          "name": "AirNow"
+        },
+        "isMobile": false,
+        "isMonitor": true,
+        "instruments": [
+          {
+            "id": 2,
+            "name": "Government Monitor"
+          }
+        ],
+        "sensors": [
+          {
+            "id": 618,
+            "name": "co ppm",
+            "parameter": {
+              "id": 8,
+              "name": "co",
+              "units": "ppm",
+              "displayName": "CO"
+            }
+          },
+          {
+            "id": 4272882,
+            "name": "no ppm",
+            "parameter": {
+              "id": 35,
+              "name": "no",
+              "units": "ppm",
+              "displayName": "NO"
+            }
+          },
+          {
+            "id": 852,
+            "name": "no2 ppm",
+            "parameter": {
+              "id": 7,
+              "name": "no2",
+              "units": "ppm",
+              "displayName": "NO\u2082"
+            }
+          },
+          {
+            "id": 4273316,
+            "name": "nox ppm",
+            "parameter": {
+              "id": 19840,
+              "name": "nox",
+              "units": "ppm",
+              "displayName": "NOx"
+            }
+          },
+          {
+            "id": 856,
+            "name": "o3 ppm",
+            "parameter": {
+              "id": 10,
+              "name": "o3",
+              "units": "ppm",
+              "displayName": "O\u2083"
+            }
+          },
+          {
+            "id": 25702,
+            "name": "pm25 \u00b5g/m\u00b3",
+            "parameter": {
+              "id": 2,
+              "name": "pm25",
+              "units": "\u00b5g/m\u00b3",
+              "displayName": "PM2.5"
+            }
+          }
+        ],
+        "coordinates": {
+          "latitude": 42.194401,
+          "longitude": -72.555603
+        },
+        "licenses": [
+          {
+            "id": 33,
+            "name": "US Public Domain",
+            "attribution": {
+              "name": "Unknown Governmental Organization",
+              "url": null
+            },
+            "dateFrom": "2016-01-30",
+            "dateTo": null
+          }
+        ],
+        "bounds": [
+          -72.555603,
+          42.194401,
+          -72.555603,
+          42.194401
+        ],
+        "distance": null,
+        "datetimeFirst": {
+          "utc": "2016-03-10T08:00:00Z",
+          "local": "2016-03-10T03:00:00-05:00"
+        },
+        "datetimeLast": {
+          "utc": "2026-05-19T17:00:00Z",
+          "local": "2026-05-19T13:00:00-04:00"
+        }
+      }
+    ]
+  },
+  "448": {
+    "meta": {
+      "name": "openaq-api",
+      "website": "/",
+      "page": 1,
+      "limit": 100,
+      "found": 1
+    },
+    "results": [
+      {
+        "id": 448,
+        "name": "Boston - Roxbury",
+        "locality": "Boston-Cambridge-Quincy",
+        "timezone": "America/New_York",
+        "country": {
+          "id": 155,
+          "code": "US",
+          "name": "United States"
+        },
+        "owner": {
+          "id": 4,
+          "name": "Unknown Governmental Organization"
+        },
+        "provider": {
+          "id": 119,
+          "name": "AirNow"
+        },
+        "isMobile": false,
+        "isMonitor": true,
+        "instruments": [
+          {
+            "id": 2,
+            "name": "Government Monitor"
+          }
+        ],
+        "sensors": [
+          {
+            "id": 775,
+            "name": "co ppm",
+            "parameter": {
+              "id": 8,
+              "name": "co",
+              "units": "ppm",
+              "displayName": "CO"
+            }
+          },
+          {
+            "id": 4272981,
+            "name": "no ppm",
+            "parameter": {
+              "id": 35,
+              "name": "no",
+              "units": "ppm",
+              "displayName": "NO"
+            }
+          },
+          {
+            "id": 778,
+            "name": "no2 ppm",
+            "parameter": {
+              "id": 7,
+              "name": "no2",
+              "units": "ppm",
+              "displayName": "NO\u2082"
+            }
+          },
+          {
+            "id": 4272938,
+            "name": "nox ppm",
+            "parameter": {
+              "id": 19840,
+              "name": "nox",
+              "units": "ppm",
+              "displayName": "NOx"
+            }
+          },
+          {
+            "id": 779,
+            "name": "o3 ppm",
+            "parameter": {
+              "id": 10,
+              "name": "o3",
+              "units": "ppm",
+              "displayName": "O\u2083"
+            }
+          },
+          {
+            "id": 2381110,
+            "name": "pm10 \u00b5g/m\u00b3",
+            "parameter": {
+              "id": 1,
+              "name": "pm10",
+              "units": "\u00b5g/m\u00b3",
+              "displayName": "PM10"
+            }
+          },
+          {
+            "id": 783,
+            "name": "pm25 \u00b5g/m\u00b3",
+            "parameter": {
+              "id": 2,
+              "name": "pm25",
+              "units": "\u00b5g/m\u00b3",
+              "displayName": "PM2.5"
+            }
+          },
+          {
+            "id": 782,
+            "name": "so2 ppm",
+            "parameter": {
+              "id": 9,
+              "name": "so2",
+              "units": "ppm",
+              "displayName": "SO\u2082"
+            }
+          }
+        ],
+        "coordinates": {
+          "latitude": 42.329399,
+          "longitude": -71.082497
+        },
+        "licenses": [
+          {
+            "id": 33,
+            "name": "US Public Domain",
+            "attribution": {
+              "name": "Unknown Governmental Organization",
+              "url": null
+            },
+            "dateFrom": "2016-01-30",
+            "dateTo": null
+          }
+        ],
+        "bounds": [
+          -71.082497,
+          42.329399,
+          -71.082497,
+          42.329399
+        ],
+        "distance": null,
+        "datetimeFirst": {
+          "utc": "2016-03-10T08:00:00Z",
+          "local": "2016-03-10T03:00:00-05:00"
+        },
+        "datetimeLast": {
+          "utc": "2026-05-19T17:00:00Z",
+          "local": "2026-05-19T13:00:00-04:00"
+        }
+      }
+    ]
+  },
+  "605": {
+    "meta": {
+      "name": "openaq-api",
+      "website": "/",
+      "page": 1,
+      "limit": 100,
+      "found": 1
+    },
+    "results": [
+      {
+        "id": 605,
+        "name": "Phoenix JLG Supersit",
+        "locality": "Phoenix-Mesa-Scottsdale",
+        "timezone": "America/Phoenix",
+        "country": {
+          "id": 155,
+          "code": "US",
+          "name": "United States"
+        },
+        "owner": {
+          "id": 4,
+          "name": "Unknown Governmental Organization"
+        },
+        "provider": {
+          "id": 119,
+          "name": "AirNow"
+        },
+        "isMobile": false,
+        "isMonitor": true,
+        "instruments": [
+          {
+            "id": 2,
+            "name": "Government Monitor"
+          }
+        ],
+        "sensors": [
+          {
+            "id": 1076,
+            "name": "co ppm",
+            "parameter": {
+              "id": 8,
+              "name": "co",
+              "units": "ppm",
+              "displayName": "CO"
+            }
+          },
+          {
+            "id": 4272213,
+            "name": "no ppm",
+            "parameter": {
+              "id": 35,
+              "name": "no",
+              "units": "ppm",
+              "displayName": "NO"
+            }
+          },
+          {
+            "id": 1078,
+            "name": "no2 ppm",
+            "parameter": {
+              "id": 7,
+              "name": "no2",
+              "units": "ppm",
+              "displayName": "NO\u2082"
+            }
+          },
+          {
+            "id": 1081,
+            "name": "o3 ppm",
+            "parameter": {
+              "id": 10,
+              "name": "o3",
+              "units": "ppm",
+              "displayName": "O\u2083"
+            }
+          },
+          {
+            "id": 1064,
+            "name": "pm10 \u00b5g/m\u00b3",
+            "parameter": {
+              "id": 1,
+              "name": "pm10",
+              "units": "\u00b5g/m\u00b3",
+              "displayName": "PM10"
+            }
+          },
+          {
+            "id": 1065,
+            "name": "pm25 \u00b5g/m\u00b3",
+            "parameter": {
+              "id": 2,
+              "name": "pm25",
+              "units": "\u00b5g/m\u00b3",
+              "displayName": "PM2.5"
+            }
+          },
+          {
+            "id": 1059,
+            "name": "so2 ppm",
+            "parameter": {
+              "id": 9,
+              "name": "so2",
+              "units": "ppm",
+              "displayName": "SO\u2082"
+            }
+          }
+        ],
+        "coordinates": {
+          "latitude": 33.503601,
+          "longitude": -112.09500100000001
+        },
+        "licenses": [
+          {
+            "id": 33,
+            "name": "US Public Domain",
+            "attribution": {
+              "name": "Unknown Governmental Organization",
+              "url": null
+            },
+            "dateFrom": "2016-01-30",
+            "dateTo": null
+          }
+        ],
+        "bounds": [
+          -112.09500100000001,
+          33.503601,
+          -112.09500100000001,
+          33.503601
+        ],
+        "distance": null,
+        "datetimeFirst": {
+          "utc": "2016-03-10T08:00:00Z",
+          "local": "2016-03-10T01:00:00-07:00"
+        },
+        "datetimeLast": {
+          "utc": "2026-05-19T17:00:00Z",
+          "local": "2026-05-19T10:00:00-07:00"
+        }
+      }
+    ]
+  },
+  "326": {
+    "meta": {
+      "name": "openaq-api",
+      "website": "/",
+      "page": 1,
+      "limit": 100,
+      "found": 1
+    },
+    "results": [
+      {
+        "id": 326,
+        "name": "Jackson NCORE",
+        "locality": "Jackson",
+        "timezone": "America/Chicago",
+        "country": {
+          "id": 155,
+          "code": "US",
+          "name": "United States"
+        },
+        "owner": {
+          "id": 4,
+          "name": "Unknown Governmental Organization"
+        },
+        "provider": {
+          "id": 119,
+          "name": "AirNow"
+        },
+        "isMobile": false,
+        "isMonitor": true,
+        "instruments": [
+          {
+            "id": 2,
+            "name": "Government Monitor"
+          }
+        ],
+        "sensors": [
+          {
+            "id": 1971,
+            "name": "co ppm",
+            "parameter": {
+              "id": 8,
+              "name": "co",
+              "units": "ppm",
+              "displayName": "CO"
+            }
+          },
+          {
+            "id": 1972,
+            "name": "o3 ppm",
+            "parameter": {
+              "id": 10,
+              "name": "o3",
+              "units": "ppm",
+              "displayName": "O\u2083"
+            }
+          },
+          {
+            "id": 30082,
+            "name": "pm10 \u00b5g/m\u00b3",
+            "parameter": {
+              "id": 1,
+              "name": "pm10",
+              "units": "\u00b5g/m\u00b3",
+              "displayName": "PM10"
+            }
+          },
+          {
+            "id": 553,
+            "name": "pm25 \u00b5g/m\u00b3",
+            "parameter": {
+              "id": 2,
+              "name": "pm25",
+              "units": "\u00b5g/m\u00b3",
+              "displayName": "PM2.5"
+            }
+          },
+          {
+            "id": 1973,
+            "name": "so2 ppm",
+            "parameter": {
+              "id": 9,
+              "name": "so2",
+              "units": "ppm",
+              "displayName": "SO\u2082"
+            }
+          }
+        ],
+        "coordinates": {
+          "latitude": 32.329042,
+          "longitude": -90.182659
+        },
+        "licenses": [
+          {
+            "id": 33,
+            "name": "US Public Domain",
+            "attribution": {
+              "name": "Unknown Governmental Organization",
+              "url": null
+            },
+            "dateFrom": "2016-01-30",
+            "dateTo": null
+          }
+        ],
+        "bounds": [
+          -90.182659,
+          32.329042,
+          -90.182659,
+          32.329042
+        ],
+        "distance": null,
+        "datetimeFirst": {
+          "utc": "2016-03-06T20:00:00Z",
+          "local": "2016-03-06T14:00:00-06:00"
+        },
+        "datetimeLast": {
+          "utc": "2026-05-19T17:00:00Z",
+          "local": "2026-05-19T12:00:00-05:00"
+        }
+      }
+    ]
+  },
+  "334": {
+    "meta": {
+      "name": "openaq-api",
+      "website": "/",
+      "page": 1,
+      "limit": 100,
+      "found": 1
+    },
+    "results": [
+      {
+        "id": 334,
+        "name": "Miami Fire Station #",
+        "locality": "Miami-Fort Lauderdale-Miami Beach",
+        "timezone": "America/New_York",
+        "country": {
+          "id": 155,
+          "code": "US",
+          "name": "United States"
+        },
+        "owner": {
+          "id": 4,
+          "name": "Unknown Governmental Organization"
+        },
+        "provider": {
+          "id": 119,
+          "name": "AirNow"
+        },
+        "isMobile": false,
+        "isMonitor": true,
+        "instruments": [
+          {
+            "id": 2,
+            "name": "Government Monitor"
+          }
+        ],
+        "sensors": [
+          {
+            "id": 2917253,
+            "name": "pm10 \u00b5g/m\u00b3",
+            "parameter": {
+              "id": 1,
+              "name": "pm10",
+              "units": "\u00b5g/m\u00b3",
+              "displayName": "PM10"
+            }
+          },
+          {
+            "id": 575,
+            "name": "pm25 \u00b5g/m\u00b3",
+            "parameter": {
+              "id": 2,
+              "name": "pm25",
+              "units": "\u00b5g/m\u00b3",
+              "displayName": "PM2.5"
+            }
+          }
+        ],
+        "coordinates": {
+          "latitude": 25.7947,
+          "longitude": -80.2156
+        },
+        "licenses": [
+          {
+            "id": 33,
+            "name": "US Public Domain",
+            "attribution": {
+              "name": "Unknown Governmental Organization",
+              "url": null
+            },
+            "dateFrom": "2016-01-30",
+            "dateTo": null
+          }
+        ],
+        "bounds": [
+          -80.2156,
+          25.7947,
+          -80.2156,
+          25.7947
+        ],
+        "distance": null,
+        "datetimeFirst": {
+          "utc": "2016-03-06T20:00:00Z",
+          "local": "2016-03-06T15:00:00-05:00"
+        },
+        "datetimeLast": {
+          "utc": "2026-05-18T18:00:00Z",
+          "local": "2026-05-18T14:00:00-04:00"
+        }
+      }
+    ]
+  },
+  "507": {
+    "meta": {
+      "name": "openaq-api",
+      "website": "/",
+      "page": 1,
+      "limit": 100,
+      "found": 1
+    },
+    "results": [
+      {
+        "id": 507,
+        "name": "Worcester - Summer S",
+        "locality": "Worcester",
+        "timezone": "America/New_York",
+        "country": {
+          "id": 155,
+          "code": "US",
+          "name": "United States"
+        },
+        "owner": {
+          "id": 4,
+          "name": "Unknown Governmental Organization"
+        },
+        "provider": {
+          "id": 119,
+          "name": "AirNow"
+        },
+        "isMobile": false,
+        "isMonitor": true,
+        "instruments": [
+          {
+            "id": 2,
+            "name": "Government Monitor"
+          }
+        ],
+        "sensors": [
+          {
+            "id": 871,
+            "name": "co ppm",
+            "parameter": {
+              "id": 8,
+              "name": "co",
+              "units": "ppm",
+              "displayName": "CO"
+            }
+          },
+          {
+            "id": 4272118,
+            "name": "no ppm",
+            "parameter": {
+              "id": 35,
+              "name": "no",
+              "units": "ppm",
+              "displayName": "NO"
+            }
+          },
+          {
+            "id": 870,
+            "name": "no2 ppm",
+            "parameter": {
+              "id": 7,
+              "name": "no2",
+              "units": "ppm",
+              "displayName": "NO\u2082"
+            }
+          },
+          {
+            "id": 4272147,
+            "name": "nox ppm",
+            "parameter": {
+              "id": 19840,
+              "name": "nox",
+              "units": "ppm",
+              "displayName": "NOx"
+            }
+          },
+          {
+            "id": 3275625,
+            "name": "pm10 \u00b5g/m\u00b3",
+            "parameter": {
+              "id": 1,
+              "name": "pm10",
+              "units": "\u00b5g/m\u00b3",
+              "displayName": "PM10"
+            }
+          },
+          {
+            "id": 868,
+            "name": "pm25 \u00b5g/m\u00b3",
+            "parameter": {
+              "id": 2,
+              "name": "pm25",
+              "units": "\u00b5g/m\u00b3",
+              "displayName": "PM2.5"
+            }
+          },
+          {
+            "id": 25996,
+            "name": "so2 ppm",
+            "parameter": {
+              "id": 9,
+              "name": "so2",
+              "units": "ppm",
+              "displayName": "SO\u2082"
+            }
+          }
+        ],
+        "coordinates": {
+          "latitude": 42.263901,
+          "longitude": -71.79470100000002
+        },
+        "licenses": [
+          {
+            "id": 33,
+            "name": "US Public Domain",
+            "attribution": {
+              "name": "Unknown Governmental Organization",
+              "url": null
+            },
+            "dateFrom": "2016-01-30",
+            "dateTo": null
+          }
+        ],
+        "bounds": [
+          -71.79470100000002,
+          42.263901,
+          -71.79470100000002,
+          42.263901
+        ],
+        "distance": null,
+        "datetimeFirst": {
+          "utc": "2016-03-10T08:00:00Z",
+          "local": "2016-03-10T03:00:00-05:00"
+        },
+        "datetimeLast": {
+          "utc": "2026-05-19T17:00:00Z",
+          "local": "2026-05-19T13:00:00-04:00"
+        }
+      }
+    ]
+  },
+  "521": {
+    "meta": {
+      "name": "openaq-api",
+      "website": "/",
+      "page": 1,
+      "limit": 100,
+      "found": 1
+    },
+    "results": [
+      {
+        "id": 521,
+        "name": "Boston - Kenmore Sq",
+        "locality": "Boston-Cambridge-Quincy",
+        "timezone": "America/New_York",
+        "country": {
+          "id": 155,
+          "code": "US",
+          "name": "United States"
+        },
+        "owner": {
+          "id": 4,
+          "name": "Unknown Governmental Organization"
+        },
+        "provider": {
+          "id": 119,
+          "name": "AirNow"
+        },
+        "isMobile": false,
+        "isMonitor": true,
+        "instruments": [
+          {
+            "id": 2,
+            "name": "Government Monitor"
+          }
+        ],
+        "sensors": [
+          {
+            "id": 4272225,
+            "name": "no ppm",
+            "parameter": {
+              "id": 35,
+              "name": "no",
+              "units": "ppm",
+              "displayName": "NO"
+            }
+          },
+          {
+            "id": 900,
+            "name": "no2 ppm",
+            "parameter": {
+              "id": 7,
+              "name": "no2",
+              "units": "ppm",
+              "displayName": "NO\u2082"
+            }
+          },
+          {
+            "id": 4272202,
+            "name": "nox ppm",
+            "parameter": {
+              "id": 19840,
+              "name": "nox",
+              "units": "ppm",
+              "displayName": "NOx"
+            }
+          },
+          {
+            "id": 25772,
+            "name": "pm25 \u00b5g/m\u00b3",
+            "parameter": {
+              "id": 2,
+              "name": "pm25",
+              "units": "\u00b5g/m\u00b3",
+              "displayName": "PM2.5"
+            }
+          },
+          {
+            "id": 906,
+            "name": "so2 ppm",
+            "parameter": {
+              "id": 9,
+              "name": "so2",
+              "units": "ppm",
+              "displayName": "SO\u2082"
+            }
+          }
+        ],
+        "coordinates": {
+          "latitude": 42.3489,
+          "longitude": -71.097702
+        },
+        "licenses": [
+          {
+            "id": 33,
+            "name": "US Public Domain",
+            "attribution": {
+              "name": "Unknown Governmental Organization",
+              "url": null
+            },
+            "dateFrom": "2016-01-30",
+            "dateTo": null
+          }
+        ],
+        "bounds": [
+          -71.097702,
+          42.3489,
+          -71.097702,
+          42.3489
+        ],
+        "distance": null,
+        "datetimeFirst": {
+          "utc": "2016-03-10T08:00:00Z",
+          "local": "2016-03-10T03:00:00-05:00"
+        },
+        "datetimeLast": {
+          "utc": "2026-05-19T17:00:00Z",
+          "local": "2026-05-19T13:00:00-04:00"
+        }
+      }
+    ]
+  },
+  "305": {
+    "meta": {
+      "name": "openaq-api",
+      "website": "/",
+      "page": 1,
+      "limit": 100,
+      "found": 1
+    },
+    "results": [
+      {
+        "id": 305,
+        "name": "Smithfield",
+        "locality": "CACHE",
+        "timezone": "America/Denver",
+        "country": {
+          "id": 155,
+          "code": "US",
+          "name": "United States"
+        },
+        "owner": {
+          "id": 4,
+          "name": "Unknown Governmental Organization"
+        },
+        "provider": {
+          "id": 119,
+          "name": "AirNow"
+        },
+        "isMobile": false,
+        "isMonitor": true,
+        "instruments": [
+          {
+            "id": 2,
+            "name": "Government Monitor"
+          }
+        ],
+        "sensors": [
+          {
+            "id": 4272249,
+            "name": "no ppm",
+            "parameter": {
+              "id": 35,
+              "name": "no",
+              "units": "ppm",
+              "displayName": "NO"
+            }
+          },
+          {
+            "id": 3348,
+            "name": "no2 ppm",
+            "parameter": {
+              "id": 7,
+              "name": "no2",
+              "units": "ppm",
+              "displayName": "NO\u2082"
+            }
+          },
+          {
+            "id": 4272066,
+            "name": "nox ppm",
+            "parameter": {
+              "id": 19840,
+              "name": "nox",
+              "units": "ppm",
+              "displayName": "NOx"
+            }
+          },
+          {
+            "id": 3347,
+            "name": "o3 ppm",
+            "parameter": {
+              "id": 10,
+              "name": "o3",
+              "units": "ppm",
+              "displayName": "O\u2083"
+            }
+          },
+          {
+            "id": 518,
+            "name": "pm10 \u00b5g/m\u00b3",
+            "parameter": {
+              "id": 1,
+              "name": "pm10",
+              "units": "\u00b5g/m\u00b3",
+              "displayName": "PM10"
+            }
+          },
+          {
+            "id": 3346,
+            "name": "pm25 \u00b5g/m\u00b3",
+            "parameter": {
+              "id": 2,
+              "name": "pm25",
+              "units": "\u00b5g/m\u00b3",
+              "displayName": "PM2.5"
+            }
+          }
+        ],
+        "coordinates": {
+          "latitude": 41.842778,
+          "longitude": -111.85193999999998
+        },
+        "licenses": [
+          {
+            "id": 33,
+            "name": "US Public Domain",
+            "attribution": {
+              "name": "Unknown Governmental Organization",
+              "url": null
+            },
+            "dateFrom": "2016-01-30",
+            "dateTo": null
+          }
+        ],
+        "bounds": [
+          -111.85193999999998,
+          41.842778,
+          -111.85193999999998,
+          41.842778
+        ],
+        "distance": null,
+        "datetimeFirst": {
+          "utc": "2016-03-06T20:00:00Z",
+          "local": "2016-03-06T13:00:00-07:00"
+        },
+        "datetimeLast": {
+          "utc": "2026-05-19T17:00:00Z",
+          "local": "2026-05-19T11:00:00-06:00"
+        }
+      }
+    ]
+  },
+  "559": {
+    "meta": {
+      "name": "openaq-api",
+      "website": "/",
+      "page": 1,
+      "limit": 100,
+      "found": 1
+    },
+    "results": [
+      {
+        "id": 559,
+        "name": "Fall River",
+        "locality": "Providence-New Bedford-Fall River",
+        "timezone": "America/New_York",
+        "country": {
+          "id": 155,
+          "code": "US",
+          "name": "United States"
+        },
+        "owner": {
+          "id": 4,
+          "name": "Unknown Governmental Organization"
+        },
+        "provider": {
+          "id": 119,
+          "name": "AirNow"
+        },
+        "isMobile": false,
+        "isMonitor": true,
+        "instruments": [
+          {
+            "id": 2,
+            "name": "Government Monitor"
+          }
+        ],
+        "sensors": [
+          {
+            "id": 998,
+            "name": "o3 ppm",
+            "parameter": {
+              "id": 10,
+              "name": "o3",
+              "units": "ppm",
+              "displayName": "O\u2083"
+            }
+          },
+          {
+            "id": 977,
+            "name": "pm25 \u00b5g/m\u00b3",
+            "parameter": {
+              "id": 2,
+              "name": "pm25",
+              "units": "\u00b5g/m\u00b3",
+              "displayName": "PM2.5"
+            }
+          },
+          {
+            "id": 979,
+            "name": "so2 ppm",
+            "parameter": {
+              "id": 9,
+              "name": "so2",
+              "units": "ppm",
+              "displayName": "SO\u2082"
+            }
+          }
+        ],
+        "coordinates": {
+          "latitude": 41.6833,
+          "longitude": -71.169701
+        },
+        "licenses": [
+          {
+            "id": 33,
+            "name": "US Public Domain",
+            "attribution": {
+              "name": "Unknown Governmental Organization",
+              "url": null
+            },
+            "dateFrom": "2016-01-30",
+            "dateTo": null
+          }
+        ],
+        "bounds": [
+          -71.169701,
+          41.6833,
+          -71.169701,
+          41.6833
+        ],
+        "distance": null,
+        "datetimeFirst": {
+          "utc": "2016-03-10T08:00:00Z",
+          "local": "2016-03-10T03:00:00-05:00"
+        },
+        "datetimeLast": {
+          "utc": "2026-05-19T17:00:00Z",
+          "local": "2026-05-19T13:00:00-04:00"
+        }
+      }
+    ]
+  },
+  "550": {
+    "meta": {
+      "name": "openaq-api",
+      "website": "/",
+      "page": 1,
+      "limit": 100,
+      "found": 1
+    },
+    "results": [
+      {
+        "id": 550,
+        "name": "Glendale Community C",
+        "locality": "Phoenix-Mesa-Scottsdale",
+        "timezone": "America/Phoenix",
+        "country": {
+          "id": 155,
+          "code": "US",
+          "name": "United States"
+        },
+        "owner": {
+          "id": 4,
+          "name": "Unknown Governmental Organization"
+        },
+        "provider": {
+          "id": 119,
+          "name": "AirNow"
+        },
+        "isMobile": false,
+        "isMonitor": true,
+        "instruments": [
+          {
+            "id": 2,
+            "name": "Government Monitor"
+          }
+        ],
+        "sensors": [
+          {
+            "id": 959,
+            "name": "o3 ppm",
+            "parameter": {
+              "id": 10,
+              "name": "o3",
+              "units": "ppm",
+              "displayName": "O\u2083"
+            }
+          },
+          {
+            "id": 962,
+            "name": "pm10 \u00b5g/m\u00b3",
+            "parameter": {
+              "id": 1,
+              "name": "pm10",
+              "units": "\u00b5g/m\u00b3",
+              "displayName": "PM10"
+            }
+          },
+          {
+            "id": 964,
+            "name": "pm25 \u00b5g/m\u00b3",
+            "parameter": {
+              "id": 2,
+              "name": "pm25",
+              "units": "\u00b5g/m\u00b3",
+              "displayName": "PM2.5"
+            }
+          }
+        ],
+        "coordinates": {
+          "latitude": 33.5694,
+          "longitude": -112.1915
+        },
+        "licenses": [
+          {
+            "id": 33,
+            "name": "US Public Domain",
+            "attribution": {
+              "name": "Unknown Governmental Organization",
+              "url": null
+            },
+            "dateFrom": "2016-01-30",
+            "dateTo": null
+          }
+        ],
+        "bounds": [
+          -112.1915,
+          33.5694,
+          -112.1915,
+          33.5694
+        ],
+        "distance": null,
+        "datetimeFirst": {
+          "utc": "2016-03-10T08:00:00Z",
+          "local": "2016-03-10T01:00:00-07:00"
+        },
+        "datetimeLast": {
+          "utc": "2026-05-19T17:00:00Z",
+          "local": "2026-05-19T10:00:00-07:00"
+        }
+      }
+    ]
+  },
+  "358": {
+    "meta": {
+      "name": "openaq-api",
+      "website": "/",
+      "page": 1,
+      "limit": 100,
+      "found": 1
+    },
+    "results": [
+      {
+        "id": 358,
+        "name": "Albemarle HS",
+        "locality": "Charlottesville",
+        "timezone": "America/New_York",
+        "country": {
+          "id": 155,
+          "code": "US",
+          "name": "United States"
+        },
+        "owner": {
+          "id": 4,
+          "name": "Unknown Governmental Organization"
+        },
+        "provider": {
+          "id": 119,
+          "name": "AirNow"
+        },
+        "isMobile": false,
+        "isMonitor": true,
+        "instruments": [
+          {
+            "id": 2,
+            "name": "Government Monitor"
+          }
+        ],
+        "sensors": [
+          {
+            "id": 2243,
+            "name": "o3 ppm",
+            "parameter": {
+              "id": 10,
+              "name": "o3",
+              "units": "ppm",
+              "displayName": "O\u2083"
+            }
+          },
+          {
+            "id": 611,
+            "name": "pm25 \u00b5g/m\u00b3",
+            "parameter": {
+              "id": 2,
+              "name": "pm25",
+              "units": "\u00b5g/m\u00b3",
+              "displayName": "PM2.5"
+            }
+          }
+        ],
+        "coordinates": {
+          "latitude": 38.07657,
+          "longitude": -78.50397
+        },
+        "licenses": [
+          {
+            "id": 33,
+            "name": "US Public Domain",
+            "attribution": {
+              "name": "Unknown Governmental Organization",
+              "url": null
+            },
+            "dateFrom": "2016-01-30",
+            "dateTo": null
+          }
+        ],
+        "bounds": [
+          -78.50397,
+          38.07657,
+          -78.50397,
+          38.07657
+        ],
+        "distance": null,
+        "datetimeFirst": {
+          "utc": "2016-03-06T20:00:00Z",
+          "local": "2016-03-06T15:00:00-05:00"
+        },
+        "datetimeLast": {
+          "utc": "2026-05-19T17:00:00Z",
+          "local": "2026-05-19T13:00:00-04:00"
+        }
+      }
+    ]
+  },
+  "242": {
+    "meta": {
+      "name": "openaq-api",
+      "website": "/",
+      "page": 1,
+      "limit": 100,
+      "found": 1
+    },
+    "results": [
+      {
+        "id": 242,
+        "name": "Potawatomi",
+        "locality": "FOREST",
+        "timezone": "America/Chicago",
+        "country": {
+          "id": 155,
+          "code": "US",
+          "name": "United States"
+        },
+        "owner": {
+          "id": 4,
+          "name": "Unknown Governmental Organization"
+        },
+        "provider": {
+          "id": 119,
+          "name": "AirNow"
+        },
+        "isMobile": false,
+        "isMonitor": true,
+        "instruments": [
+          {
+            "id": 2,
+            "name": "Government Monitor"
+          }
+        ],
+        "sensors": [
+          {
+            "id": 407,
+            "name": "no2 ppm",
+            "parameter": {
+              "id": 7,
+              "name": "no2",
+              "units": "ppm",
+              "displayName": "NO\u2082"
+            }
+          },
+          {
+            "id": 4089,
+            "name": "o3 ppm",
+            "parameter": {
+              "id": 10,
+              "name": "o3",
+              "units": "ppm",
+              "displayName": "O\u2083"
+            }
+          },
+          {
+            "id": 4091,
+            "name": "pm25 \u00b5g/m\u00b3",
+            "parameter": {
+              "id": 2,
+              "name": "pm25",
+              "units": "\u00b5g/m\u00b3",
+              "displayName": "PM2.5"
+            }
+          },
+          {
+            "id": 4090,
+            "name": "so2 ppm",
+            "parameter": {
+              "id": 9,
+              "name": "so2",
+              "units": "ppm",
+              "displayName": "SO\u2082"
+            }
+          }
+        ],
+        "coordinates": {
+          "latitude": 45.5639,
+          "longitude": -88.81
+        },
+        "licenses": [
+          {
+            "id": 33,
+            "name": "US Public Domain",
+            "attribution": {
+              "name": "Unknown Governmental Organization",
+              "url": null
+            },
+            "dateFrom": "2016-01-30",
+            "dateTo": null
+          }
+        ],
+        "bounds": [
+          -88.81,
+          45.5639,
+          -88.81,
+          45.5639
+        ],
+        "distance": null,
+        "datetimeFirst": {
+          "utc": "2016-03-06T20:00:00Z",
+          "local": "2016-03-06T14:00:00-06:00"
+        },
+        "datetimeLast": {
+          "utc": "2026-05-19T17:00:00Z",
+          "local": "2026-05-19T12:00:00-05:00"
+        }
+      }
+    ]
+  },
+  "466": {
+    "meta": {
+      "name": "openaq-api",
+      "website": "/",
+      "page": 1,
+      "limit": 100,
+      "found": 1
+    },
+    "results": [
+      {
+        "id": 466,
+        "name": "Brockton",
+        "locality": "Boston-Cambridge-Quincy",
+        "timezone": "America/New_York",
+        "country": {
+          "id": 155,
+          "code": "US",
+          "name": "United States"
+        },
+        "owner": {
+          "id": 4,
+          "name": "Unknown Governmental Organization"
+        },
+        "provider": {
+          "id": 119,
+          "name": "AirNow"
+        },
+        "isMobile": false,
+        "isMonitor": true,
+        "instruments": [
+          {
+            "id": 2,
+            "name": "Government Monitor"
+          }
+        ],
+        "sensors": [
+          {
+            "id": 806,
+            "name": "o3 ppm",
+            "parameter": {
+              "id": 10,
+              "name": "o3",
+              "units": "ppm",
+              "displayName": "O\u2083"
+            }
+          },
+          {
+            "id": 808,
+            "name": "pm25 \u00b5g/m\u00b3",
+            "parameter": {
+              "id": 2,
+              "name": "pm25",
+              "units": "\u00b5g/m\u00b3",
+              "displayName": "PM2.5"
+            }
+          }
+        ],
+        "coordinates": {
+          "latitude": 42.065119,
+          "longitude": -71.012686
+        },
+        "licenses": [
+          {
+            "id": 33,
+            "name": "US Public Domain",
+            "attribution": {
+              "name": "Unknown Governmental Organization",
+              "url": null
+            },
+            "dateFrom": "2016-01-30",
+            "dateTo": null
+          }
+        ],
+        "bounds": [
+          -71.012686,
+          42.065119,
+          -71.012686,
+          42.065119
+        ],
+        "distance": null,
+        "datetimeFirst": {
+          "utc": "2016-03-10T08:00:00Z",
+          "local": "2016-03-10T03:00:00-05:00"
+        },
+        "datetimeLast": {
+          "utc": "2026-05-19T17:00:00Z",
+          "local": "2026-05-19T13:00:00-04:00"
+        }
+      }
+    ]
+  },
+  "603": {
+    "meta": {
+      "name": "openaq-api",
+      "website": "/",
+      "page": 1,
+      "limit": 100,
+      "found": 1
+    },
+    "results": [
+      {
+        "id": 603,
+        "name": "Yuma Supersite",
+        "locality": "Yuma",
+        "timezone": "America/Phoenix",
+        "country": {
+          "id": 155,
+          "code": "US",
+          "name": "United States"
+        },
+        "owner": {
+          "id": 4,
+          "name": "Unknown Governmental Organization"
+        },
+        "provider": {
+          "id": 119,
+          "name": "AirNow"
+        },
+        "isMobile": false,
+        "isMonitor": true,
+        "instruments": [
+          {
+            "id": 2,
+            "name": "Government Monitor"
+          }
+        ],
+        "sensors": [
+          {
+            "id": 1071,
+            "name": "o3 ppm",
+            "parameter": {
+              "id": 10,
+              "name": "o3",
+              "units": "ppm",
+              "displayName": "O\u2083"
+            }
+          },
+          {
+            "id": 1057,
+            "name": "pm10 \u00b5g/m\u00b3",
+            "parameter": {
+              "id": 1,
+              "name": "pm10",
+              "units": "\u00b5g/m\u00b3",
+              "displayName": "PM10"
+            }
+          },
+          {
+            "id": 1074,
+            "name": "pm25 \u00b5g/m\u00b3",
+            "parameter": {
+              "id": 2,
+              "name": "pm25",
+              "units": "\u00b5g/m\u00b3",
+              "displayName": "PM2.5"
+            }
+          }
+        ],
+        "coordinates": {
+          "latitude": 32.690277,
+          "longitude": -114.614441
+        },
+        "licenses": [
+          {
+            "id": 33,
+            "name": "US Public Domain",
+            "attribution": {
+              "name": "Unknown Governmental Organization",
+              "url": null
+            },
+            "dateFrom": "2016-01-30",
+            "dateTo": null
+          }
+        ],
+        "bounds": [
+          -114.614441,
+          32.690277,
+          -114.614441,
+          32.690277
+        ],
+        "distance": null,
+        "datetimeFirst": {
+          "utc": "2016-03-10T08:00:00Z",
+          "local": "2016-03-10T01:00:00-07:00"
+        },
+        "datetimeLast": {
+          "utc": "2026-05-19T17:00:00Z",
+          "local": "2026-05-19T10:00:00-07:00"
+        }
+      }
+    ]
+  },
+  "541": {
+    "meta": {
+      "name": "openaq-api",
+      "website": "/",
+      "page": 1,
+      "limit": 100,
+      "found": 1
+    },
+    "results": [
+      {
+        "id": 541,
+        "name": "Mesa - Brooks Reserv",
+        "locality": "Phoenix-Mesa-Scottsdale",
+        "timezone": "America/Phoenix",
+        "country": {
+          "id": 155,
+          "code": "US",
+          "name": "United States"
+        },
+        "owner": {
+          "id": 4,
+          "name": "Unknown Governmental Organization"
+        },
+        "provider": {
+          "id": 119,
+          "name": "AirNow"
+        },
+        "isMobile": false,
+        "isMonitor": true,
+        "instruments": [
+          {
+            "id": 2,
+            "name": "Government Monitor"
+          }
+        ],
+        "sensors": [
+          {
+            "id": 25248,
+            "name": "co ppm",
+            "parameter": {
+              "id": 8,
+              "name": "co",
+              "units": "ppm",
+              "displayName": "CO"
+            }
+          },
+          {
+            "id": 945,
+            "name": "o3 ppm",
+            "parameter": {
+              "id": 10,
+              "name": "o3",
+              "units": "ppm",
+              "displayName": "O\u2083"
+            }
+          },
+          {
+            "id": 944,
+            "name": "pm10 \u00b5g/m\u00b3",
+            "parameter": {
+              "id": 1,
+              "name": "pm10",
+              "units": "\u00b5g/m\u00b3",
+              "displayName": "PM10"
+            }
+          },
+          {
+            "id": 943,
+            "name": "pm25 \u00b5g/m\u00b3",
+            "parameter": {
+              "id": 2,
+              "name": "pm25",
+              "units": "\u00b5g/m\u00b3",
+              "displayName": "PM2.5"
+            }
+          }
+        ],
+        "coordinates": {
+          "latitude": 33.4105,
+          "longitude": -111.8651
+        },
+        "licenses": [
+          {
+            "id": 33,
+            "name": "US Public Domain",
+            "attribution": {
+              "name": "Unknown Governmental Organization",
+              "url": null
+            },
+            "dateFrom": "2016-01-30",
+            "dateTo": null
+          }
+        ],
+        "bounds": [
+          -111.8651,
+          33.4105,
+          -111.8651,
+          33.4105
+        ],
+        "distance": null,
+        "datetimeFirst": {
+          "utc": "2016-03-10T08:00:00Z",
+          "local": "2016-03-10T01:00:00-07:00"
+        },
+        "datetimeLast": {
+          "utc": "2026-05-19T17:00:00Z",
+          "local": "2026-05-19T10:00:00-07:00"
+        }
+      }
+    ]
+  },
+  "234": {
+    "meta": {
+      "name": "openaq-api",
+      "website": "/",
+      "page": 1,
+      "limit": 100,
+      "found": 1
+    },
+    "results": [
+      {
+        "id": 234,
+        "name": "Enterprise - US Fore",
+        "locality": "WALLOWA",
+        "timezone": "America/Los_Angeles",
+        "country": {
+          "id": 155,
+          "code": "US",
+          "name": "United States"
+        },
+        "owner": {
+          "id": 4,
+          "name": "Unknown Governmental Organization"
+        },
+        "provider": {
+          "id": 119,
+          "name": "AirNow"
+        },
+        "isMobile": false,
+        "isMonitor": true,
+        "instruments": [
+          {
+            "id": 2,
+            "name": "Government Monitor"
+          }
+        ],
+        "sensors": [
+          {
+            "id": 379,
+            "name": "pm25 \u00b5g/m\u00b3",
+            "parameter": {
+              "id": 2,
+              "name": "pm25",
+              "units": "\u00b5g/m\u00b3",
+              "displayName": "PM2.5"
+            }
+          }
+        ],
+        "coordinates": {
+          "latitude": 45.426351,
+          "longitude": -117.296066
+        },
+        "licenses": [
+          {
+            "id": 33,
+            "name": "US Public Domain",
+            "attribution": {
+              "name": "Unknown Governmental Organization",
+              "url": null
+            },
+            "dateFrom": "2016-01-30",
+            "dateTo": null
+          }
+        ],
+        "bounds": [
+          -117.296066,
+          45.426351,
+          -117.296066,
+          45.426351
+        ],
+        "distance": null,
+        "datetimeFirst": {
+          "utc": "2016-03-10T09:00:00Z",
+          "local": "2016-03-10T01:00:00-08:00"
+        },
+        "datetimeLast": {
+          "utc": "2026-05-19T17:00:00Z",
+          "local": "2026-05-19T10:00:00-07:00"
+        }
+      }
+    ]
+  },
+  "526": {
+    "meta": {
+      "name": "openaq-api",
+      "website": "/",
+      "page": 1,
+      "limit": 100,
+      "found": 1
+    },
+    "results": [
+      {
+        "id": 526,
+        "name": "Tempe",
+        "locality": "Phoenix-Mesa-Scottsdale",
+        "timezone": "America/Phoenix",
+        "country": {
+          "id": 155,
+          "code": "US",
+          "name": "United States"
+        },
+        "owner": {
+          "id": 4,
+          "name": "Unknown Governmental Organization"
+        },
+        "provider": {
+          "id": 119,
+          "name": "AirNow"
+        },
+        "isMobile": false,
+        "isMonitor": true,
+        "instruments": [
+          {
+            "id": 2,
+            "name": "Government Monitor"
+          }
+        ],
+        "sensors": [
+          {
+            "id": 921,
+            "name": "o3 ppm",
+            "parameter": {
+              "id": 10,
+              "name": "o3",
+              "units": "ppm",
+              "displayName": "O\u2083"
+            }
+          },
+          {
+            "id": 918,
+            "name": "pm10 \u00b5g/m\u00b3",
+            "parameter": {
+              "id": 1,
+              "name": "pm10",
+              "units": "\u00b5g/m\u00b3",
+              "displayName": "PM10"
+            }
+          },
+          {
+            "id": 910,
+            "name": "pm25 \u00b5g/m\u00b3",
+            "parameter": {
+              "id": 2,
+              "name": "pm25",
+              "units": "\u00b5g/m\u00b3",
+              "displayName": "PM2.5"
+            }
+          }
+        ],
+        "coordinates": {
+          "latitude": 33.4124,
+          "longitude": -111.9347
+        },
+        "licenses": [
+          {
+            "id": 33,
+            "name": "US Public Domain",
+            "attribution": {
+              "name": "Unknown Governmental Organization",
+              "url": null
+            },
+            "dateFrom": "2016-01-30",
+            "dateTo": null
+          }
+        ],
+        "bounds": [
+          -111.9347,
+          33.4124,
+          -111.9347,
+          33.4124
+        ],
+        "distance": null,
+        "datetimeFirst": {
+          "utc": "2016-03-10T08:00:00Z",
+          "local": "2016-03-10T01:00:00-07:00"
+        },
+        "datetimeLast": {
+          "utc": "2026-05-19T17:00:00Z",
+          "local": "2026-05-19T10:00:00-07:00"
+        }
+      }
+    ]
+  },
+  "452": {
+    "meta": {
+      "name": "openaq-api",
+      "website": "/",
+      "page": 1,
+      "limit": 100,
+      "found": 1
+    },
+    "results": [
+      {
+        "id": 452,
+        "name": "Boston - Von Hillern",
+        "locality": "Boston-Cambridge-Quincy",
+        "timezone": "America/New_York",
+        "country": {
+          "id": 155,
+          "code": "US",
+          "name": "United States"
+        },
+        "owner": {
+          "id": 4,
+          "name": "Unknown Governmental Organization"
+        },
+        "provider": {
+          "id": 119,
+          "name": "AirNow"
+        },
+        "isMobile": false,
+        "isMonitor": true,
+        "instruments": [
+          {
+            "id": 2,
+            "name": "Government Monitor"
+          }
+        ],
+        "sensors": [
+          {
+            "id": 784,
+            "name": "co ppm",
+            "parameter": {
+              "id": 8,
+              "name": "co",
+              "units": "ppm",
+              "displayName": "CO"
+            }
+          },
+          {
+            "id": 4272209,
+            "name": "no ppm",
+            "parameter": {
+              "id": 35,
+              "name": "no",
+              "units": "ppm",
+              "displayName": "NO"
+            }
+          },
+          {
+            "id": 785,
+            "name": "no2 ppm",
+            "parameter": {
+              "id": 7,
+              "name": "no2",
+              "units": "ppm",
+              "displayName": "NO\u2082"
+            }
+          },
+          {
+            "id": 4272244,
+            "name": "nox ppm",
+            "parameter": {
+              "id": 19840,
+              "name": "nox",
+              "units": "ppm",
+              "displayName": "NOx"
+            }
+          },
+          {
+            "id": 786,
+            "name": "pm25 \u00b5g/m\u00b3",
+            "parameter": {
+              "id": 2,
+              "name": "pm25",
+              "units": "\u00b5g/m\u00b3",
+              "displayName": "PM2.5"
+            }
+          }
+        ],
+        "coordinates": {
+          "latitude": 42.325197,
+          "longitude": -71.056056
+        },
+        "licenses": [
+          {
+            "id": 33,
+            "name": "US Public Domain",
+            "attribution": {
+              "name": "Unknown Governmental Organization",
+              "url": null
+            },
+            "dateFrom": "2016-01-30",
+            "dateTo": null
+          }
+        ],
+        "bounds": [
+          -71.056056,
+          42.325197,
+          -71.056056,
+          42.325197
+        ],
+        "distance": null,
+        "datetimeFirst": {
+          "utc": "2016-03-10T08:00:00Z",
+          "local": "2016-03-10T03:00:00-05:00"
+        },
+        "datetimeLast": {
+          "utc": "2026-05-19T17:00:00Z",
+          "local": "2026-05-19T13:00:00-04:00"
+        }
+      }
+    ]
+  },
+  "514": {
+    "meta": {
+      "name": "openaq-api",
+      "website": "/",
+      "page": 1,
+      "limit": 100,
+      "found": 1
+    },
+    "results": [
+      {
+        "id": 514,
+        "name": "South Phoenix",
+        "locality": "Phoenix-Mesa-Scottsdale",
+        "timezone": "America/Phoenix",
+        "country": {
+          "id": 155,
+          "code": "US",
+          "name": "United States"
+        },
+        "owner": {
+          "id": 4,
+          "name": "Unknown Governmental Organization"
+        },
+        "provider": {
+          "id": 119,
+          "name": "AirNow"
+        },
+        "isMobile": false,
+        "isMonitor": true,
+        "instruments": [
+          {
+            "id": 2,
+            "name": "Government Monitor"
+          }
+        ],
+        "sensors": [
+          {
+            "id": 25800,
+            "name": "co ppm",
+            "parameter": {
+              "id": 8,
+              "name": "co",
+              "units": "ppm",
+              "displayName": "CO"
+            }
+          },
+          {
+            "id": 886,
+            "name": "o3 ppm",
+            "parameter": {
+              "id": 10,
+              "name": "o3",
+              "units": "ppm",
+              "displayName": "O\u2083"
+            }
+          },
+          {
+            "id": 888,
+            "name": "pm10 \u00b5g/m\u00b3",
+            "parameter": {
+              "id": 1,
+              "name": "pm10",
+              "units": "\u00b5g/m\u00b3",
+              "displayName": "PM10"
+            }
+          },
+          {
+            "id": 890,
+            "name": "pm25 \u00b5g/m\u00b3",
+            "parameter": {
+              "id": 2,
+              "name": "pm25",
+              "units": "\u00b5g/m\u00b3",
+              "displayName": "PM2.5"
+            }
+          }
+        ],
+        "coordinates": {
+          "latitude": 33.4033,
+          "longitude": -112.0731
+        },
+        "licenses": [
+          {
+            "id": 33,
+            "name": "US Public Domain",
+            "attribution": {
+              "name": "Unknown Governmental Organization",
+              "url": null
+            },
+            "dateFrom": "2016-01-30",
+            "dateTo": null
+          }
+        ],
+        "bounds": [
+          -112.0731,
+          33.4033,
+          -112.0731,
+          33.4033
+        ],
+        "distance": null,
+        "datetimeFirst": {
+          "utc": "2016-03-10T08:00:00Z",
+          "local": "2016-03-10T01:00:00-07:00"
+        },
+        "datetimeLast": {
+          "utc": "2026-05-19T17:00:00Z",
+          "local": "2026-05-19T10:00:00-07:00"
+        }
+      }
+    ]
+  },
+  "239": {
+    "meta": {
+      "name": "openaq-api",
+      "website": "/",
+      "page": 1,
+      "limit": 100,
+      "found": 1
+    },
+    "results": [
+      {
+        "id": 239,
+        "name": "Alamo Lake",
+        "locality": "LA PAZ",
+        "timezone": "America/Phoenix",
+        "country": {
+          "id": 155,
+          "code": "US",
+          "name": "United States"
+        },
+        "owner": {
+          "id": 4,
+          "name": "Unknown Governmental Organization"
+        },
+        "provider": {
+          "id": 119,
+          "name": "AirNow"
+        },
+        "isMobile": false,
+        "isMonitor": true,
+        "instruments": [
+          {
+            "id": 2,
+            "name": "Government Monitor"
+          }
+        ],
+        "sensors": [
+          {
+            "id": 1084,
+            "name": "o3 ppm",
+            "parameter": {
+              "id": 10,
+              "name": "o3",
+              "units": "ppm",
+              "displayName": "O\u2083"
+            }
+          },
+          {
+            "id": 1085,
+            "name": "pm10 \u00b5g/m\u00b3",
+            "parameter": {
+              "id": 1,
+              "name": "pm10",
+              "units": "\u00b5g/m\u00b3",
+              "displayName": "PM10"
+            }
+          },
+          {
+            "id": 1061,
+            "name": "pm25 \u00b5g/m\u00b3",
+            "parameter": {
+              "id": 2,
+              "name": "pm25",
+              "units": "\u00b5g/m\u00b3",
+              "displayName": "PM2.5"
+            }
+          },
+          {
+            "id": 403,
+            "name": "so2 ppm",
+            "parameter": {
+              "id": 9,
+              "name": "so2",
+              "units": "ppm",
+              "displayName": "SO\u2082"
+            }
+          }
+        ],
+        "coordinates": {
+          "latitude": 34.243889,
+          "longitude": -113.558611
+        },
+        "licenses": [
+          {
+            "id": 33,
+            "name": "US Public Domain",
+            "attribution": {
+              "name": "Unknown Governmental Organization",
+              "url": null
+            },
+            "dateFrom": "2016-01-30",
+            "dateTo": null
+          }
+        ],
+        "bounds": [
+          -113.558611,
+          34.243889,
+          -113.558611,
+          34.243889
+        ],
+        "distance": null,
+        "datetimeFirst": {
+          "utc": "2016-03-10T08:00:00Z",
+          "local": "2016-03-10T01:00:00-07:00"
+        },
+        "datetimeLast": {
+          "utc": "2026-05-19T17:00:00Z",
+          "local": "2026-05-19T10:00:00-07:00"
+        }
+      }
+    ]
+  },
+  "577": {
+    "meta": {
+      "name": "openaq-api",
+      "website": "/",
+      "page": 1,
+      "limit": 100,
+      "found": 1
+    },
+    "results": [
+      {
+        "id": 577,
+        "name": "Corpus Christi Dona",
+        "locality": "Corpus Christi",
+        "timezone": "America/Chicago",
+        "country": {
+          "id": 155,
+          "code": "US",
+          "name": "United States"
+        },
+        "owner": {
+          "id": 4,
+          "name": "Unknown Governmental Organization"
+        },
+        "provider": {
+          "id": 119,
+          "name": "AirNow"
+        },
+        "isMobile": false,
+        "isMonitor": true,
+        "instruments": [
+          {
+            "id": 2,
+            "name": "Government Monitor"
+          }
+        ],
+        "sensors": [
+          {
+            "id": 7799785,
+            "name": "pm10 \u00b5g/m\u00b3",
+            "parameter": {
+              "id": 1,
+              "name": "pm10",
+              "units": "\u00b5g/m\u00b3",
+              "displayName": "PM10"
+            }
+          },
+          {
+            "id": 5077846,
+            "name": "pm25 \u00b5g/m\u00b3",
+            "parameter": {
+              "id": 2,
+              "name": "pm25",
+              "units": "\u00b5g/m\u00b3",
+              "displayName": "PM2.5"
+            }
+          }
+        ],
+        "coordinates": {
+          "latitude": 27.811814,
+          "longitude": -97.4657
+        },
+        "licenses": [
+          {
+            "id": 33,
+            "name": "US Public Domain",
+            "attribution": {
+              "name": "Unknown Governmental Organization",
+              "url": null
+            },
+            "dateFrom": "2016-01-30",
+            "dateTo": null
+          }
+        ],
+        "bounds": [
+          -97.4657,
+          27.811814,
+          -97.4657,
+          27.811814
+        ],
+        "distance": null,
+        "datetimeFirst": {
+          "utc": "2023-05-07T01:00:00Z",
+          "local": "2023-05-06T20:00:00-05:00"
+        },
+        "datetimeLast": {
+          "utc": "2026-05-19T17:00:00Z",
+          "local": "2026-05-19T12:00:00-05:00"
+        }
+      }
+    ]
+  },
+  "339": {
+    "meta": {
+      "name": "openaq-api",
+      "website": "/",
+      "page": 1,
+      "limit": 100,
+      "found": 1
+    },
+    "results": [
+      {
+        "id": 339,
+        "name": "Waco C1037",
+        "locality": "Waco",
+        "timezone": "America/Chicago",
+        "country": {
+          "id": 155,
+          "code": "US",
+          "name": "United States"
+        },
+        "owner": {
+          "id": 4,
+          "name": "Unknown Governmental Organization"
+        },
+        "provider": {
+          "id": 119,
+          "name": "AirNow"
+        },
+        "isMobile": false,
+        "isMonitor": true,
+        "instruments": [
+          {
+            "id": 2,
+            "name": "Government Monitor"
+          }
+        ],
+        "sensors": [
+          {
+            "id": 2583,
+            "name": "o3 ppm",
+            "parameter": {
+              "id": 10,
+              "name": "o3",
+              "units": "ppm",
+              "displayName": "O\u2083"
+            }
+          },
+          {
+            "id": 582,
+            "name": "pm25 \u00b5g/m\u00b3",
+            "parameter": {
+              "id": 2,
+              "name": "pm25",
+              "units": "\u00b5g/m\u00b3",
+              "displayName": "PM2.5"
+            }
+          }
+        ],
+        "coordinates": {
+          "latitude": 31.6531,
+          "longitude": -97.0706
+        },
+        "licenses": [
+          {
+            "id": 33,
+            "name": "US Public Domain",
+            "attribution": {
+              "name": "Unknown Governmental Organization",
+              "url": null
+            },
+            "dateFrom": "2016-01-30",
+            "dateTo": null
+          }
+        ],
+        "bounds": [
+          -97.0706,
+          31.6531,
+          -97.0706,
+          31.6531
+        ],
+        "distance": null,
+        "datetimeFirst": {
+          "utc": "2016-03-06T20:00:00Z",
+          "local": "2016-03-06T14:00:00-06:00"
+        },
+        "datetimeLast": {
+          "utc": "2026-05-19T17:00:00Z",
+          "local": "2026-05-19T12:00:00-05:00"
+        }
+      }
+    ]
+  },
+  "260": {
+    "meta": {
+      "name": "openaq-api",
+      "website": "/",
+      "page": 1,
+      "limit": 100,
+      "found": 1
+    },
+    "results": [
+      {
+        "id": 260,
+        "name": "St. Joseph",
+        "locality": "St. Joseph",
+        "timezone": "America/Chicago",
+        "country": {
+          "id": 155,
+          "code": "US",
+          "name": "United States"
+        },
+        "owner": {
+          "id": 4,
+          "name": "Unknown Governmental Organization"
+        },
+        "provider": {
+          "id": 119,
+          "name": "AirNow"
+        },
+        "isMobile": false,
+        "isMonitor": true,
+        "instruments": [
+          {
+            "id": 2,
+            "name": "Government Monitor"
+          }
+        ],
+        "sensors": [
+          {
+            "id": 30041,
+            "name": "pm10 \u00b5g/m\u00b3",
+            "parameter": {
+              "id": 1,
+              "name": "pm10",
+              "units": "\u00b5g/m\u00b3",
+              "displayName": "PM10"
+            }
+          },
+          {
+            "id": 438,
+            "name": "pm25 \u00b5g/m\u00b3",
+            "parameter": {
+              "id": 2,
+              "name": "pm25",
+              "units": "\u00b5g/m\u00b3",
+              "displayName": "PM2.5"
+            }
+          }
+        ],
+        "coordinates": {
+          "latitude": 39.741667,
+          "longitude": -94.858333
+        },
+        "licenses": [
+          {
+            "id": 33,
+            "name": "US Public Domain",
+            "attribution": {
+              "name": "Unknown Governmental Organization",
+              "url": null
+            },
+            "dateFrom": "2016-01-30",
+            "dateTo": null
+          }
+        ],
+        "bounds": [
+          -94.858333,
+          39.741667,
+          -94.858333,
+          39.741667
+        ],
+        "distance": null,
+        "datetimeFirst": {
+          "utc": "2016-03-06T20:00:00Z",
+          "local": "2016-03-06T14:00:00-06:00"
+        },
+        "datetimeLast": {
+          "utc": "2026-05-19T17:00:00Z",
+          "local": "2026-05-19T12:00:00-05:00"
+        }
+      }
+    ]
+  },
+  "274": {
+    "meta": {
+      "name": "openaq-api",
+      "website": "/",
+      "page": 1,
+      "limit": 100,
+      "found": 1
+    },
+    "results": [
+      {
+        "id": 274,
+        "name": "Reading Airport",
+        "locality": "Reading",
+        "timezone": "America/New_York",
+        "country": {
+          "id": 155,
+          "code": "US",
+          "name": "United States"
+        },
+        "owner": {
+          "id": 4,
+          "name": "Unknown Governmental Organization"
+        },
+        "provider": {
+          "id": 119,
+          "name": "AirNow"
+        },
+        "isMobile": false,
+        "isMonitor": true,
+        "instruments": [
+          {
+            "id": 2,
+            "name": "Government Monitor"
+          }
+        ],
+        "sensors": [
+          {
+            "id": 4082,
+            "name": "o3 ppm",
+            "parameter": {
+              "id": 10,
+              "name": "o3",
+              "units": "ppm",
+              "displayName": "O\u2083"
+            }
+          },
+          {
+            "id": 458,
+            "name": "pm25 \u00b5g/m\u00b3",
+            "parameter": {
+              "id": 2,
+              "name": "pm25",
+              "units": "\u00b5g/m\u00b3",
+              "displayName": "PM2.5"
+            }
+          }
+        ],
+        "coordinates": {
+          "latitude": 40.3833,
+          "longitude": -75.9686
+        },
+        "licenses": [
+          {
+            "id": 33,
+            "name": "US Public Domain",
+            "attribution": {
+              "name": "Unknown Governmental Organization",
+              "url": null
+            },
+            "dateFrom": "2016-01-30",
+            "dateTo": null
+          }
+        ],
+        "bounds": [
+          -75.9686,
+          40.3833,
+          -75.9686,
+          40.3833
+        ],
+        "distance": null,
+        "datetimeFirst": {
+          "utc": "2016-03-06T20:00:00Z",
+          "local": "2016-03-06T15:00:00-05:00"
+        },
+        "datetimeLast": {
+          "utc": "2026-05-19T17:00:00Z",
+          "local": "2026-05-19T13:00:00-04:00"
+        }
+      }
+    ]
+  },
+  "442": {
+    "meta": {
+      "name": "openaq-api",
+      "website": "/",
+      "page": 1,
+      "limit": 100,
+      "found": 1
+    },
+    "results": [
+      {
+        "id": 442,
+        "name": "North Phoenix",
+        "locality": "Phoenix-Mesa-Scottsdale",
+        "timezone": "America/Phoenix",
+        "country": {
+          "id": 155,
+          "code": "US",
+          "name": "United States"
+        },
+        "owner": {
+          "id": 4,
+          "name": "Unknown Governmental Organization"
+        },
+        "provider": {
+          "id": 119,
+          "name": "AirNow"
+        },
+        "isMobile": false,
+        "isMonitor": true,
+        "instruments": [
+          {
+            "id": 2,
+            "name": "Government Monitor"
+          }
+        ],
+        "sensors": [
+          {
+            "id": 763,
+            "name": "o3 ppm",
+            "parameter": {
+              "id": 10,
+              "name": "o3",
+              "units": "ppm",
+              "displayName": "O\u2083"
+            }
+          },
+          {
+            "id": 764,
+            "name": "pm10 \u00b5g/m\u00b3",
+            "parameter": {
+              "id": 1,
+              "name": "pm10",
+              "units": "\u00b5g/m\u00b3",
+              "displayName": "PM10"
+            }
+          },
+          {
+            "id": 765,
+            "name": "pm25 \u00b5g/m\u00b3",
+            "parameter": {
+              "id": 2,
+              "name": "pm25",
+              "units": "\u00b5g/m\u00b3",
+              "displayName": "PM2.5"
+            }
+          }
+        ],
+        "coordinates": {
+          "latitude": 33.560299,
+          "longitude": -112.066299
+        },
+        "licenses": [
+          {
+            "id": 33,
+            "name": "US Public Domain",
+            "attribution": {
+              "name": "Unknown Governmental Organization",
+              "url": null
+            },
+            "dateFrom": "2016-01-30",
+            "dateTo": null
+          }
+        ],
+        "bounds": [
+          -112.066299,
+          33.560299,
+          -112.066299,
+          33.560299
+        ],
+        "distance": null,
+        "datetimeFirst": {
+          "utc": "2016-03-10T08:00:00Z",
+          "local": "2016-03-10T01:00:00-07:00"
+        },
+        "datetimeLast": {
+          "utc": "2026-05-19T17:00:00Z",
+          "local": "2026-05-19T10:00:00-07:00"
+        }
+      }
+    ]
+  },
+  "259": {
+    "meta": {
+      "name": "openaq-api",
+      "website": "/",
+      "page": 1,
+      "limit": 100,
+      "found": 1
+    },
+    "results": [
+      {
+        "id": 259,
+        "name": "Troost",
+        "locality": "Kansas City",
+        "timezone": "America/Chicago",
+        "country": {
+          "id": 155,
+          "code": "US",
+          "name": "United States"
+        },
+        "owner": {
+          "id": 4,
+          "name": "Unknown Governmental Organization"
+        },
+        "provider": {
+          "id": 119,
+          "name": "AirNow"
+        },
+        "isMobile": false,
+        "isMonitor": true,
+        "instruments": [
+          {
+            "id": 2,
+            "name": "Government Monitor"
+          }
+        ],
+        "sensors": [
+          {
+            "id": 4272360,
+            "name": "no ppm",
+            "parameter": {
+              "id": 35,
+              "name": "no",
+              "units": "ppm",
+              "displayName": "NO"
+            }
+          },
+          {
+            "id": 435,
+            "name": "no2 ppm",
+            "parameter": {
+              "id": 7,
+              "name": "no2",
+              "units": "ppm",
+              "displayName": "NO\u2082"
+            }
+          },
+          {
+            "id": 4272405,
+            "name": "nox ppm",
+            "parameter": {
+              "id": 19840,
+              "name": "nox",
+              "units": "ppm",
+              "displayName": "NOx"
+            }
+          },
+          {
+            "id": 5536,
+            "name": "pm10 \u00b5g/m\u00b3",
+            "parameter": {
+              "id": 1,
+              "name": "pm10",
+              "units": "\u00b5g/m\u00b3",
+              "displayName": "PM10"
+            }
+          },
+          {
+            "id": 437,
+            "name": "pm25 \u00b5g/m\u00b3",
+            "parameter": {
+              "id": 2,
+              "name": "pm25",
+              "units": "\u00b5g/m\u00b3",
+              "displayName": "PM2.5"
+            }
+          },
+          {
+            "id": 436,
+            "name": "so2 ppm",
+            "parameter": {
+              "id": 9,
+              "name": "so2",
+              "units": "ppm",
+              "displayName": "SO\u2082"
+            }
+          }
+        ],
+        "coordinates": {
+          "latitude": 39.10465,
+          "longitude": -94.57055
+        },
+        "licenses": [
+          {
+            "id": 33,
+            "name": "US Public Domain",
+            "attribution": {
+              "name": "Unknown Governmental Organization",
+              "url": null
+            },
+            "dateFrom": "2016-01-30",
+            "dateTo": null
+          }
+        ],
+        "bounds": [
+          -94.57055,
+          39.10465,
+          -94.57055,
+          39.10465
+        ],
+        "distance": null,
+        "datetimeFirst": {
+          "utc": "2016-03-06T20:00:00Z",
+          "local": "2016-03-06T14:00:00-06:00"
+        },
+        "datetimeLast": {
+          "utc": "2026-05-19T17:00:00Z",
+          "local": "2026-05-19T12:00:00-05:00"
+        }
+      }
+    ]
+  },
+  "426": {
+    "meta": {
+      "name": "openaq-api",
+      "website": "/",
+      "page": 1,
+      "limit": 100,
+      "found": 1
+    },
+    "results": [
+      {
+        "id": 426,
+        "name": "Burdens Creek",
+        "locality": "Durham",
+        "timezone": "America/New_York",
+        "country": {
+          "id": 155,
+          "code": "US",
+          "name": "United States"
+        },
+        "owner": {
+          "id": 4,
+          "name": "Unknown Governmental Organization"
+        },
+        "provider": {
+          "id": 119,
+          "name": "AirNow"
+        },
+        "isMobile": false,
+        "isMonitor": true,
+        "instruments": [
+          {
+            "id": 2,
+            "name": "Government Monitor"
+          }
+        ],
+        "sensors": [
+          {
+            "id": 1537,
+            "name": "co ppm",
+            "parameter": {
+              "id": 8,
+              "name": "co",
+              "units": "ppm",
+              "displayName": "CO"
+            }
+          },
+          {
+            "id": 1542,
+            "name": "no2 ppm",
+            "parameter": {
+              "id": 7,
+              "name": "no2",
+              "units": "ppm",
+              "displayName": "NO\u2082"
+            }
+          },
+          {
+            "id": 1041,
+            "name": "o3 ppm",
+            "parameter": {
+              "id": 10,
+              "name": "o3",
+              "units": "ppm",
+              "displayName": "O\u2083"
+            }
+          },
+          {
+            "id": 739,
+            "name": "pm10 \u00b5g/m\u00b3",
+            "parameter": {
+              "id": 1,
+              "name": "pm10",
+              "units": "\u00b5g/m\u00b3",
+              "displayName": "PM10"
+            }
+          },
+          {
+            "id": 1540,
+            "name": "pm25 \u00b5g/m\u00b3",
+            "parameter": {
+              "id": 2,
+              "name": "pm25",
+              "units": "\u00b5g/m\u00b3",
+              "displayName": "PM2.5"
+            }
+          },
+          {
+            "id": 1531,
+            "name": "so2 ppm",
+            "parameter": {
+              "id": 9,
+              "name": "so2",
+              "units": "ppm",
+              "displayName": "SO\u2082"
+            }
+          }
+        ],
+        "coordinates": {
+          "latitude": 35.889402,
+          "longitude": -78.8747
+        },
+        "licenses": [
+          {
+            "id": 33,
+            "name": "US Public Domain",
+            "attribution": {
+              "name": "Unknown Governmental Organization",
+              "url": null
+            },
+            "dateFrom": "2016-01-30",
+            "dateTo": null
+          }
+        ],
+        "bounds": [
+          -78.8747,
+          35.889402,
+          -78.8747,
+          35.889402
+        ],
+        "distance": null,
+        "datetimeFirst": {
+          "utc": "2016-03-06T20:00:00Z",
+          "local": "2016-03-06T15:00:00-05:00"
+        },
+        "datetimeLast": {
+          "utc": "2026-05-19T17:00:00Z",
+          "local": "2026-05-19T13:00:00-04:00"
+        }
+      }
+    ]
+  },
+  "410": {
+    "meta": {
+      "name": "openaq-api",
+      "website": "/",
+      "page": 1,
+      "limit": 100,
+      "found": 1
+    },
+    "results": [
+      {
+        "id": 410,
+        "name": "West Phoenix",
+        "locality": "Phoenix-Mesa-Scottsdale",
+        "timezone": "America/Phoenix",
+        "country": {
+          "id": 155,
+          "code": "US",
+          "name": "United States"
+        },
+        "owner": {
+          "id": 4,
+          "name": "Unknown Governmental Organization"
+        },
+        "provider": {
+          "id": 119,
+          "name": "AirNow"
+        },
+        "isMobile": false,
+        "isMonitor": true,
+        "instruments": [
+          {
+            "id": 2,
+            "name": "Government Monitor"
+          }
+        ],
+        "sensors": [
+          {
+            "id": 894,
+            "name": "co ppm",
+            "parameter": {
+              "id": 8,
+              "name": "co",
+              "units": "ppm",
+              "displayName": "CO"
+            }
+          },
+          {
+            "id": 889,
+            "name": "no2 ppm",
+            "parameter": {
+              "id": 7,
+              "name": "no2",
+              "units": "ppm",
+              "displayName": "NO\u2082"
+            }
+          },
+          {
+            "id": 887,
+            "name": "o3 ppm",
+            "parameter": {
+              "id": 10,
+              "name": "o3",
+              "units": "ppm",
+              "displayName": "O\u2083"
+            }
+          },
+          {
+            "id": 718,
+            "name": "pm10 \u00b5g/m\u00b3",
+            "parameter": {
+              "id": 1,
+              "name": "pm10",
+              "units": "\u00b5g/m\u00b3",
+              "displayName": "PM10"
+            }
+          },
+          {
+            "id": 719,
+            "name": "pm25 \u00b5g/m\u00b3",
+            "parameter": {
+              "id": 2,
+              "name": "pm25",
+              "units": "\u00b5g/m\u00b3",
+              "displayName": "PM2.5"
+            }
+          }
+        ],
+        "coordinates": {
+          "latitude": 33.483799,
+          "longitude": -112.14260099999998
+        },
+        "licenses": [
+          {
+            "id": 33,
+            "name": "US Public Domain",
+            "attribution": {
+              "name": "Unknown Governmental Organization",
+              "url": null
+            },
+            "dateFrom": "2016-01-30",
+            "dateTo": null
+          }
+        ],
+        "bounds": [
+          -112.14260099999998,
+          33.483799,
+          -112.14260099999998,
+          33.483799
+        ],
+        "distance": null,
+        "datetimeFirst": {
+          "utc": "2016-03-10T08:00:00Z",
+          "local": "2016-03-10T01:00:00-07:00"
+        },
+        "datetimeLast": {
+          "utc": "2026-05-19T17:00:00Z",
+          "local": "2026-05-19T10:00:00-07:00"
+        }
+      }
+    ]
+  },
+  "384": {
+    "meta": {
+      "name": "openaq-api",
+      "website": "/",
+      "page": 1,
+      "limit": 100,
+      "found": 1
+    },
+    "results": [
+      {
+        "id": 384,
+        "name": "CCNY",
+        "locality": "New York-Northern New Jersey-Long Island",
+        "timezone": "America/New_York",
+        "country": {
+          "id": 155,
+          "code": "US",
+          "name": "United States"
+        },
+        "owner": {
+          "id": 4,
+          "name": "Unknown Governmental Organization"
+        },
+        "provider": {
+          "id": 119,
+          "name": "AirNow"
+        },
+        "isMobile": false,
+        "isMonitor": true,
+        "instruments": [
+          {
+            "id": 2,
+            "name": "Government Monitor"
+          }
+        ],
+        "sensors": [
+          {
+            "id": 671,
+            "name": "o3 ppm",
+            "parameter": {
+              "id": 10,
+              "name": "o3",
+              "units": "ppm",
+              "displayName": "O\u2083"
+            }
+          },
+          {
+            "id": 673,
+            "name": "pm25 \u00b5g/m\u00b3",
+            "parameter": {
+              "id": 2,
+              "name": "pm25",
+              "units": "\u00b5g/m\u00b3",
+              "displayName": "PM2.5"
+            }
+          }
+        ],
+        "coordinates": {
+          "latitude": 40.8197,
+          "longitude": -73.9481
+        },
+        "licenses": [
+          {
+            "id": 33,
+            "name": "US Public Domain",
+            "attribution": {
+              "name": "Unknown Governmental Organization",
+              "url": null
+            },
+            "dateFrom": "2016-01-30",
+            "dateTo": null
+          }
+        ],
+        "bounds": [
+          -73.9481,
+          40.8197,
+          -73.9481,
+          40.8197
+        ],
+        "distance": null,
+        "datetimeFirst": {
+          "utc": "2016-03-12T09:00:00Z",
+          "local": "2016-03-12T04:00:00-05:00"
+        },
+        "datetimeLast": {
+          "utc": "2026-05-19T17:00:00Z",
+          "local": "2026-05-19T13:00:00-04:00"
+        }
+      }
+    ]
+  },
+  "535": {
+    "meta": {
+      "name": "openaq-api",
+      "website": "/",
+      "page": 1,
+      "limit": 100,
+      "found": 1
+    },
+    "results": [
+      {
+        "id": 535,
+        "name": "Great Falls",
+        "locality": "CASCADE",
+        "timezone": "America/Denver",
+        "country": {
+          "id": 155,
+          "code": "US",
+          "name": "United States"
+        },
+        "owner": {
+          "id": 4,
+          "name": "Unknown Governmental Organization"
+        },
+        "provider": {
+          "id": 119,
+          "name": "AirNow"
+        },
+        "isMobile": false,
+        "isMonitor": true,
+        "instruments": [
+          {
+            "id": 2,
+            "name": "Government Monitor"
+          }
+        ],
+        "sensors": [
+          {
+            "id": 929,
+            "name": "pm25 \u00b5g/m\u00b3",
+            "parameter": {
+              "id": 2,
+              "name": "pm25",
+              "units": "\u00b5g/m\u00b3",
+              "displayName": "PM2.5"
+            }
+          }
+        ],
+        "coordinates": {
+          "latitude": 47.494318,
+          "longitude": -111.303317
+        },
+        "licenses": [
+          {
+            "id": 33,
+            "name": "US Public Domain",
+            "attribution": {
+              "name": "Unknown Governmental Organization",
+              "url": null
+            },
+            "dateFrom": "2016-01-30",
+            "dateTo": null
+          }
+        ],
+        "bounds": [
+          -111.303317,
+          47.494318,
+          -111.303317,
+          47.494318
+        ],
+        "distance": null,
+        "datetimeFirst": {
+          "utc": "2016-03-10T08:00:00Z",
+          "local": "2016-03-10T01:00:00-07:00"
+        },
+        "datetimeLast": {
+          "utc": "2026-05-19T17:00:00Z",
+          "local": "2026-05-19T11:00:00-06:00"
+        }
+      }
+    ]
+  },
+  "524": {
+    "meta": {
+      "name": "openaq-api",
+      "website": "/",
+      "page": 1,
+      "limit": 100,
+      "found": 1
+    },
+    "results": [
+      {
+        "id": 524,
+        "name": "Greenfield",
+        "locality": "Springfield",
+        "timezone": "America/New_York",
+        "country": {
+          "id": 155,
+          "code": "US",
+          "name": "United States"
+        },
+        "owner": {
+          "id": 4,
+          "name": "Unknown Governmental Organization"
+        },
+        "provider": {
+          "id": 119,
+          "name": "AirNow"
+        },
+        "isMobile": false,
+        "isMonitor": true,
+        "instruments": [
+          {
+            "id": 2,
+            "name": "Government Monitor"
+          }
+        ],
+        "sensors": [
+          {
+            "id": 908,
+            "name": "o3 ppm",
+            "parameter": {
+              "id": 10,
+              "name": "o3",
+              "units": "ppm",
+              "displayName": "O\u2083"
+            }
+          },
+          {
+            "id": 907,
+            "name": "pm25 \u00b5g/m\u00b3",
+            "parameter": {
+              "id": 2,
+              "name": "pm25",
+              "units": "\u00b5g/m\u00b3",
+              "displayName": "PM2.5"
+            }
+          }
+        ],
+        "coordinates": {
+          "latitude": 42.605816,
+          "longitude": -72.596689
+        },
+        "licenses": [
+          {
+            "id": 33,
+            "name": "US Public Domain",
+            "attribution": {
+              "name": "Unknown Governmental Organization",
+              "url": null
+            },
+            "dateFrom": "2016-01-30",
+            "dateTo": null
+          }
+        ],
+        "bounds": [
+          -72.596689,
+          42.605816,
+          -72.596689,
+          42.605816
+        ],
+        "distance": null,
+        "datetimeFirst": {
+          "utc": "2016-03-10T08:00:00Z",
+          "local": "2016-03-10T03:00:00-05:00"
+        },
+        "datetimeLast": {
+          "utc": "2026-05-19T17:00:00Z",
+          "local": "2026-05-19T13:00:00-04:00"
+        }
+      }
+    ]
+  },
+  "564": {
+    "meta": {
+      "name": "openaq-api",
+      "website": "/",
+      "page": 1,
+      "limit": 100,
+      "found": 1
+    },
+    "results": [
+      {
+        "id": 564,
+        "name": "Durango Complex",
+        "locality": "Phoenix-Mesa-Scottsdale",
+        "timezone": "America/Phoenix",
+        "country": {
+          "id": 155,
+          "code": "US",
+          "name": "United States"
+        },
+        "owner": {
+          "id": 4,
+          "name": "Unknown Governmental Organization"
+        },
+        "provider": {
+          "id": 119,
+          "name": "AirNow"
+        },
+        "isMobile": false,
+        "isMonitor": true,
+        "instruments": [
+          {
+            "id": 2,
+            "name": "Government Monitor"
+          }
+        ],
+        "sensors": [
+          {
+            "id": 995,
+            "name": "pm10 \u00b5g/m\u00b3",
+            "parameter": {
+              "id": 1,
+              "name": "pm10",
+              "units": "\u00b5g/m\u00b3",
+              "displayName": "PM10"
+            }
+          },
+          {
+            "id": 991,
+            "name": "pm25 \u00b5g/m\u00b3",
+            "parameter": {
+              "id": 2,
+              "name": "pm25",
+              "units": "\u00b5g/m\u00b3",
+              "displayName": "PM2.5"
+            }
+          },
+          {
+            "id": 1006,
+            "name": "so2 ppm",
+            "parameter": {
+              "id": 9,
+              "name": "so2",
+              "units": "ppm",
+              "displayName": "SO\u2082"
+            }
+          }
+        ],
+        "coordinates": {
+          "latitude": 33.4265,
+          "longitude": -112.11809999999998
+        },
+        "licenses": [
+          {
+            "id": 33,
+            "name": "US Public Domain",
+            "attribution": {
+              "name": "Unknown Governmental Organization",
+              "url": null
+            },
+            "dateFrom": "2016-01-30",
+            "dateTo": null
+          }
+        ],
+        "bounds": [
+          -112.11809999999998,
+          33.4265,
+          -112.11809999999998,
+          33.4265
+        ],
+        "distance": null,
+        "datetimeFirst": {
+          "utc": "2016-03-10T08:00:00Z",
+          "local": "2016-03-10T01:00:00-07:00"
+        },
+        "datetimeLast": {
+          "utc": "2026-05-19T17:00:00Z",
+          "local": "2026-05-19T10:00:00-07:00"
+        }
+      }
+    ]
+  },
+  "289": {
+    "meta": {
+      "name": "openaq-api",
+      "website": "/",
+      "page": 1,
+      "limit": 100,
+      "found": 1
+    },
+    "results": [
+      {
+        "id": 289,
+        "name": "LOCKELAND",
+        "locality": "Nashville-Davidson--Murfreesboro",
+        "timezone": "America/Chicago",
+        "country": {
+          "id": 155,
+          "code": "US",
+          "name": "United States"
+        },
+        "owner": {
+          "id": 4,
+          "name": "Unknown Governmental Organization"
+        },
+        "provider": {
+          "id": 119,
+          "name": "AirNow"
+        },
+        "isMobile": false,
+        "isMonitor": true,
+        "instruments": [
+          {
+            "id": 2,
+            "name": "Government Monitor"
+          }
+        ],
+        "sensors": [
+          {
+            "id": 9299012,
+            "name": "pm10 \u00b5g/m\u00b3",
+            "parameter": {
+              "id": 1,
+              "name": "pm10",
+              "units": "\u00b5g/m\u00b3",
+              "displayName": "PM10"
+            }
+          },
+          {
+            "id": 479,
+            "name": "pm25 \u00b5g/m\u00b3",
+            "parameter": {
+              "id": 2,
+              "name": "pm25",
+              "units": "\u00b5g/m\u00b3",
+              "displayName": "PM2.5"
+            }
+          }
+        ],
+        "coordinates": {
+          "latitude": 36.1767,
+          "longitude": -86.7386
+        },
+        "licenses": [
+          {
+            "id": 33,
+            "name": "US Public Domain",
+            "attribution": {
+              "name": "Unknown Governmental Organization",
+              "url": null
+            },
+            "dateFrom": "2016-01-30",
+            "dateTo": null
+          }
+        ],
+        "bounds": [
+          -86.7386,
+          36.1767,
+          -86.7386,
+          36.1767
+        ],
+        "distance": null,
+        "datetimeFirst": {
+          "utc": "2016-04-04T06:00:00Z",
+          "local": "2016-04-04T01:00:00-05:00"
+        },
+        "datetimeLast": {
+          "utc": "2026-04-15T06:00:00Z",
+          "local": "2026-04-15T01:00:00-05:00"
+        }
+      }
+    ]
+  },
+  "233": {
+    "meta": {
+      "name": "openaq-api",
+      "website": "/",
+      "page": 1,
+      "limit": 100,
+      "found": 1
+    },
+    "results": [
+      {
+        "id": 233,
+        "name": "Spokane Valley-E Bro",
+        "locality": "Spokane",
+        "timezone": "America/Los_Angeles",
+        "country": {
+          "id": 155,
+          "code": "US",
+          "name": "United States"
+        },
+        "owner": {
+          "id": 4,
+          "name": "Unknown Governmental Organization"
+        },
+        "provider": {
+          "id": 119,
+          "name": "AirNow"
+        },
+        "isMobile": false,
+        "isMonitor": true,
+        "instruments": [
+          {
+            "id": 2,
+            "name": "Government Monitor"
+          }
+        ],
+        "sensors": [
+          {
+            "id": 1294003,
+            "name": "pm10 \u00b5g/m\u00b3",
+            "parameter": {
+              "id": 1,
+              "name": "pm10",
+              "units": "\u00b5g/m\u00b3",
+              "displayName": "PM10"
+            }
+          },
+          {
+            "id": 377,
+            "name": "pm25 \u00b5g/m\u00b3",
+            "parameter": {
+              "id": 2,
+              "name": "pm25",
+              "units": "\u00b5g/m\u00b3",
+              "displayName": "PM2.5"
+            }
+          }
+        ],
+        "coordinates": {
+          "latitude": 47.663962,
+          "longitude": -117.25765
+        },
+        "licenses": [
+          {
+            "id": 33,
+            "name": "US Public Domain",
+            "attribution": {
+              "name": "Unknown Governmental Organization",
+              "url": null
+            },
+            "dateFrom": "2016-01-30",
+            "dateTo": null
+          }
+        ],
+        "bounds": [
+          -117.25765,
+          47.663962,
+          -117.25765,
+          47.663962
+        ],
+        "distance": null,
+        "datetimeFirst": {
+          "utc": "2016-03-14T20:00:00Z",
+          "local": "2016-03-14T13:00:00-07:00"
+        },
+        "datetimeLast": {
+          "utc": "2026-05-19T17:00:00Z",
+          "local": "2026-05-19T10:00:00-07:00"
+        }
+      }
+    ]
+  },
+  "218": {
+    "meta": {
+      "name": "openaq-api",
+      "website": "/",
+      "page": 1,
+      "limit": 100,
+      "found": 1
+    },
+    "results": [
+      {
+        "id": 218,
+        "name": "Ogden Dunes",
+        "locality": "Chicago-Naperville-Joliet",
+        "timezone": "America/Chicago",
+        "country": {
+          "id": 155,
+          "code": "US",
+          "name": "United States"
+        },
+        "owner": {
+          "id": 4,
+          "name": "Unknown Governmental Organization"
+        },
+        "provider": {
+          "id": 119,
+          "name": "AirNow"
+        },
+        "isMobile": false,
+        "isMonitor": true,
+        "instruments": [
+          {
+            "id": 2,
+            "name": "Government Monitor"
+          }
+        ],
+        "sensors": [
+          {
+            "id": 3886,
+            "name": "o3 ppm",
+            "parameter": {
+              "id": 10,
+              "name": "o3",
+              "units": "ppm",
+              "displayName": "O\u2083"
+            }
+          },
+          {
+            "id": 361,
+            "name": "pm25 \u00b5g/m\u00b3",
+            "parameter": {
+              "id": 2,
+              "name": "pm25",
+              "units": "\u00b5g/m\u00b3",
+              "displayName": "PM2.5"
+            }
+          }
+        ],
+        "coordinates": {
+          "latitude": 41.617814,
+          "longitude": -87.199533
+        },
+        "licenses": [
+          {
+            "id": 33,
+            "name": "US Public Domain",
+            "attribution": {
+              "name": "Unknown Governmental Organization",
+              "url": null
+            },
+            "dateFrom": "2016-01-30",
+            "dateTo": null
+          }
+        ],
+        "bounds": [
+          -87.199533,
+          41.617814,
+          -87.199533,
+          41.617814
+        ],
+        "distance": null,
+        "datetimeFirst": {
+          "utc": "2016-03-13T06:00:00Z",
+          "local": "2016-03-13T00:00:00-06:00"
+        },
+        "datetimeLast": {
+          "utc": "2026-05-19T17:00:00Z",
+          "local": "2026-05-19T12:00:00-05:00"
+        }
+      }
+    ]
+  },
+  "223": {
+    "meta": {
+      "name": "openaq-api",
+      "website": "/",
+      "page": 1,
+      "limit": 100,
+      "found": 1
+    },
+    "results": [
+      {
+        "id": 223,
+        "name": "Gary-IITRI",
+        "locality": "Chicago-Naperville-Joliet",
+        "timezone": "America/Chicago",
+        "country": {
+          "id": 155,
+          "code": "US",
+          "name": "United States"
+        },
+        "owner": {
+          "id": 4,
+          "name": "Unknown Governmental Organization"
+        },
+        "provider": {
+          "id": 119,
+          "name": "AirNow"
+        },
+        "isMobile": false,
+        "isMonitor": true,
+        "instruments": [
+          {
+            "id": 2,
+            "name": "Government Monitor"
+          }
+        ],
+        "sensors": [
+          {
+            "id": 2180,
+            "name": "bc \u00b5g/m\u00b3",
+            "parameter": {
+              "id": 11,
+              "name": "bc",
+              "units": "\u00b5g/m\u00b3",
+              "displayName": "BC"
+            }
+          },
+          {
+            "id": 2183,
+            "name": "no2 ppm",
+            "parameter": {
+              "id": 7,
+              "name": "no2",
+              "units": "ppm",
+              "displayName": "NO\u2082"
+            }
+          },
+          {
+            "id": 2182,
+            "name": "o3 ppm",
+            "parameter": {
+              "id": 10,
+              "name": "o3",
+              "units": "ppm",
+              "displayName": "O\u2083"
+            }
+          },
+          {
+            "id": 2179,
+            "name": "pm10 \u00b5g/m\u00b3",
+            "parameter": {
+              "id": 1,
+              "name": "pm10",
+              "units": "\u00b5g/m\u00b3",
+              "displayName": "PM10"
+            }
+          },
+          {
+            "id": 366,
+            "name": "pm25 \u00b5g/m\u00b3",
+            "parameter": {
+              "id": 2,
+              "name": "pm25",
+              "units": "\u00b5g/m\u00b3",
+              "displayName": "PM2.5"
+            }
+          },
+          {
+            "id": 2181,
+            "name": "so2 ppm",
+            "parameter": {
+              "id": 9,
+              "name": "so2",
+              "units": "ppm",
+              "displayName": "SO\u2082"
+            }
+          }
+        ],
+        "coordinates": {
+          "latitude": 41.606563,
+          "longitude": -87.305015
+        },
+        "licenses": [
+          {
+            "id": 33,
+            "name": "US Public Domain",
+            "attribution": {
+              "name": "Unknown Governmental Organization",
+              "url": null
+            },
+            "dateFrom": "2016-01-30",
+            "dateTo": null
+          }
+        ],
+        "bounds": [
+          -87.305015,
+          41.606563,
+          -87.305015,
+          41.606563
+        ],
+        "distance": null,
+        "datetimeFirst": {
+          "utc": "2016-03-06T20:00:00Z",
+          "local": "2016-03-06T14:00:00-06:00"
+        },
+        "datetimeLast": {
+          "utc": "2026-05-19T17:00:00Z",
+          "local": "2026-05-19T12:00:00-05:00"
+        }
+      }
+    ]
+  },
+  "397": {
+    "meta": {
+      "name": "openaq-api",
+      "website": "/",
+      "page": 1,
+      "limit": 100,
+      "found": 1
+    },
+    "results": [
+      {
+        "id": 397,
+        "name": "Thompson Falls",
+        "locality": "SANDERS",
+        "timezone": "America/Denver",
+        "country": {
+          "id": 155,
+          "code": "US",
+          "name": "United States"
+        },
+        "owner": {
+          "id": 4,
+          "name": "Unknown Governmental Organization"
+        },
+        "provider": {
+          "id": 119,
+          "name": "AirNow"
+        },
+        "isMobile": false,
+        "isMonitor": true,
+        "instruments": [
+          {
+            "id": 2,
+            "name": "Government Monitor"
+          }
+        ],
+        "sensors": [
+          {
+            "id": 690,
+            "name": "pm10 \u00b5g/m\u00b3",
+            "parameter": {
+              "id": 1,
+              "name": "pm10",
+              "units": "\u00b5g/m\u00b3",
+              "displayName": "PM10"
+            }
+          },
+          {
+            "id": 25918,
+            "name": "pm25 \u00b5g/m\u00b3",
+            "parameter": {
+              "id": 2,
+              "name": "pm25",
+              "units": "\u00b5g/m\u00b3",
+              "displayName": "PM2.5"
+            }
+          }
+        ],
+        "coordinates": {
+          "latitude": 47.594395,
+          "longitude": -115.323746
+        },
+        "licenses": [
+          {
+            "id": 33,
+            "name": "US Public Domain",
+            "attribution": {
+              "name": "Unknown Governmental Organization",
+              "url": null
+            },
+            "dateFrom": "2016-01-30",
+            "dateTo": null
+          }
+        ],
+        "bounds": [
+          -115.323746,
+          47.594395,
+          -115.323746,
+          47.594395
+        ],
+        "distance": null,
+        "datetimeFirst": {
+          "utc": "2016-03-10T08:00:00Z",
+          "local": "2016-03-10T01:00:00-07:00"
+        },
+        "datetimeLast": {
+          "utc": "2026-05-19T17:00:00Z",
+          "local": "2026-05-19T11:00:00-06:00"
+        }
+      }
+    ]
+  },
+  "341": {
+    "meta": {
+      "name": "openaq-api",
+      "website": "/",
+      "page": 1,
+      "limit": 100,
+      "found": 1
+    },
+    "results": [
+      {
+        "id": 341,
+        "name": "St. Marks Wildlife R",
+        "locality": "Tallahassee",
+        "timezone": "America/New_York",
+        "country": {
+          "id": 155,
+          "code": "US",
+          "name": "United States"
+        },
+        "owner": {
+          "id": 4,
+          "name": "Unknown Governmental Organization"
+        },
+        "provider": {
+          "id": 119,
+          "name": "AirNow"
+        },
+        "isMobile": false,
+        "isMonitor": true,
+        "instruments": [
+          {
+            "id": 2,
+            "name": "Government Monitor"
+          }
+        ],
+        "sensors": [
+          {
+            "id": 589,
+            "name": "co ppm",
+            "parameter": {
+              "id": 8,
+              "name": "co",
+              "units": "ppm",
+              "displayName": "CO"
+            }
+          },
+          {
+            "id": 587,
+            "name": "o3 ppm",
+            "parameter": {
+              "id": 10,
+              "name": "o3",
+              "units": "ppm",
+              "displayName": "O\u2083"
+            }
+          },
+          {
+            "id": 586,
+            "name": "pm25 \u00b5g/m\u00b3",
+            "parameter": {
+              "id": 2,
+              "name": "pm25",
+              "units": "\u00b5g/m\u00b3",
+              "displayName": "PM2.5"
+            }
+          },
+          {
+            "id": 1552834,
+            "name": "so2 ppm",
+            "parameter": {
+              "id": 9,
+              "name": "so2",
+              "units": "ppm",
+              "displayName": "SO\u2082"
+            }
+          }
+        ],
+        "coordinates": {
+          "latitude": 30.0842,
+          "longitude": -84.1617
+        },
+        "licenses": [
+          {
+            "id": 33,
+            "name": "US Public Domain",
+            "attribution": {
+              "name": "Unknown Governmental Organization",
+              "url": null
+            },
+            "dateFrom": "2016-01-30",
+            "dateTo": null
+          }
+        ],
+        "bounds": [
+          -84.1617,
+          30.0842,
+          -84.1617,
+          30.0842
+        ],
+        "distance": null,
+        "datetimeFirst": {
+          "utc": "2016-05-02T12:00:00Z",
+          "local": "2016-05-02T08:00:00-04:00"
+        },
+        "datetimeLast": {
+          "utc": "2026-05-19T17:00:00Z",
+          "local": "2026-05-19T13:00:00-04:00"
+        }
+      }
+    ]
+  },
+  "191": {
+    "meta": {
+      "name": "openaq-api",
+      "website": "/",
+      "page": 1,
+      "limit": 100,
+      "found": 1
+    },
+    "results": [
+      {
+        "id": 191,
+        "name": "Seabrook Friendship",
+        "locality": "Houston-Sugar Land-Baytown",
+        "timezone": "America/Chicago",
+        "country": {
+          "id": 155,
+          "code": "US",
+          "name": "United States"
+        },
+        "owner": {
+          "id": 4,
+          "name": "Unknown Governmental Organization"
+        },
+        "provider": {
+          "id": 119,
+          "name": "AirNow"
+        },
+        "isMobile": false,
+        "isMonitor": true,
+        "instruments": [
+          {
+            "id": 2,
+            "name": "Government Monitor"
+          }
+        ],
+        "sensors": [
+          {
+            "id": 5077791,
+            "name": "o3 ppm",
+            "parameter": {
+              "id": 10,
+              "name": "o3",
+              "units": "ppm",
+              "displayName": "O\u2083"
+            }
+          },
+          {
+            "id": 5077638,
+            "name": "pm25 \u00b5g/m\u00b3",
+            "parameter": {
+              "id": 2,
+              "name": "pm25",
+              "units": "\u00b5g/m\u00b3",
+              "displayName": "PM2.5"
+            }
+          }
+        ],
+        "coordinates": {
+          "latitude": 29.5831,
+          "longitude": -95.0156
+        },
+        "licenses": [
+          {
+            "id": 33,
+            "name": "US Public Domain",
+            "attribution": {
+              "name": "Unknown Governmental Organization",
+              "url": null
+            },
+            "dateFrom": "2016-01-30",
+            "dateTo": null
+          }
+        ],
+        "bounds": [
+          -95.0156,
+          29.5831,
+          -95.0156,
+          29.5831
+        ],
+        "distance": null,
+        "datetimeFirst": {
+          "utc": "2022-10-04T18:00:00Z",
+          "local": "2022-10-04T13:00:00-05:00"
+        },
+        "datetimeLast": {
+          "utc": "2026-05-19T17:00:00Z",
+          "local": "2026-05-19T12:00:00-05:00"
+        }
+      }
+    ]
+  },
+  "213": {
+    "meta": {
+      "name": "openaq-api",
+      "website": "/",
+      "page": 1,
+      "limit": 100,
+      "found": 1
+    },
+    "results": [
+      {
+        "id": 213,
+        "name": "Twin Falls PM25",
+        "locality": "TWIN FALLS",
+        "timezone": "America/Boise",
+        "country": {
+          "id": 155,
+          "code": "US",
+          "name": "United States"
+        },
+        "owner": {
+          "id": 4,
+          "name": "Unknown Governmental Organization"
+        },
+        "provider": {
+          "id": 119,
+          "name": "AirNow"
+        },
+        "isMobile": false,
+        "isMonitor": true,
+        "instruments": [
+          {
+            "id": 2,
+            "name": "Government Monitor"
+          }
+        ],
+        "sensors": [
+          {
+            "id": 356,
+            "name": "pm25 \u00b5g/m\u00b3",
+            "parameter": {
+              "id": 2,
+              "name": "pm25",
+              "units": "\u00b5g/m\u00b3",
+              "displayName": "PM2.5"
+            }
+          }
+        ],
+        "coordinates": {
+          "latitude": 42.565089,
+          "longitude": -114.494717
+        },
+        "licenses": [
+          {
+            "id": 33,
+            "name": "US Public Domain",
+            "attribution": {
+              "name": "Unknown Governmental Organization",
+              "url": null
+            },
+            "dateFrom": "2016-01-30",
+            "dateTo": null
+          }
+        ],
+        "bounds": [
+          -114.494717,
+          42.565089,
+          -114.494717,
+          42.565089
+        ],
+        "distance": null,
+        "datetimeFirst": {
+          "utc": "2016-03-06T20:00:00Z",
+          "local": "2016-03-06T13:00:00-07:00"
+        },
+        "datetimeLast": {
+          "utc": "2026-05-19T17:00:00Z",
+          "local": "2026-05-19T11:00:00-06:00"
+        }
+      }
+    ]
+  },
+  "186": {
+    "meta": {
+      "name": "openaq-api",
+      "website": "/",
+      "page": 1,
+      "limit": 100,
+      "found": 1
+    },
+    "results": [
+      {
+        "id": 186,
+        "name": "Houston Aldine C8",
+        "locality": "Houston-Sugar Land-Baytown",
+        "timezone": "America/Chicago",
+        "country": {
+          "id": 155,
+          "code": "US",
+          "name": "United States"
+        },
+        "owner": {
+          "id": 4,
+          "name": "Unknown Governmental Organization"
+        },
+        "provider": {
+          "id": 119,
+          "name": "AirNow"
+        },
+        "isMobile": false,
+        "isMonitor": true,
+        "instruments": [
+          {
+            "id": 2,
+            "name": "Government Monitor"
+          }
+        ],
+        "sensors": [
+          {
+            "id": 309,
+            "name": "no2 ppm",
+            "parameter": {
+              "id": 7,
+              "name": "no2",
+              "units": "ppm",
+              "displayName": "NO\u2082"
+            }
+          },
+          {
+            "id": 310,
+            "name": "o3 ppm",
+            "parameter": {
+              "id": 10,
+              "name": "o3",
+              "units": "ppm",
+              "displayName": "O\u2083"
+            }
+          },
+          {
+            "id": 2031,
+            "name": "pm25 \u00b5g/m\u00b3",
+            "parameter": {
+              "id": 2,
+              "name": "pm25",
+              "units": "\u00b5g/m\u00b3",
+              "displayName": "PM2.5"
+            }
+          }
+        ],
+        "coordinates": {
+          "latitude": 29.9011,
+          "longitude": -95.3261
+        },
+        "licenses": [
+          {
+            "id": 33,
+            "name": "US Public Domain",
+            "attribution": {
+              "name": "Unknown Governmental Organization",
+              "url": null
+            },
+            "dateFrom": "2016-01-30",
+            "dateTo": null
+          }
+        ],
+        "bounds": [
+          -95.3261,
+          29.9011,
+          -95.3261,
+          29.9011
+        ],
+        "distance": null,
+        "datetimeFirst": {
+          "utc": "2016-01-30T02:00:00Z",
+          "local": "2016-01-29T20:00:00-06:00"
+        },
+        "datetimeLast": {
+          "utc": "2026-05-19T17:00:00Z",
+          "local": "2026-05-19T12:00:00-05:00"
+        }
+      }
+    ]
+  },
+  "486": {
+    "meta": {
+      "name": "openaq-api",
+      "website": "/",
+      "page": 1,
+      "limit": 100,
+      "found": 1
+    },
+    "results": [
+      {
+        "id": 486,
+        "name": "Columbia Falls",
+        "locality": "FLATHEAD",
+        "timezone": "America/Denver",
+        "country": {
+          "id": 155,
+          "code": "US",
+          "name": "United States"
+        },
+        "owner": {
+          "id": 4,
+          "name": "Unknown Governmental Organization"
+        },
+        "provider": {
+          "id": 119,
+          "name": "AirNow"
+        },
+        "isMobile": false,
+        "isMonitor": true,
+        "instruments": [
+          {
+            "id": 2,
+            "name": "Government Monitor"
+          }
+        ],
+        "sensors": [
+          {
+            "id": 839,
+            "name": "pm10 \u00b5g/m\u00b3",
+            "parameter": {
+              "id": 1,
+              "name": "pm10",
+              "units": "\u00b5g/m\u00b3",
+              "displayName": "PM10"
+            }
+          },
+          {
+            "id": 838,
+            "name": "pm25 \u00b5g/m\u00b3",
+            "parameter": {
+              "id": 2,
+              "name": "pm25",
+              "units": "\u00b5g/m\u00b3",
+              "displayName": "PM2.5"
+            }
+          }
+        ],
+        "coordinates": {
+          "latitude": 48.363694,
+          "longitude": -114.189272
+        },
+        "licenses": [
+          {
+            "id": 33,
+            "name": "US Public Domain",
+            "attribution": {
+              "name": "Unknown Governmental Organization",
+              "url": null
+            },
+            "dateFrom": "2016-01-30",
+            "dateTo": null
+          }
+        ],
+        "bounds": [
+          -114.189272,
+          48.363694,
+          -114.189272,
+          48.363694
+        ],
+        "distance": null,
+        "datetimeFirst": {
+          "utc": "2016-03-10T08:00:00Z",
+          "local": "2016-03-10T01:00:00-07:00"
+        },
+        "datetimeLast": {
+          "utc": "2026-05-19T17:00:00Z",
+          "local": "2026-05-19T11:00:00-06:00"
+        }
+      }
+    ]
+  },
+  "164": {
+    "meta": {
+      "name": "openaq-api",
+      "website": "/",
+      "page": 1,
+      "limit": 100,
+      "found": 1
+    },
+    "results": [
+      {
+        "id": 164,
+        "name": "Houston North Loop C",
+        "locality": "Houston-Sugar Land-Baytown",
+        "timezone": "America/Chicago",
+        "country": {
+          "id": 155,
+          "code": "US",
+          "name": "United States"
+        },
+        "owner": {
+          "id": 4,
+          "name": "Unknown Governmental Organization"
+        },
+        "provider": {
+          "id": 119,
+          "name": "AirNow"
+        },
+        "isMobile": false,
+        "isMonitor": true,
+        "instruments": [
+          {
+            "id": 2,
+            "name": "Government Monitor"
+          }
+        ],
+        "sensors": [
+          {
+            "id": 270,
+            "name": "co ppm",
+            "parameter": {
+              "id": 8,
+              "name": "co",
+              "units": "ppm",
+              "displayName": "CO"
+            }
+          },
+          {
+            "id": 288,
+            "name": "no2 ppm",
+            "parameter": {
+              "id": 7,
+              "name": "no2",
+              "units": "ppm",
+              "displayName": "NO\u2082"
+            }
+          },
+          {
+            "id": 2071327,
+            "name": "pm25 \u00b5g/m\u00b3",
+            "parameter": {
+              "id": 2,
+              "name": "pm25",
+              "units": "\u00b5g/m\u00b3",
+              "displayName": "PM2.5"
+            }
+          }
+        ],
+        "coordinates": {
+          "latitude": 29.81453,
+          "longitude": -95.38769
+        },
+        "licenses": [
+          {
+            "id": 33,
+            "name": "US Public Domain",
+            "attribution": {
+              "name": "Unknown Governmental Organization",
+              "url": null
+            },
+            "dateFrom": "2016-01-30",
+            "dateTo": null
+          }
+        ],
+        "bounds": [
+          -95.38769,
+          29.81453,
+          -95.38769,
+          29.81453
+        ],
+        "distance": null,
+        "datetimeFirst": {
+          "utc": "2016-01-30T02:00:00Z",
+          "local": "2016-01-29T20:00:00-06:00"
+        },
+        "datetimeLast": {
+          "utc": "2026-05-18T18:00:00Z",
+          "local": "2026-05-18T13:00:00-05:00"
+        }
+      }
+    ]
+  },
+  "226": {
+    "meta": {
+      "name": "openaq-api",
+      "website": "/",
+      "page": 1,
+      "limit": 100,
+      "found": 1
+    },
+    "results": [
+      {
+        "id": 226,
+        "name": "Elkhart-Prairie St.",
+        "locality": "Elkhart-Goshen",
+        "timezone": "America/Indiana/Indianapolis",
+        "country": {
+          "id": 155,
+          "code": "US",
+          "name": "United States"
+        },
+        "owner": {
+          "id": 4,
+          "name": "Unknown Governmental Organization"
+        },
+        "provider": {
+          "id": 119,
+          "name": "AirNow"
+        },
+        "isMobile": false,
+        "isMonitor": true,
+        "instruments": [
+          {
+            "id": 2,
+            "name": "Government Monitor"
+          }
+        ],
+        "sensors": [
+          {
+            "id": 3942,
+            "name": "bc \u00b5g/m\u00b3",
+            "parameter": {
+              "id": 11,
+              "name": "bc",
+              "units": "\u00b5g/m\u00b3",
+              "displayName": "BC"
+            }
+          },
+          {
+            "id": 369,
+            "name": "pm25 \u00b5g/m\u00b3",
+            "parameter": {
+              "id": 2,
+              "name": "pm25",
+              "units": "\u00b5g/m\u00b3",
+              "displayName": "PM2.5"
+            }
+          }
+        ],
+        "coordinates": {
+          "latitude": 41.657155,
+          "longitude": -85.968446
+        },
+        "licenses": [
+          {
+            "id": 33,
+            "name": "US Public Domain",
+            "attribution": {
+              "name": "Unknown Governmental Organization",
+              "url": null
+            },
+            "dateFrom": "2016-01-30",
+            "dateTo": null
+          }
+        ],
+        "bounds": [
+          -85.968446,
+          41.657155,
+          -85.968446,
+          41.657155
+        ],
+        "distance": null,
+        "datetimeFirst": {
+          "utc": "2016-03-06T20:00:00Z",
+          "local": "2016-03-06T15:00:00-05:00"
+        },
+        "datetimeLast": {
+          "utc": "2026-05-19T17:00:00Z",
+          "local": "2026-05-19T13:00:00-04:00"
+        }
+      }
+    ]
+  },
+  "219": {
+    "meta": {
+      "name": "openaq-api",
+      "website": "/",
+      "page": 1,
+      "limit": 100,
+      "found": 1
+    },
+    "results": [
+      {
+        "id": 219,
+        "name": "Columbus - Rocky For",
+        "locality": "Columbus",
+        "timezone": "America/Indiana/Indianapolis",
+        "country": {
+          "id": 155,
+          "code": "US",
+          "name": "United States"
+        },
+        "owner": {
+          "id": 4,
+          "name": "Unknown Governmental Organization"
+        },
+        "provider": {
+          "id": 119,
+          "name": "AirNow"
+        },
+        "isMobile": false,
+        "isMonitor": true,
+        "instruments": [
+          {
+            "id": 2,
+            "name": "Government Monitor"
+          }
+        ],
+        "sensors": [
+          {
+            "id": 362,
+            "name": "pm25 \u00b5g/m\u00b3",
+            "parameter": {
+              "id": 2,
+              "name": "pm25",
+              "units": "\u00b5g/m\u00b3",
+              "displayName": "PM2.5"
+            }
+          }
+        ],
+        "coordinates": {
+          "latitude": 39.237457,
+          "longitude": -85.891332
+        },
+        "licenses": [
+          {
+            "id": 33,
+            "name": "US Public Domain",
+            "attribution": {
+              "name": "Unknown Governmental Organization",
+              "url": null
+            },
+            "dateFrom": "2016-01-30",
+            "dateTo": null
+          }
+        ],
+        "bounds": [
+          -85.891332,
+          39.237457,
+          -85.891332,
+          39.237457
+        ],
+        "distance": null,
+        "datetimeFirst": {
+          "utc": "2016-03-13T06:00:00Z",
+          "local": "2016-03-13T01:00:00-05:00"
+        },
+        "datetimeLast": {
+          "utc": "2026-05-17T00:00:00Z",
+          "local": "2026-05-16T20:00:00-04:00"
+        }
+      }
+    ]
+  },
+  "187": {
+    "meta": {
+      "name": "openaq-api",
+      "website": "/",
+      "page": 1,
+      "limit": 100,
+      "found": 1
+    },
+    "results": [
+      {
+        "id": 187,
+        "name": "Houston Bayland Park",
+        "locality": "Houston-Sugar Land-Baytown",
+        "timezone": "America/Chicago",
+        "country": {
+          "id": 155,
+          "code": "US",
+          "name": "United States"
+        },
+        "owner": {
+          "id": 4,
+          "name": "Unknown Governmental Organization"
+        },
+        "provider": {
+          "id": 119,
+          "name": "AirNow"
+        },
+        "isMobile": false,
+        "isMonitor": true,
+        "instruments": [
+          {
+            "id": 2,
+            "name": "Government Monitor"
+          }
+        ],
+        "sensors": [
+          {
+            "id": 327,
+            "name": "no2 ppm",
+            "parameter": {
+              "id": 7,
+              "name": "no2",
+              "units": "ppm",
+              "displayName": "NO\u2082"
+            }
+          },
+          {
+            "id": 311,
+            "name": "o3 ppm",
+            "parameter": {
+              "id": 10,
+              "name": "o3",
+              "units": "ppm",
+              "displayName": "O\u2083"
+            }
+          },
+          {
+            "id": 2071339,
+            "name": "pm25 \u00b5g/m\u00b3",
+            "parameter": {
+              "id": 2,
+              "name": "pm25",
+              "units": "\u00b5g/m\u00b3",
+              "displayName": "PM2.5"
+            }
+          }
+        ],
+        "coordinates": {
+          "latitude": 29.6958,
+          "longitude": -95.4992
+        },
+        "licenses": [
+          {
+            "id": 33,
+            "name": "US Public Domain",
+            "attribution": {
+              "name": "Unknown Governmental Organization",
+              "url": null
+            },
+            "dateFrom": "2016-01-30",
+            "dateTo": null
+          }
+        ],
+        "bounds": [
+          -95.4992,
+          29.6958,
+          -95.4992,
+          29.6958
+        ],
+        "distance": null,
+        "datetimeFirst": {
+          "utc": "2016-01-30T02:00:00Z",
+          "local": "2016-01-29T20:00:00-06:00"
+        },
+        "datetimeLast": {
+          "utc": "2026-05-19T17:00:00Z",
+          "local": "2026-05-19T12:00:00-05:00"
+        }
+      }
+    ]
+  },
+  "227": {
+    "meta": {
+      "name": "openaq-api",
+      "website": "/",
+      "page": 1,
+      "limit": 100,
+      "found": 1
+    },
+    "results": [
+      {
+        "id": 227,
+        "name": "Kokomo - E. Vaile Av",
+        "locality": "Kokomo",
+        "timezone": "America/Indiana/Indianapolis",
+        "country": {
+          "id": 155,
+          "code": "US",
+          "name": "United States"
+        },
+        "owner": {
+          "id": 4,
+          "name": "Unknown Governmental Organization"
+        },
+        "provider": {
+          "id": 119,
+          "name": "AirNow"
+        },
+        "isMobile": false,
+        "isMonitor": true,
+        "instruments": [
+          {
+            "id": 2,
+            "name": "Government Monitor"
+          }
+        ],
+        "sensors": [
+          {
+            "id": 21566,
+            "name": "o3 ppm",
+            "parameter": {
+              "id": 10,
+              "name": "o3",
+              "units": "ppm",
+              "displayName": "O\u2083"
+            }
+          },
+          {
+            "id": 371,
+            "name": "pm25 \u00b5g/m\u00b3",
+            "parameter": {
+              "id": 2,
+              "name": "pm25",
+              "units": "\u00b5g/m\u00b3",
+              "displayName": "PM2.5"
+            }
+          }
+        ],
+        "coordinates": {
+          "latitude": 40.481347,
+          "longitude": -86.109688
+        },
+        "licenses": [
+          {
+            "id": 33,
+            "name": "US Public Domain",
+            "attribution": {
+              "name": "Unknown Governmental Organization",
+              "url": null
+            },
+            "dateFrom": "2016-01-30",
+            "dateTo": null
+          }
+        ],
+        "bounds": [
+          -86.109688,
+          40.481347,
+          -86.109688,
+          40.481347
+        ],
+        "distance": null,
+        "datetimeFirst": {
+          "utc": "2016-03-13T06:00:00Z",
+          "local": "2016-03-13T01:00:00-05:00"
+        },
+        "datetimeLast": {
+          "utc": "2026-05-19T17:00:00Z",
+          "local": "2026-05-19T13:00:00-04:00"
+        }
+      }
+    ]
+  },
+  "318": {
+    "meta": {
+      "name": "openaq-api",
+      "website": "/",
+      "page": 1,
+      "limit": 100,
+      "found": 1
+    },
+    "results": [
+      {
+        "id": 318,
+        "name": "Texarkana New Boston",
+        "locality": "Texarkana",
+        "timezone": "America/Chicago",
+        "country": {
+          "id": 155,
+          "code": "US",
+          "name": "United States"
+        },
+        "owner": {
+          "id": 4,
+          "name": "Unknown Governmental Organization"
+        },
+        "provider": {
+          "id": 119,
+          "name": "AirNow"
+        },
+        "isMobile": false,
+        "isMonitor": true,
+        "instruments": [
+          {
+            "id": 2,
+            "name": "Government Monitor"
+          }
+        ],
+        "sensors": [
+          {
+            "id": 534,
+            "name": "pm25 \u00b5g/m\u00b3",
+            "parameter": {
+              "id": 2,
+              "name": "pm25",
+              "units": "\u00b5g/m\u00b3",
+              "displayName": "PM2.5"
+            }
+          }
+        ],
+        "coordinates": {
+          "latitude": 33.435489,
+          "longitude": -94.075671
+        },
+        "licenses": [
+          {
+            "id": 33,
+            "name": "US Public Domain",
+            "attribution": {
+              "name": "Unknown Governmental Organization",
+              "url": null
+            },
+            "dateFrom": "2016-01-30",
+            "dateTo": null
+          }
+        ],
+        "bounds": [
+          -94.075671,
+          33.435489,
+          -94.075671,
+          33.435489
+        ],
+        "distance": null,
+        "datetimeFirst": {
+          "utc": "2016-03-21T20:00:00Z",
+          "local": "2016-03-21T15:00:00-05:00"
+        },
+        "datetimeLast": {
+          "utc": "2026-05-18T18:00:00Z",
+          "local": "2026-05-18T13:00:00-05:00"
+        }
+      }
+    ]
+  }
+}

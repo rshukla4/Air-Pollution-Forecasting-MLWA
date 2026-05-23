@@ -1,0 +1,185 @@
+[
+  {
+    "table": "table_01_dataset_summary.csv",
+    "rows": 2,
+    "columns": [
+      "year",
+      "locations",
+      "metro_count",
+      "rows",
+      "coverage_min_pct",
+      "coverage_median_pct",
+      "coverage_max_pct",
+      "missing_weather_rows",
+      "first_datetime_utc",
+      "last_datetime_utc",
+      "selection_rule"
+    ]
+  },
+  {
+    "table": "table_02_chronological_baselines.csv",
+    "rows": 4,
+    "columns": [
+      "horizon_hours",
+      "best_model",
+      "test_rows",
+      "best_mae",
+      "best_rmse",
+      "best_r2",
+      "best_mae_skill_vs_persistence",
+      "persistence_mae"
+    ]
+  },
+  {
+    "table": "table_03_transfer_fewshot_summary.csv",
+    "rows": 4,
+    "columns": [
+      "horizon_hours",
+      "folds",
+      "test_rows",
+      "persistence_mae",
+      "source_only_mae",
+      "best_model",
+      "best_mae",
+      "best_mae_skill_vs_persistence",
+      "median_best_skill_vs_persistence",
+      "adaptation_improved_source_metros",
+      "negative_skill_metros"
+    ]
+  },
+  {
+    "table": "table_04_event_screening.csv",
+    "rows": 8,
+    "columns": [
+      "horizon_hours",
+      "threshold_pm25_ug_m3",
+      "best_model_by_auprc",
+      "n",
+      "positives",
+      "prevalence",
+      "auroc",
+      "auprc",
+      "precision_at_pm25_threshold",
+      "recall_at_pm25_threshold",
+      "recall_at_fpr_10"
+    ]
+  },
+  {
+    "table": "table_05_conformal_intervals.csv",
+    "rows": 4,
+    "columns": [
+      "horizon_hours",
+      "selected_model",
+      "n",
+      "folds",
+      "alpha",
+      "coverage",
+      "mean_interval_width",
+      "median_qhat",
+      "selection_rule",
+      "coverage_std",
+      "coverage_min",
+      "coverage_max"
+    ]
+  },
+  {
+    "table": "table_06_feature_group_importance.csv",
+    "rows": 4,
+    "columns": [
+      "horizon_hours",
+      "pm25_history",
+      "weather",
+      "calendar",
+      "station_context"
+    ]
+  },
+  {
+    "table": "table_07_transfer_success_summary.csv",
+    "rows": 4,
+    "columns": [
+      "horizon_hours",
+      "metros",
+      "median_best_skill_vs_persistence",
+      "mean_best_skill_vs_persistence",
+      "negative_skill_metros",
+      "adaptation_improved_source_metros",
+      "median_adaptation_delta_mae_vs_source",
+      "most_common_best_model"
+    ]
+  },
+  {
+    "table": "table_08_transfer_statistical_support.csv",
+    "rows": 8,
+    "columns": [
+      "horizon_hours",
+      "comparison",
+      "selected_fewshot_model",
+      "metros",
+      "positive_delta_metros",
+      "negative_delta_metros",
+      "tie_metros",
+      "mean_delta_mae",
+      "median_delta_mae",
+      "bootstrap_mean_delta_mae_ci_low",
+      "bootstrap_mean_delta_mae_ci_high",
+      "one_sided_sign_test_p"
+    ]
+  },
+  {
+    "table": "table_09_reviewer_model_controls.csv",
+    "rows": 12,
+    "columns": [
+      "horizon_hours",
+      "model",
+      "folds",
+      "mae",
+      "rmse",
+      "mae_skill_vs_persistence"
+    ]
+  },
+  {
+    "table": "table_10_high_event_weighting_control.csv",
+    "rows": 6,
+    "columns": [
+      "horizon_hours",
+      "model",
+      "threshold_pm25",
+      "positives",
+      "prevalence",
+      "auprc",
+      "precision_at_pm25_threshold",
+      "recall_at_pm25_threshold",
+      "f1_at_pm25_threshold"
+    ]
+  },
+  {
+    "table": "table_11_local_only_transfer_control.csv",
+    "rows": 8,
+    "columns": [
+      "horizon_hours",
+      "target_window",
+      "folds",
+      "source_only_mae",
+      "local_only_mae",
+      "adapted_mae",
+      "adapted_delta_mae_vs_local",
+      "adapted_improved_local_metros",
+      "adapted_vs_local_sign_test_p",
+      "median_local_train_rows"
+    ]
+  },
+  {
+    "table": "table_12_metro_roster_regions.csv",
+    "rows": 30,
+    "columns": [
+      "location_id",
+      "study_metro_key",
+      "monitor_name",
+      "state",
+      "census_region",
+      "population_basis",
+      "population_geography",
+      "population_context_count"
+    ]
+  }
+]

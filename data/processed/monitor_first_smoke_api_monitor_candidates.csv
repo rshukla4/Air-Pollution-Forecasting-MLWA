@@ -1,0 +1,9 @@
+country_code,country_name,datetime_first,datetime_last,instrument_names,is_mobile,is_monitor,latitude,license_names,locality,location_id,longitude,name,owner_name,provider_name,sensor_ids,sensor_parameters,timezone
+GH,Ghana,,,Government Monitor,False,True,5.58389,,None,3,-0.19968,NMA - Nima,Unknown Governmental Organization,Dr. Raphael E. Arku and Colleagues,5;6,pm10;pm25,Africa/Accra
+GH,Ghana,,,Government Monitor,False,True,5.58165,,None,4,-0.19898,NMT - Nima,Unknown Governmental Organization,Dr. Raphael E. Arku and Colleagues,7;8,pm10;pm25,Africa/Accra
+GH,Ghana,,,Government Monitor,False,True,5.5401139,,None,5,-0.2103972,JTA - Jamestown,Unknown Governmental Organization,Dr. Raphael E. Arku and Colleagues,10;9,pm10;pm25,Africa/Accra
+GH,Ghana,,,Government Monitor,False,True,5.570722,,None,6,-0.2120555,ADT - Asylum Down,Unknown Governmental Organization,Dr. Raphael E. Arku and Colleagues,11;12,pm10;pm25,Africa/Accra
+GH,Ghana,,,Government Monitor,False,True,5.567833,,None,7,-0.2040278,ADEPA - Asylum Down,Unknown Governmental Organization,Dr. Raphael E. Arku and Colleagues,13;14,pm10;pm25,Africa/Accra
+GH,Ghana,,,Government Monitor,False,True,5.566722,,None,8,-0.2077778,ADA - Asylum Down,Unknown Governmental Organization,Dr. Raphael E. Arku and Colleagues,15;16,pm10;pm25,Africa/Accra
+GH,Ghana,,,Government Monitor,False,True,5.6335571,,None,9,-0.1651875,ELC - East Legon,Unknown Governmental Organization,Dr. Raphael E. Arku and Colleagues,17;18,pm10;pm25,Africa/Accra
+GH,Ghana,,,Government Monitor,False,True,5.6408995,,None,10,-0.1695437,ELT - East Legon,Unknown Governmental Organization,Dr. Raphael E. Arku and Colleagues,19;20,pm10;pm25,Africa/Accra

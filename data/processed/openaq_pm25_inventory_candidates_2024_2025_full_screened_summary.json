@@ -1,0 +1,19 @@
+{
+  "input_rows": 7,
+  "expected_hours_2024_2025": 17544,
+  "status_counts": {
+    "coverage_pass_metadata_needed": 4,
+    "coverage_fail": 2,
+    "outlier_review": 1
+  },
+  "coverage_pass_location_ids": [
+    1006,
+    1000,
+    1004,
+    1003
+  ],
+  "conditional_location_ids": [],
+  "outlier_review_location_ids": [
+    1037394
+  ]
+}

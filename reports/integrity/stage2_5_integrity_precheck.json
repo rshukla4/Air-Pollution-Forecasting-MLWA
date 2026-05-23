@@ -1,0 +1,595 @@
+{
+  "manuscript": "manuscript\\pm25_transfer_mlwa_draft_v0_3.md",
+  "bibliography_entry_count": 19,
+  "cited_key_count": [
+    "di2019ensemblepm25",
+    "gibbs2021adaptive",
+    "karimian2019mlpm25",
+    "kim2023midlongstgnn",
+    "lei2018distributionfree",
+    "liu2023pm25shift",
+    "malakouti2025actionable",
+    "nasa_power_api",
+    "openaq_aws",
+    "openaq_docs",
+    "qi2019gclstm",
+    "stankeviciute2021conformalts",
+    "teng2023gnnlstm",
+    "wang2019spatialbpnn",
+    "wang2020pm25gnn",
+    "yao2024msvmtl",
+    "zhao2025dggnn",
+    "zhou2024mstgan",
+    "zhou2024pm25review"
+  ],
+  "dangling_citations": [],
+  "orphan_references": [],
+  "reference_checks": [
+    {
+      "key": "liu2023pm25shift",
+      "type": "article",
+      "title": "PM2.5 Forecasting Under Distribution Shift: A Graph Learning Approach",
+      "year": "2023",
+      "has_doi": true,
+      "has_url": false,
+      "missing_fields": [],
+      "reachability": {
+        "url": "https://doi.org/10.1016/j.aiopen.2023.11.001",
+        "status_code": 200,
+        "ok": true,
+        "final_url": "https://api.crossref.org/works/10.1016/j.aiopen.2023.11.001",
+        "check_type": "crossref_doi",
+        "confirmed_title": "PM2.5 forecasting under distribution shift: A graph learning approach",
+        "confirmed_container": "AI Open"
+      }
+    },
+    {
+      "key": "wang2020pm25gnn",
+      "type": "inproceedings",
+      "title": "PM2.5-GNN: A Domain Knowledge Enhanced Graph Neural Network For PM2.5 Forecasting",
+      "year": "2020",
+      "has_doi": true,
+      "has_url": false,
+      "missing_fields": [],
+      "reachability": {
+        "url": "https://doi.org/10.1145/3397536.3422208",
+        "status_code": 200,
+        "ok": true,
+        "final_url": "https://api.crossref.org/works/10.1145/3397536.3422208",
+        "check_type": "crossref_doi",
+        "confirmed_title": "PM2.5-GNN",
+        "confirmed_container": "Proceedings of the 28th International Conference on Advances in Geographic Information Systems"
+      }
+    },
+    {
+      "key": "openaq_docs",
+      "type": "misc",
+      "title": "OpenAQ API Documentation",
+      "year": "2026",
+      "has_doi": false,
+      "has_url": true,
+      "missing_fields": [],
+      "reachability": {
+        "url": "https://docs.openaq.org/",
+        "status_code": 200,
+        "ok": true,
+        "final_url": "https://docs.openaq.org/",
+        "check_type": "url"
+      }
+    },
+    {
+      "key": "openaq_aws",
+      "type": "misc",
+      "title": "About Open Data on AWS",
+      "year": "2026",
+      "has_doi": false,
+      "has_url": true,
+      "missing_fields": [],
+      "reachability": {
+        "url": "https://docs.openaq.org/aws/about",
+        "status_code": 200,
+        "ok": true,
+        "final_url": "https://docs.openaq.org/aws/about",
+        "check_type": "url"
+      }
+    },
+    {
+      "key": "nasa_power_api",
+      "type": "misc",
+      "title": "NASA POWER Data Services: Temporal APIs",
+      "year": "2026",
+      "has_doi": false,
+      "has_url": true,
+      "missing_fields": [],
+      "reachability": {
+        "url": "https://power.larc.nasa.gov/docs/services/api/temporal/",
+        "status_code": 200,
+        "ok": true,
+        "final_url": "https://power.larc.nasa.gov/docs/services/api/temporal/",
+        "check_type": "url"
+      }
+    },
+    {
+      "key": "yao2024msvmtl",
+      "type": "article",
+      "title": "Multi-source Variational Mode Transfer Learning for Enhanced PM2.5 Concentration Forecasting at Data-Limited Monitoring Stations",
+      "year": "2024",
+      "has_doi": true,
+      "has_url": false,
+      "missing_fields": [],
+      "reachability": {
+        "url": "https://doi.org/10.1016/j.eswa.2023.121714",
+        "status_code": 200,
+        "ok": true,
+        "final_url": "https://api.crossref.org/works/10.1016/j.eswa.2023.121714",
+        "check_type": "crossref_doi",
+        "confirmed_title": "Multi-source variational mode transfer learning for enhanced PM2.5 concentration forecasting at data-limited monitoring stations",
+        "confirmed_container": "Expert Systems with Applications"
+      }
+    },
+    {
+      "key": "zhou2024mstgan",
+      "type": "article",
+      "title": "Predicting Air Quality Using a Multi-Scale Spatiotemporal Graph Attention Network",
+      "year": "2024",
+      "has_doi": true,
+      "has_url": false,
+      "missing_fields": [],
+      "reachability": {
+        "url": "https://doi.org/10.1016/j.ins.2024.121072",
+        "status_code": 200,
+        "ok": true,
+        "final_url": "https://api.crossref.org/works/10.1016/j.ins.2024.121072",
+        "check_type": "crossref_doi",
+        "confirmed_title": "Predicting air quality using a multi-scale spatiotemporal graph attention network",
+        "confirmed_container": "Information Sciences"
+      }
+    },
+    {
+      "key": "malakouti2025actionable",
+      "type": "article",
+      "title": "From Accurate to Actionable: Interpretable PM2.5 Forecasting with Feature Engineering and SHAP for the Liverpool-Wirral Region",
+      "year": "2025",
+      "has_doi": true,
+      "has_url": false,
+      "missing_fields": [],
+      "reachability": {
+        "url": "https://doi.org/10.1016/j.envc.2025.101290",
+        "status_code": 200,
+        "ok": true,
+        "final_url": "https://api.crossref.org/works/10.1016/j.envc.2025.101290",
+        "check_type": "crossref_doi",
+        "confirmed_title": "From accurate to actionable: Interpretable PM2.5 forecasting with feature engineering and SHAP for the Liverpool\u2013Wirral region",
+        "confirmed_container": "Environmental Challenges"
+      }
+    },
+    {
+      "key": "lei2018distributionfree",
+      "type": "article",
+      "title": "Distribution-Free Predictive Inference for Regression",
+      "year": "2018",
+      "has_doi": true,
+      "has_url": false,
+      "missing_fields": [],
+      "reachability": {
+        "url": "https://doi.org/10.1080/01621459.2017.1307116",
+        "status_code": 200,
+        "ok": true,
+        "final_url": "https://api.crossref.org/works/10.1080/01621459.2017.1307116",
+        "check_type": "crossref_doi",
+        "confirmed_title": "Distribution-Free Predictive Inference for Regression",
+        "confirmed_container": "Journal of the American Statistical Association"
+      }
+    },
+    {
+      "key": "gibbs2021adaptive",
+      "type": "inproceedings",
+      "title": "Adaptive Conformal Inference Under Distribution Shift",
+      "year": "2021",
+      "has_doi": true,
+      "has_url": true,
+      "missing_fields": [],
+      "reachability": {
+        "url": "https://doi.org/10.48550/arXiv.2106.00170",
+        "status_code": 200,
+        "ok": true,
+        "final_url": "https://arxiv.org/abs/2106.00170",
+        "check_type": "doi"
+      }
+    },
+    {
+      "key": "zhou2024pm25review",
+      "type": "article",
+      "title": "Deep-Learning Architecture for PM2.5 Concentration Prediction: A Review",
+      "year": "2024",
+      "has_doi": true,
+      "has_url": false,
+      "missing_fields": [],
+      "reachability": {
+        "url": "https://doi.org/10.1016/j.ese.2024.100400",
+        "status_code": 200,
+        "ok": true,
+        "final_url": "https://api.crossref.org/works/10.1016/j.ese.2024.100400",
+        "check_type": "crossref_doi",
+        "confirmed_title": "Deep-learning architecture for PM2.5 concentration prediction: A review",
+        "confirmed_container": "Environmental Science and Ecotechnology"
+      }
+    },
+    {
+      "key": "karimian2019mlpm25",
+      "type": "article",
+      "title": "Evaluation of Different Machine Learning Approaches to Forecasting PM2.5 Mass Concentrations",
+      "year": "2019",
+      "has_doi": true,
+      "has_url": false,
+      "missing_fields": [],
+      "reachability": {
+        "url": "https://doi.org/10.4209/aaqr.2018.12.0450",
+        "status_code": 200,
+        "ok": true,
+        "final_url": "https://api.crossref.org/works/10.4209/aaqr.2018.12.0450",
+        "check_type": "crossref_doi",
+        "confirmed_title": "Evaluation of Different Machine Learning Approaches to Forecasting PM2.5 Mass Concentrations",
+        "confirmed_container": "Aerosol and Air Quality Research"
+      }
+    },
+    {
+      "key": "di2019ensemblepm25",
+      "type": "article",
+      "title": "An Ensemble-Based Model of PM2.5 Concentration Across the Contiguous United States with High Spatiotemporal Resolution",
+      "year": "2019",
+      "has_doi": true,
+      "has_url": false,
+      "missing_fields": [],
+      "reachability": {
+        "url": "https://doi.org/10.1016/j.envint.2019.104909",
+        "status_code": 200,
+        "ok": true,
+        "final_url": "https://api.crossref.org/works/10.1016/j.envint.2019.104909",
+        "check_type": "crossref_doi",
+        "confirmed_title": "An ensemble-based model of PM2.5 concentration across the contiguous United States with high spatiotemporal resolution",
+        "confirmed_container": "Environment International"
+      }
+    },
+    {
+      "key": "wang2019spatialbpnn",
+      "type": "article",
+      "title": "Estimation of PM2.5 Concentrations in China Using a Spatial Back Propagation Neural Network",
+      "year": "2019",
+      "has_doi": true,
+      "has_url": false,
+      "missing_fields": [],
+      "reachability": {
+        "url": "https://doi.org/10.1038/s41598-019-50177-1",
+        "status_code": 200,
+        "ok": true,
+        "final_url": "https://api.crossref.org/works/10.1038/s41598-019-50177-1",
+        "check_type": "crossref_doi",
+        "confirmed_title": "Estimation of PM2.5 Concentrations in China Using a Spatial Back Propagation Neural Network",
+        "confirmed_container": "Scientific Reports"
+      }
+    },
+    {
+      "key": "qi2019gclstm",
+      "type": "article",
+      "title": "A Hybrid Model for Spatiotemporal Forecasting of PM2.5 Based on Graph Convolutional Neural Network and Long Short-Term Memory",
+      "year": "2019",
+      "has_doi": true,
+      "has_url": false,
+      "missing_fields": [],
+      "reachability": {
+        "url": "https://doi.org/10.1016/j.scitotenv.2019.01.333",
+        "status_code": 200,
+        "ok": true,
+        "final_url": "https://api.crossref.org/works/10.1016/j.scitotenv.2019.01.333",
+        "check_type": "crossref_doi",
+        "confirmed_title": "A hybrid model for spatiotemporal forecasting of PM2.5 based on graph convolutional neural network and long short-term memory",
+        "confirmed_container": "Science of The Total Environment"
+      }
+    },
+    {
+      "key": "kim2023midlongstgnn",
+      "type": "article",
+      "title": "Spatiotemporal Graph Neural Networks for Predicting Mid-to-Long-Term PM2.5 Concentrations",
+      "year": "2023",
+      "has_doi": true,
+      "has_url": false,
+      "missing_fields": [],
+      "reachability": {
+        "url": "https://doi.org/10.1016/j.jclepro.2023.138880",
+        "status_code": 200,
+        "ok": true,
+        "final_url": "https://api.crossref.org/works/10.1016/j.jclepro.2023.138880",
+        "check_type": "crossref_doi",
+        "confirmed_title": "Spatiotemporal graph neural networks for predicting mid-to-long-term PM2.5 concentrations",
+        "confirmed_container": "Journal of Cleaner Production"
+      }
+    },
+    {
+      "key": "teng2023gnnlstm",
+      "type": "article",
+      "title": "72-Hour Real-Time Forecasting of Ambient PM2.5 by Hybrid Graph Deep Neural Network with Aggregated Neighborhood Spatiotemporal Information",
+      "year": "2023",
+      "has_doi": true,
+      "has_url": false,
+      "missing_fields": [],
+      "reachability": {
+        "url": "https://doi.org/10.1016/j.envint.2023.107971",
+        "status_code": 200,
+        "ok": true,
+        "final_url": "https://api.crossref.org/works/10.1016/j.envint.2023.107971",
+        "check_type": "crossref_doi",
+        "confirmed_title": "72-hour real-time forecasting of ambient PM2.5 by hybrid graph deep neural network with aggregated neighborhood spatiotemporal information",
+        "confirmed_container": "Environment International"
+      }
+    },
+    {
+      "key": "zhao2025dggnn",
+      "type": "article",
+      "title": "Spatiotemporal PM2.5 Forecasting via Dynamic Geographical Graph Neural Network",
+      "year": "2025",
+      "has_doi": true,
+      "has_url": false,
+      "missing_fields": [],
+      "reachability": {
+        "url": "https://doi.org/10.1016/j.envsoft.2025.106351",
+        "status_code": 200,
+        "ok": true,
+        "final_url": "https://api.crossref.org/works/10.1016/j.envsoft.2025.106351",
+        "check_type": "crossref_doi",
+        "confirmed_title": "Spatiotemporal PM2.5 forecasting via dynamic geographical Graph Neural Network",
+        "confirmed_container": "Environmental Modelling &amp; Software"
+      }
+    },
+    {
+      "key": "stankeviciute2021conformalts",
+      "type": "inproceedings",
+      "title": "Conformal Time-Series Forecasting",
+      "year": "2021",
+      "has_doi": false,
+      "has_url": true,
+      "missing_fields": [],
+      "reachability": {
+        "url": "https://proceedings.neurips.cc/paper/2021/hash/312f1ba2a72318edaaa995a67835fad5-Abstract.html",
+        "status_code": 200,
+        "ok": true,
+        "final_url": "https://proceedings.neurips.cc/paper/2021/hash/312f1ba2a72318edaaa995a67835fad5-Abstract.html",
+        "check_type": "url"
+      }
+    }
+  ],
+  "numeric_claim_checks": [
+    {
+      "claim": "dataset_2024_rows",
+      "expected_text": "255,866",
+      "source_table": "table_01_dataset_summary.csv",
+      "present_in_manuscript": true,
+      "present_in_source_table": true,
+      "pass": true
+    },
+    {
+      "claim": "dataset_2025_rows",
+      "expected_text": "255,826",
+      "source_table": "table_01_dataset_summary.csv",
+      "present_in_manuscript": true,
+      "present_in_source_table": true,
+      "pass": true
+    },
+    {
+      "claim": "location_count",
+      "expected_text": "30",
+      "source_table": "table_01_dataset_summary.csv",
+      "present_in_manuscript": true,
+      "present_in_source_table": true,
+      "pass": true
+    },
+    {
+      "claim": "baseline_1h_mae",
+      "expected_text": "1.121",
+      "source_table": "table_02_chronological_baselines.csv",
+      "present_in_manuscript": true,
+      "present_in_source_table": true,
+      "pass": true
+    },
+    {
+      "claim": "baseline_6h_mae",
+      "expected_text": "2.577",
+      "source_table": "table_02_chronological_baselines.csv",
+      "present_in_manuscript": true,
+      "present_in_source_table": true,
+      "pass": true
+    },
+    {
+      "claim": "baseline_24h_mae",
+      "expected_text": "3.392",
+      "source_table": "table_02_chronological_baselines.csv",
+      "present_in_manuscript": true,
+      "present_in_source_table": true,
+      "pass": true
+    },
+    {
+      "claim": "baseline_48h_mae",
+      "expected_text": "3.795",
+      "source_table": "table_02_chronological_baselines.csv",
+      "present_in_manuscript": true,
+      "present_in_source_table": true,
+      "pass": true
+    },
+    {
+      "claim": "fewshot_6h_skill",
+      "expected_text": "0.110",
+      "source_table": "table_03_transfer_fewshot_summary.csv",
+      "present_in_manuscript": true,
+      "present_in_source_table": true,
+      "pass": true
+    },
+    {
+      "claim": "fewshot_24h_skill",
+      "expected_text": "0.107",
+      "source_table": "table_03_transfer_fewshot_summary.csv",
+      "present_in_manuscript": true,
+      "present_in_source_table": true,
+      "pass": true
+    },
+    {
+      "claim": "fewshot_48h_skill",
+      "expected_text": "0.160",
+      "source_table": "table_03_transfer_fewshot_summary.csv",
+      "present_in_manuscript": true,
+      "present_in_source_table": true,
+      "pass": true
+    },
+    {
+      "claim": "event_1h_12_auprc",
+      "expected_text": "0.888",
+      "source_table": "table_04_event_screening.csv",
+      "present_in_manuscript": true,
+      "present_in_source_table": true,
+      "pass": true
+    },
+    {
+      "claim": "event_6h_12_auprc",
+      "expected_text": "0.646",
+      "source_table": "table_04_event_screening.csv",
+      "present_in_manuscript": true,
+      "present_in_source_table": true,
+      "pass": true
+    },
+    {
+      "claim": "event_24h_35_auprc",
+      "expected_text": "0.159",
+      "source_table": "table_04_event_screening.csv",
+      "present_in_manuscript": true,
+      "present_in_source_table": true,
+      "pass": true
+    },
+    {
+      "claim": "event_48h_35_auprc",
+      "expected_text": "0.075",
+      "source_table": "table_04_event_screening.csv",
+      "present_in_manuscript": true,
+      "present_in_source_table": true,
+      "pass": true
+    },
+    {
+      "claim": "interval_1h_coverage",
+      "expected_text": "0.893",
+      "source_table": "table_05_conformal_intervals.csv",
+      "present_in_manuscript": true,
+      "present_in_source_table": true,
+      "pass": true
+    },
+    {
+      "claim": "interval_48h_width",
+      "expected_text": "14.643",
+      "source_table": "table_05_conformal_intervals.csv",
+      "present_in_manuscript": true,
+      "present_in_source_table": true,
+      "pass": true
+    },
+    {
+      "claim": "feature_1h_pm25_history",
+      "expected_text": "0.966",
+      "source_table": "table_06_feature_group_importance.csv",
+      "present_in_manuscript": true,
+      "present_in_source_table": true,
+      "pass": true
+    },
+    {
+      "claim": "feature_48h_pm25_history",
+      "expected_text": "0.447",
+      "source_table": "table_06_feature_group_importance.csv",
+      "present_in_manuscript": true,
+      "present_in_source_table": true,
+      "pass": true
+    },
+    {
+      "claim": "transfer_6h_improved_metros",
+      "expected_text": "30",
+      "source_table": "table_07_transfer_success_summary.csv",
+      "present_in_manuscript": true,
+      "present_in_source_table": true,
+      "pass": true
+    },
+    {
+      "claim": "transfer_24h_improved_metros",
+      "expected_text": "27",
+      "source_table": "table_07_transfer_success_summary.csv",
+      "present_in_manuscript": true,
+      "present_in_source_table": true,
+      "pass": true
+    },
+    {
+      "claim": "transfer_48h_improved_metros",
+      "expected_text": "26",
+      "source_table": "table_07_transfer_success_summary.csv",
+      "present_in_manuscript": true,
+      "present_in_source_table": true,
+      "pass": true
+    }
+  ],
+  "table_checks": [
+    {
+      "path": "reports\\tables\\table_01_dataset_summary.csv",
+      "exists": true,
+      "bytes": 514
+    },
+    {
+      "path": "reports\\tables\\table_02_chronological_baselines.csv",
+      "exists": true,
+      "bytes": 354
+    },
+    {
+      "path": "reports\\tables\\table_03_transfer_fewshot_summary.csv",
+      "exists": true,
+      "bytes": 551
+    },
+    {
+      "path": "reports\\tables\\table_04_event_screening.csv",
+      "exists": true,
+      "bytes": 855
+    },
+    {
+      "path": "reports\\tables\\table_05_conformal_intervals.csv",
+      "exists": true,
+      "bytes": 600
+    },
+    {
+      "path": "reports\\tables\\table_06_feature_group_importance.csv",
+      "exists": true,
+      "bytes": 170
+    },
+    {
+      "path": "reports\\tables\\table_07_transfer_success_summary.csv",
+      "exists": true,
+      "bytes": 479
+    }
+  ],
+  "figure_checks": [
+    {
+      "path": "reports\\manuscript_figures\\figure_01_chronological_baseline_mae.png",
+      "exists": true,
+      "bytes": 64728
+    },
+    {
+      "path": "reports\\manuscript_figures\\figure_02_transfer_fewshot_performance.png",
+      "exists": true,
+      "bytes": 130782
+    },
+    {
+      "path": "reports\\manuscript_figures\\figure_03_event_screening_auprc.png",
+      "exists": true,
+      "bytes": 65726
+    },
+    {
+      "path": "reports\\manuscript_figures\\figure_04_conformal_intervals.png",
+      "exists": true,
+      "bytes": 107064
+    },
+    {
+      "path": "reports\\manuscript_figures\\figure_05_feature_group_importance.png",
+      "exists": true,
+      "bytes": 80127
+    }
+  ]
+}

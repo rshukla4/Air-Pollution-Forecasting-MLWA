@@ -1,0 +1,3 @@
+year,locations,metro_count,rows,coverage_min_pct,coverage_median_pct,coverage_max_pct,missing_weather_rows,first_datetime_utc,last_datetime_utc,selection_rule
+2024,30,30,255866,88.045,97.468,98.944,0,2024-01-01T06:00:00+00:00,2025-01-01T08:00:00+00:00,30 US PM2.5 monitors with 2024 and 2025 coverage after metadata and archive checks
+2025,30,30,255826,94.194,97.347,99.044,0,2025-01-01T06:00:00+00:00,2026-01-01T08:00:00+00:00,30 US PM2.5 monitors with 2024 and 2025 coverage after metadata and archive checks

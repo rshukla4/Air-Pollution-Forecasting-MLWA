@@ -1,0 +1,9 @@
+horizon_hours,comparison,selected_fewshot_model,metros,positive_delta_metros,negative_delta_metros,tie_metros,mean_delta_mae,median_delta_mae,bootstrap_mean_delta_mae_ci_low,bootstrap_mean_delta_mae_ci_high,one_sided_sign_test_p
+1,selected_fewshot_vs_persistence,source_plus_target_2025_6m_hist_gradient_boosting,30,14,16,0,-0.0244,-0.0194,-0.0936,0.0257,0.7077
+1,selected_fewshot_vs_source_only,source_plus_target_2025_6m_hist_gradient_boosting,30,21,9,0,0.0117,0.0076,0.0052,0.0189,0.0214
+6,selected_fewshot_vs_persistence,source_plus_target_2025_6m_hist_gradient_boosting,30,24,6,0,0.3322,0.2452,0.149,0.5271,0.0007
+6,selected_fewshot_vs_source_only,source_plus_target_2025_6m_hist_gradient_boosting,30,24,6,0,0.1073,0.048,0.0577,0.1649,0.0007
+24,selected_fewshot_vs_persistence,source_plus_target_2025_3m_hist_gradient_boosting,30,26,4,0,0.4242,0.4556,0.2889,0.5551,<0.0001
+24,selected_fewshot_vs_source_only,source_plus_target_2025_3m_hist_gradient_boosting,30,19,11,0,0.0487,0.0226,0.0005,0.1014,0.1002
+48,selected_fewshot_vs_persistence,source_plus_target_2025_6m_hist_gradient_boosting,30,28,2,0,0.7413,0.751,0.4994,0.9568,<0.0001
+48,selected_fewshot_vs_source_only,source_plus_target_2025_6m_hist_gradient_boosting,30,18,12,0,0.1345,0.0542,0.0174,0.2909,0.1808

@@ -1,0 +1,27 @@
+{
+  "input_windows": 2,
+  "combined_rows": 50,
+  "screen_status_counts": {
+    "exclude_or_review_low_cost": 41,
+    "priority_metadata_review": 4,
+    "secondary_metadata_review": 3,
+    "insufficient_sampled_coverage": 2
+  },
+  "coarse_region_counts": {
+    "N_W": 46,
+    "S_E": 2,
+    "N_E": 1,
+    "S_W": 1
+  },
+  "priority_location_ids": [
+    1000,
+    1003,
+    1004,
+    1006
+  ],
+  "secondary_location_ids": [
+    1008419,
+    1008670,
+    1037394
+  ]
+}

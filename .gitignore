@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Local credentials and environment
+.env
+*.env
+secrets/
+*.pem
+*.key
+
+# Raw downloads and local API/cache artifacts
+data/raw/
+data/cache/
+
+# Temporary package staging and local archives
+reports/package_staging/
+*.zip
+
+# Operational duplicate submission folder.
+# The clean handoff package is kept in FINAL_SUBMISSION_MLWA/.
+submission/
+
+# Office lock files
+~$*.docx
+~$*.xlsx
+

@@ -1,0 +1,5 @@
+location_id,location,location_names,source_year,expected_hours,observed_pm25_hours,missing_pm25_hours,pm25_coverage_pct,weather_missing_values,pm25_mean,pm25_median,pm25_p95,pm25_max
+1000,Presque Isle Riversi-1000,Presque Isle Riversi-1000,2024,8784,8431,353,95.98,0,5.364,3.9,14.7,47.3
+8118,New Delhi-8118,New Delhi-8118;US Diplomatic Post: New Delhi-8118,2024,8784,7366,1418,83.86,0,107.171,69.0,298.75,1000.0
+1000,Presque Isle Riversi-1000,Presque Isle Riversi-1000,2025,8760,8652,108,98.77,0,5.503,3.7,16.3,68.7
+8118,New Delhi-8118,New Delhi-8118;US Diplomatic Post: New Delhi-8118,2025,8760,8451,309,96.47,0,89.316,58.0,268.0,539.0

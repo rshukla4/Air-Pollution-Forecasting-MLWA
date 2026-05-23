@@ -1,0 +1,19 @@
+{
+  "inputs": [
+    "data/processed/us_metro_fewshot_fold_metrics.csv",
+    "data/processed/us_metro_fewshot_aggregate_metrics.csv"
+  ],
+  "selected_fewshot_models": {
+    "1": "source_plus_target_2025_6m_hist_gradient_boosting",
+    "6": "source_plus_target_2025_6m_hist_gradient_boosting",
+    "24": "source_plus_target_2025_3m_hist_gradient_boosting",
+    "48": "source_plus_target_2025_6m_hist_gradient_boosting"
+  },
+  "n_bootstrap": 10000,
+  "seed": 42,
+  "outputs": {
+    "summary": "data/processed/us_metro_transfer_statistical_support.csv",
+    "pairs": "data/processed/us_metro_transfer_statistical_pairs.csv",
+    "table": "reports/tables/table_08_transfer_statistical_support.csv"
+  }
+}

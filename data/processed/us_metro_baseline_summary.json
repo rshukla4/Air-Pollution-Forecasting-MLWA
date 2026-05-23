@@ -1,0 +1,77 @@
+{
+  "inputs": [
+    "data/processed/us_metro_pm25_weather_2024.csv",
+    "data/processed/us_metro_pm25_weather_2025.csv"
+  ],
+  "horizons": [
+    1,
+    6,
+    24,
+    48
+  ],
+  "models": [
+    "climatology",
+    "hist_gradient_boosting",
+    "persistence",
+    "random_forest"
+  ],
+  "train_end": "2025-01-01T00:00:00Z",
+  "validation_end": "2025-07-01T00:00:00Z",
+  "feature_columns": [
+    "location_id",
+    "lat",
+    "lon",
+    "hour_sin",
+    "hour_cos",
+    "dow_sin",
+    "dow_cos",
+    "month_sin",
+    "month_cos",
+    "is_weekend",
+    "dayofyear",
+    "T2M",
+    "RH2M",
+    "WS2M",
+    "WD2M",
+    "PRECTOTCORR",
+    "PS",
+    "pm25_lag_0h",
+    "pm25_lag_1h",
+    "pm25_lag_2h",
+    "pm25_lag_3h",
+    "pm25_lag_6h",
+    "pm25_lag_12h",
+    "pm25_lag_24h",
+    "pm25_lag_48h",
+    "pm25_roll_mean_3h",
+    "pm25_roll_std_3h",
+    "pm25_roll_mean_6h",
+    "pm25_roll_std_6h",
+    "pm25_roll_mean_24h",
+    "pm25_roll_std_24h"
+  ],
+  "horizon_1h": {
+    "train_rows": 209205,
+    "validation_rows": 117865,
+    "test_rows": 114036,
+    "locations_train": 30
+  },
+  "horizon_6h": {
+    "train_rows": 208502,
+    "validation_rows": 117541,
+    "test_rows": 113541,
+    "locations_train": 30
+  },
+  "horizon_24h": {
+    "train_rows": 207540,
+    "validation_rows": 117061,
+    "test_rows": 112486,
+    "locations_train": 30
+  },
+  "horizon_48h": {
+    "train_rows": 207004,
+    "validation_rows": 116748,
+    "test_rows": 111177,
+    "locations_train": 30
+  }
+}

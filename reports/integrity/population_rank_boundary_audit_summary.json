@@ -1,0 +1,12 @@
+{
+  "top_30_urban_areas": 30,
+  "top_30_with_selected_roster_monitor": 4,
+  "top_30_with_eligible_candidate_monitor": 6,
+  "selected_roster_monitors_in_top_30_urban_areas": 4,
+  "selected_roster_count": 30,
+  "eligible_candidate_count": 59,
+  "outputs": [
+    "reports\\tables\\table_s01_population_rank_boundary_audit.csv",
+    "reports\\tables\\table_s02_selected_roster_population_rank_context.csv"
+  ]
+}

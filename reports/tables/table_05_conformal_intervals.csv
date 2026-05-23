@@ -1,0 +1,5 @@
+horizon_hours,selected_model,n,folds,alpha,coverage,mean_interval_width,median_qhat,selection_rule,coverage_std,coverage_min,coverage_max
+1,source_only_hist_gradient_boosting,114036,30,0.1,0.893,5.187,2.607,narrowest_width_with_coverage_at_least_0.89,0.102,0.584,0.972
+6,source_plus_best_fewshot_hist_gradient_boosting,113541,30,0.1,0.899,10.899,5.452,narrowest_width_with_coverage_at_least_0.89,0.052,0.792,0.968
+24,source_plus_best_fewshot_hist_gradient_boosting,112486,30,0.1,0.903,13.609,6.804,narrowest_width_with_coverage_at_least_0.89,0.043,0.827,0.979
+48,source_plus_best_fewshot_hist_gradient_boosting,111177,30,0.1,0.903,14.643,7.315,narrowest_width_with_coverage_at_least_0.89,0.043,0.832,0.968

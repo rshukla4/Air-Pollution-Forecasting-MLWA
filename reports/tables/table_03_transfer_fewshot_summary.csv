@@ -1,0 +1,5 @@
+horizon_hours,folds,test_rows,persistence_mae,source_only_mae,best_model,best_mae,best_mae_skill_vs_persistence,median_best_skill_vs_persistence,adaptation_improved_source_metros,negative_skill_metros
+1,30,114036,1.152,1.192,persistence,1.152,0.0,0.0,26,0
+6,30,113541,2.959,2.741,source_plus_target_2025_6m_hist_gradient_boosting,2.633,0.11,0.11,30,0
+24,30,112486,3.887,3.519,source_plus_target_2025_3m_hist_gradient_boosting,3.471,0.107,0.137,27,0
+48,30,111177,4.615,4.016,source_plus_target_2025_6m_hist_gradient_boosting,3.877,0.16,0.188,26,0

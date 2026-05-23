@@ -1,0 +1,25 @@
+location_id,location,location_names,source_year,feature,pearson_r
+1000,Presque Isle Riversi-1000,Presque Isle Riversi-1000,2024,PRECTOTCORR,-0.1234
+1000,Presque Isle Riversi-1000,Presque Isle Riversi-1000,2024,PS,0.2124
+1000,Presque Isle Riversi-1000,Presque Isle Riversi-1000,2024,RH2M,0.0352
+1000,Presque Isle Riversi-1000,Presque Isle Riversi-1000,2024,T2M,0.2015
+1000,Presque Isle Riversi-1000,Presque Isle Riversi-1000,2024,WD2M,-0.0814
+1000,Presque Isle Riversi-1000,Presque Isle Riversi-1000,2024,WS2M,-0.2817
+8118,New Delhi-8118,New Delhi-8118;US Diplomatic Post: New Delhi-8118,2024,PRECTOTCORR,-0.1751
+8118,New Delhi-8118,New Delhi-8118;US Diplomatic Post: New Delhi-8118,2024,PS,0.5807
+8118,New Delhi-8118,New Delhi-8118;US Diplomatic Post: New Delhi-8118,2024,RH2M,-0.1757
+8118,New Delhi-8118,New Delhi-8118;US Diplomatic Post: New Delhi-8118,2024,T2M,-0.5222
+8118,New Delhi-8118,New Delhi-8118;US Diplomatic Post: New Delhi-8118,2024,WD2M,0.1608
+8118,New Delhi-8118,New Delhi-8118;US Diplomatic Post: New Delhi-8118,2024,WS2M,-0.2658
+1000,Presque Isle Riversi-1000,Presque Isle Riversi-1000,2025,PRECTOTCORR,-0.0603
+1000,Presque Isle Riversi-1000,Presque Isle Riversi-1000,2025,PS,0.1295
+1000,Presque Isle Riversi-1000,Presque Isle Riversi-1000,2025,RH2M,-0.001
+1000,Presque Isle Riversi-1000,Presque Isle Riversi-1000,2025,T2M,0.2542
+1000,Presque Isle Riversi-1000,Presque Isle Riversi-1000,2025,WD2M,-0.081
+1000,Presque Isle Riversi-1000,Presque Isle Riversi-1000,2025,WS2M,-0.2277
+8118,New Delhi-8118,New Delhi-8118;US Diplomatic Post: New Delhi-8118,2025,PRECTOTCORR,-0.1386
+8118,New Delhi-8118,New Delhi-8118;US Diplomatic Post: New Delhi-8118,2025,PS,0.6413
+8118,New Delhi-8118,New Delhi-8118;US Diplomatic Post: New Delhi-8118,2025,RH2M,-0.1456
+8118,New Delhi-8118,New Delhi-8118;US Diplomatic Post: New Delhi-8118,2025,T2M,-0.5905
+8118,New Delhi-8118,New Delhi-8118;US Diplomatic Post: New Delhi-8118,2025,WD2M,0.1824
+8118,New Delhi-8118,New Delhi-8118;US Diplomatic Post: New Delhi-8118,2025,WS2M,-0.2189

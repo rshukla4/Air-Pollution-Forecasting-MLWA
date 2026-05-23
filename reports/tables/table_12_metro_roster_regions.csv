@@ -1,0 +1,31 @@
+location_id,study_metro_key,monitor_name,state,census_region,population_basis,population_geography,population_context_count
+221,Indianapolis,Indpls-Washington Pa,IN,Midwest,"Indianapolis, IN Urban Area",2020 Census urban area,1699881
+216,South Bend-Mishawaka,South Bend-Shields D,IN,Midwest,"South Bend, IN--MI Urban Area",2020 Census urban area,278921
+220,WHITLEY,Larwill,IN,Midwest,"Fort Wayne-Huntington-Auburn, IN CSA",2020 Census combined statistical area,645409
+259,Kansas City,Troost,MO,Midwest,"Kansas City, MO--KS Urban Area",2020 Census urban area,1674218
+260,St. Joseph,St. Joseph,MO,Midwest,"St. Joseph, MO--KS Urban Area",2020 Census urban area,77187
+242,FOREST,Potawatomi,WI,Midwest,"Forest County, WI",2024 Census county estimate,9506
+240,New Haven-Milford,Waterbury,CT,Northeast,"Waterbury, CT Urban Area",2020 Census urban area,199317
+559,Providence-New Bedford-Fall River,Fall River,MA,Northeast,"Providence, RI--MA Urban Area",2020 Census urban area,1285806
+530,Springfield,Ware,MA,Northeast,"Hampshire County, MA",2024 Census county estimate,165399
+507,Worcester,Worcester - Summer S,MA,Northeast,"Worcester, MA--CT Urban Area",2020 Census urban area,482085
+472,Boston-Cambridge-Quincy,Portsmouth,NH,Northeast,"Portsmouth, NH--ME Urban Area",2020 Census urban area,95090
+384,New York-Northern New Jersey-Long Island,CCNY,NY,Northeast,"New York--Jersey City--Newark, NY--NJ Urban Area",2020 Census urban area,19426449
+342,Lancaster,Lancaster,PA,Northeast,"Lancaster--Manheim, PA Urban Area",2020 Census urban area,394530
+274,Reading,Reading Airport,PA,Northeast,"Reading, PA Urban Area",2020 Census urban area,276278
+334,Miami-Fort Lauderdale-Miami Beach,Miami Fire Station #,FL,South,"Miami--Fort Lauderdale, FL Urban Area",2020 Census urban area,6077522
+326,Jackson,Jackson NCORE,MS,South,"Jackson, MS Urban Area",2020 Census urban area,347693
+426,Durham,Burdens Creek,NC,South,"Durham, NC Urban Area",2020 Census urban area,396118
+289,Nashville-Davidson--Murfreesboro,LOCKELAND,TN,South,"Nashville-Davidson, TN Urban Area",2020 Census urban area,1158642
+577,Corpus Christi,Corpus Christi Dona,TX,South,"Corpus Christi, TX Urban Area",2020 Census urban area,339066
+339,Waco,Waco C1037,TX,South,"Waco, TX Urban Area",2020 Census urban area,192844
+358,Charlottesville,Albemarle HS,VA,South,"Albemarle County, VA",2024 Census county estimate,117313
+239,LA PAZ,Alamo Lake,AZ,West,"La Paz County, AZ",2024 Census county estimate,16992
+605,Phoenix-Mesa-Scottsdale,Phoenix JLG Supersit,AZ,West,"Phoenix--Mesa--Scottsdale, AZ Urban Area",2020 Census urban area,3976313
+603,Yuma,Yuma Supersite,AZ,West,"Yuma, AZ--CA Urban Area",2020 Census urban area,135717
+535,CASCADE,Great Falls,MT,West,"Great Falls, MT Urban Area",2020 Census urban area,67097
+344,Las Vegas-Paradise,Sunrise Acres,NV,West,"Las Vegas--Henderson--Paradise, NV Urban Area",2020 Census urban area,2196623
+234,WALLOWA,Enterprise - US Fore,OR,West,"Wallowa County, OR",2024 Census county estimate,7522
+305,CACHE,Smithfield,UT,West,"Logan, UT Urban Area",2020 Census urban area,113927
+331,Provo-Orem,Lindon,UT,West,"Provo--Orem, UT Urban Area",2020 Census urban area,588609
+288,Salt Lake City,Hawthorne,UT,West,"Salt Lake City, UT Urban Area",2020 Census urban area,1178533

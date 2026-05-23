@@ -1,0 +1,24 @@
+[
+  {
+    "location_id": 8118,
+    "location": "New Delhi-8118",
+    "year": 2025,
+    "pm25_utc_hours": 8451,
+    "merged_rows": 8451,
+    "weather_rows": 8784,
+    "missing_weather_rows": 0,
+    "first_datetime_utc": "2024-12-31T19:00:00+00:00",
+    "last_datetime_utc": "2025-12-31T18:00:00+00:00"
+  },
+  {
+    "location_id": 1000,
+    "location": "Presque Isle Riversi-1000",
+    "year": 2025,
+    "pm25_utc_hours": 8652,
+    "merged_rows": 8652,
+    "weather_rows": 8784,
+    "missing_weather_rows": 0,
+    "first_datetime_utc": "2025-01-01T06:00:00+00:00",
+    "last_datetime_utc": "2026-01-01T05:00:00+00:00"
+  }
+]

@@ -1,0 +1,84 @@
+{
+  "input_rows": 32900,
+  "location_ids": [
+    1000,
+    8118
+  ],
+  "locations": [
+    "New Delhi-8118",
+    "Presque Isle Riversi-1000",
+    "US Diplomatic Post: New Delhi-8118"
+  ],
+  "source_years": [
+    2024,
+    2025
+  ],
+  "coverage_summary": [
+    {
+      "location_id": 1000,
+      "location": "Presque Isle Riversi-1000",
+      "location_names": "Presque Isle Riversi-1000",
+      "source_year": 2024,
+      "expected_hours": 8784,
+      "observed_pm25_hours": 8431,
+      "missing_pm25_hours": 353,
+      "pm25_coverage_pct": 95.98,
+      "weather_missing_values": 0,
+      "pm25_mean": 5.364,
+      "pm25_median": 3.9,
+      "pm25_p95": 14.7,
+      "pm25_max": 47.3
+    },
+    {
+      "location_id": 8118,
+      "location": "New Delhi-8118",
+      "location_names": "New Delhi-8118;US Diplomatic Post: New Delhi-8118",
+      "source_year": 2024,
+      "expected_hours": 8784,
+      "observed_pm25_hours": 7366,
+      "missing_pm25_hours": 1418,
+      "pm25_coverage_pct": 83.86,
+      "weather_missing_values": 0,
+      "pm25_mean": 107.171,
+      "pm25_median": 69.0,
+      "pm25_p95": 298.75,
+      "pm25_max": 1000.0
+    },
+    {
+      "location_id": 1000,
+      "location": "Presque Isle Riversi-1000",
+      "location_names": "Presque Isle Riversi-1000",
+      "source_year": 2025,
+      "expected_hours": 8760,
+      "observed_pm25_hours": 8652,
+      "missing_pm25_hours": 108,
+      "pm25_coverage_pct": 98.77,
+      "weather_missing_values": 0,
+      "pm25_mean": 5.503,
+      "pm25_median": 3.7,
+      "pm25_p95": 16.3,
+      "pm25_max": 68.7
+    },
+    {
+      "location_id": 8118,
+      "location": "New Delhi-8118",
+      "location_names": "New Delhi-8118;US Diplomatic Post: New Delhi-8118",
+      "source_year": 2025,
+      "expected_hours": 8760,
+      "observed_pm25_hours": 8451,
+      "missing_pm25_hours": 309,
+      "pm25_coverage_pct": 96.47,
+      "weather_missing_values": 0,
+      "pm25_mean": 89.316,
+      "pm25_median": 58.0,
+      "pm25_p95": 268.0,
+      "pm25_max": 539.0
+    }
+  ],
+  "figure_outputs": {
+    "daily_timeseries": "reports\\figures\\pm25_daily_timeseries_2024_2025.png",
+    "hourly_profile": "reports\\figures\\pm25_hourly_profile_2024_2025.png",
+    "monthly_coverage": "reports\\figures\\pm25_monthly_coverage_2024_2025.png",
+    "weather_correlations": "reports\\figures\\pm25_weather_correlations_2024_2025.png"
+  }
+}

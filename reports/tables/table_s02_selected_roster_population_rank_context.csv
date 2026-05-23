@@ -1,0 +1,31 @@
+location_id,name,metro_key,urban_area_name,urban_area_rank,POP100,coverage_pct_2024_2025,census_region
+472,Portsmouth,Boston-Cambridge-Quincy,"Portsmouth, NH--ME Urban Area",,,98.99,Northeast
+216,South Bend-Shields D,South Bend-Mishawaka,"South Bend, IN--MI Urban Area",,,98.92,Midwest
+220,Larwill,WHITLEY,,,,98.88,Midwest
+342,Lancaster,Lancaster,"Lancaster--Manheim, PA Urban Area",,,98.85,Northeast
+221,Indpls-Washington Pa,Indianapolis,"Indianapolis, IN Urban Area",,,98.83,Midwest
+240,Waterbury,New Haven-Milford,"Waterbury, CT Urban Area",,,98.57,Northeast
+530,Ware,Springfield,,,,98.42,Northeast
+288,Hawthorne,Salt Lake City,"Salt Lake City, UT Urban Area",,,98.4,West
+344,Sunrise Acres,Las Vegas-Paradise,"Las Vegas--Henderson--Paradise, NV Urban Area",21.0,2196623.0,98.38,West
+331,Lindon,Provo-Orem,"Provo--Orem, UT Urban Area",,,97.96,West
+605,Phoenix JLG Supersit,Phoenix-Mesa-Scottsdale,"Phoenix--Mesa--Scottsdale, AZ Urban Area",11.0,3976313.0,97.65,West
+326,Jackson NCORE,Jackson,"Jackson, MS Urban Area",,,97.6,South
+334,Miami Fire Station #,Miami-Fort Lauderdale-Miami Beach,"Miami--Fort Lauderdale, FL Urban Area",4.0,6077522.0,97.45,South
+507,Worcester - Summer S,Worcester,"Worcester, MA--CT Urban Area",,,97.34,Northeast
+305,Smithfield,CACHE,"Logan, UT Urban Area",,,97.3,West
+559,Fall River,Providence-New Bedford-Fall River,"Providence, RI--MA Urban Area",,,97.3,Northeast
+358,Albemarle HS,Charlottesville,,,,97.09,South
+242,Potawatomi,FOREST,,,,96.98,Midwest
+603,Yuma Supersite,Yuma,"Yuma, AZ--CA Urban Area",,,96.84,West
+234,Enterprise - US Fore,WALLOWA,,,,96.61,West
+239,Alamo Lake,LA PAZ,,,,96.47,West
+577,Corpus Christi Dona,Corpus Christi,"Corpus Christi, TX Urban Area",,,96.43,South
+339,Waco C1037,Waco,"Waco, TX Urban Area",,,96.41,South
+260,St. Joseph,St. Joseph,"St. Joseph, MO--KS Urban Area",,,96.32,Midwest
+274,Reading Airport,Reading,"Reading, PA Urban Area",,,96.25,Northeast
+259,Troost,Kansas City,"Kansas City, MO--KS Urban Area",,,95.89,Midwest
+426,Burdens Creek,Durham,"Durham, NC Urban Area",,,95.89,South
+384,CCNY,New York-Northern New Jersey-Long Island,"New York--Jersey City--Newark, NY--NJ Urban Area",1.0,19426449.0,95.67,Northeast
+535,Great Falls,CASCADE,"Great Falls, MT Urban Area",,,95.37,West
+289,LOCKELAND,Nashville-Davidson--Murfreesboro,"Nashville-Davidson, TN Urban Area",,,93.57,South

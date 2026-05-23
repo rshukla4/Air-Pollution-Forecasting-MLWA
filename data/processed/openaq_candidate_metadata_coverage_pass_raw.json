@@ -1,0 +1,476 @@
+{
+  "1000": {
+    "meta": {
+      "name": "openaq-api",
+      "website": "/",
+      "page": 1,
+      "limit": 100,
+      "found": 1
+    },
+    "results": [
+      {
+        "id": 1000,
+        "name": "Presque Isle Riversi",
+        "locality": "AROOSTOOK",
+        "timezone": "America/New_York",
+        "country": {
+          "id": 155,
+          "code": "US",
+          "name": "United States"
+        },
+        "owner": {
+          "id": 4,
+          "name": "Unknown Governmental Organization"
+        },
+        "provider": {
+          "id": 119,
+          "name": "AirNow"
+        },
+        "isMobile": false,
+        "isMonitor": true,
+        "instruments": [
+          {
+            "id": 2,
+            "name": "Government Monitor"
+          }
+        ],
+        "sensors": [
+          {
+            "id": 1803,
+            "name": "pm10 \u00b5g/m\u00b3",
+            "parameter": {
+              "id": 1,
+              "name": "pm10",
+              "units": "\u00b5g/m\u00b3",
+              "displayName": "PM10"
+            }
+          },
+          {
+            "id": 1802,
+            "name": "pm25 \u00b5g/m\u00b3",
+            "parameter": {
+              "id": 2,
+              "name": "pm25",
+              "units": "\u00b5g/m\u00b3",
+              "displayName": "PM2.5"
+            }
+          }
+        ],
+        "coordinates": {
+          "latitude": 46.682299,
+          "longitude": -68.016195
+        },
+        "licenses": [
+          {
+            "id": 33,
+            "name": "US Public Domain",
+            "attribution": {
+              "name": "Unknown Governmental Organization",
+              "url": null
+            },
+            "dateFrom": "2016-01-30",
+            "dateTo": null
+          }
+        ],
+        "bounds": [
+          -68.016195,
+          46.682299,
+          -68.016195,
+          46.682299
+        ],
+        "distance": null,
+        "datetimeFirst": {
+          "utc": "2016-03-06T20:00:00Z",
+          "local": "2016-03-06T15:00:00-05:00"
+        },
+        "datetimeLast": {
+          "utc": "2026-05-19T17:00:00Z",
+          "local": "2026-05-19T13:00:00-04:00"
+        }
+      }
+    ]
+  },
+  "1003": {
+    "meta": {
+      "name": "openaq-api",
+      "website": "/",
+      "page": 1,
+      "limit": 100,
+      "found": 1
+    },
+    "results": [
+      {
+        "id": 1003,
+        "name": "Padonia",
+        "locality": "Baltimore-Towson",
+        "timezone": "America/New_York",
+        "country": {
+          "id": 155,
+          "code": "US",
+          "name": "United States"
+        },
+        "owner": {
+          "id": 4,
+          "name": "Unknown Governmental Organization"
+        },
+        "provider": {
+          "id": 119,
+          "name": "AirNow"
+        },
+        "isMobile": false,
+        "isMonitor": true,
+        "instruments": [
+          {
+            "id": 2,
+            "name": "Government Monitor"
+          }
+        ],
+        "sensors": [
+          {
+            "id": 1806,
+            "name": "o3 ppm",
+            "parameter": {
+              "id": 10,
+              "name": "o3",
+              "units": "ppm",
+              "displayName": "O\u2083"
+            }
+          },
+          {
+            "id": 1807,
+            "name": "pm25 \u00b5g/m\u00b3",
+            "parameter": {
+              "id": 2,
+              "name": "pm25",
+              "units": "\u00b5g/m\u00b3",
+              "displayName": "PM2.5"
+            }
+          }
+        ],
+        "coordinates": {
+          "latitude": 39.462002,
+          "longitude": -76.631599
+        },
+        "licenses": [
+          {
+            "id": 33,
+            "name": "US Public Domain",
+            "attribution": {
+              "name": "Unknown Governmental Organization",
+              "url": null
+            },
+            "dateFrom": "2016-01-30",
+            "dateTo": null
+          }
+        ],
+        "bounds": [
+          -76.631599,
+          39.462002,
+          -76.631599,
+          39.462002
+        ],
+        "distance": null,
+        "datetimeFirst": {
+          "utc": "2016-03-06T20:00:00Z",
+          "local": "2016-03-06T15:00:00-05:00"
+        },
+        "datetimeLast": {
+          "utc": "2026-05-19T17:00:00Z",
+          "local": "2026-05-19T13:00:00-04:00"
+        }
+      }
+    ]
+  },
+  "1004": {
+    "meta": {
+      "name": "openaq-api",
+      "website": "/",
+      "page": 1,
+      "limit": 100,
+      "found": 1
+    },
+    "results": [
+      {
+        "id": 1004,
+        "name": "Padre Las Casas II",
+        "locality": "Padre las Casas",
+        "timezone": "America/Santiago",
+        "country": {
+          "id": 3,
+          "code": "CL",
+          "name": "Chile"
+        },
+        "owner": {
+          "id": 4,
+          "name": "Unknown Governmental Organization"
+        },
+        "provider": {
+          "id": 164,
+          "name": "Chile - SINCA"
+        },
+        "isMobile": false,
+        "isMonitor": true,
+        "instruments": [
+          {
+            "id": 2,
+            "name": "Government Monitor"
+          }
+        ],
+        "sensors": [
+          {
+            "id": 5079239,
+            "name": "pm10 \u00b5g/m\u00b3",
+            "parameter": {
+              "id": 1,
+              "name": "pm10",
+              "units": "\u00b5g/m\u00b3",
+              "displayName": "PM10"
+            }
+          },
+          {
+            "id": 5079240,
+            "name": "pm25 \u00b5g/m\u00b3",
+            "parameter": {
+              "id": 2,
+              "name": "pm25",
+              "units": "\u00b5g/m\u00b3",
+              "displayName": "PM2.5"
+            }
+          }
+        ],
+        "coordinates": {
+          "latitude": -38.764767451719,
+          "longitude": -72.598795682209
+        },
+        "licenses": null,
+        "bounds": [
+          -72.598795682209,
+          -38.764767451719,
+          -72.598795682209,
+          -38.764767451719
+        ],
+        "distance": null,
+        "datetimeFirst": {
+          "utc": "2022-10-03T18:00:00Z",
+          "local": "2022-10-03T15:00:00-03:00"
+        },
+        "datetimeLast": {
+          "utc": "2026-05-19T16:00:00Z",
+          "local": "2026-05-19T12:00:00-04:00"
+        }
+      }
+    ]
+  },
+  "1006": {
+    "meta": {
+      "name": "openaq-api",
+      "website": "/",
+      "page": 1,
+      "limit": 100,
+      "found": 1
+    },
+    "results": [
+      {
+        "id": 1006,
+        "name": "Painesville",
+        "locality": "Cleveland-Elyria-Mentor",
+        "timezone": "America/New_York",
+        "country": {
+          "id": 155,
+          "code": "US",
+          "name": "United States"
+        },
+        "owner": {
+          "id": 4,
+          "name": "Unknown Governmental Organization"
+        },
+        "provider": {
+          "id": 119,
+          "name": "AirNow"
+        },
+        "isMobile": false,
+        "isMonitor": true,
+        "instruments": [
+          {
+            "id": 2,
+            "name": "Government Monitor"
+          }
+        ],
+        "sensors": [
+          {
+            "id": 1811,
+            "name": "o3 ppm",
+            "parameter": {
+              "id": 10,
+              "name": "o3",
+              "units": "ppm",
+              "displayName": "O\u2083"
+            }
+          },
+          {
+            "id": 1813,
+            "name": "pm25 \u00b5g/m\u00b3",
+            "parameter": {
+              "id": 2,
+              "name": "pm25",
+              "units": "\u00b5g/m\u00b3",
+              "displayName": "PM2.5"
+            }
+          },
+          {
+            "id": 1812,
+            "name": "so2 ppm",
+            "parameter": {
+              "id": 9,
+              "name": "so2",
+              "units": "ppm",
+              "displayName": "SO\u2082"
+            }
+          }
+        ],
+        "coordinates": {
+          "latitude": 41.726811,
+          "longitude": -81.242156
+        },
+        "licenses": [
+          {
+            "id": 33,
+            "name": "US Public Domain",
+            "attribution": {
+              "name": "Unknown Governmental Organization",
+              "url": null
+            },
+            "dateFrom": "2016-01-30",
+            "dateTo": null
+          }
+        ],
+        "bounds": [
+          -81.242156,
+          41.726811,
+          -81.242156,
+          41.726811
+        ],
+        "distance": null,
+        "datetimeFirst": {
+          "utc": "2016-03-06T20:00:00Z",
+          "local": "2016-03-06T15:00:00-05:00"
+        },
+        "datetimeLast": {
+          "utc": "2026-05-19T17:00:00Z",
+          "local": "2026-05-19T13:00:00-04:00"
+        }
+      }
+    ]
+  },
+  "1037394": {
+    "meta": {
+      "name": "openaq-api",
+      "website": "/",
+      "page": 1,
+      "limit": 100,
+      "found": 1
+    },
+    "results": [
+      {
+        "id": 1037394,
+        "name": "Imperial Hwy.",
+        "locality": null,
+        "timezone": "America/Los_Angeles",
+        "country": {
+          "id": 155,
+          "code": "US",
+          "name": "United States"
+        },
+        "owner": {
+          "id": 6,
+          "name": "Unknown Community Organization"
+        },
+        "provider": {
+          "id": 166,
+          "name": "Clarity"
+        },
+        "isMobile": false,
+        "isMonitor": false,
+        "instruments": [
+          {
+            "id": 4,
+            "name": "Clarity Sensor"
+          }
+        ],
+        "sensors": [
+          {
+            "id": 2001184,
+            "name": "no2 ppm",
+            "parameter": {
+              "id": 7,
+              "name": "no2",
+              "units": "ppm",
+              "displayName": "NO\u2082"
+            }
+          },
+          {
+            "id": 2001195,
+            "name": "pm1 \u00b5g/m\u00b3",
+            "parameter": {
+              "id": 19,
+              "name": "pm1",
+              "units": "\u00b5g/m\u00b3",
+              "displayName": "PM1"
+            }
+          },
+          {
+            "id": 2001189,
+            "name": "pm10 \u00b5g/m\u00b3",
+            "parameter": {
+              "id": 1,
+              "name": "pm10",
+              "units": "\u00b5g/m\u00b3",
+              "displayName": "PM10"
+            }
+          },
+          {
+            "id": 2001212,
+            "name": "pm25 \u00b5g/m\u00b3",
+            "parameter": {
+              "id": 2,
+              "name": "pm25",
+              "units": "\u00b5g/m\u00b3",
+              "displayName": "PM2.5"
+            }
+          }
+        ],
+        "coordinates": {
+          "latitude": 33.92907,
+          "longitude": -118.2309
+        },
+        "licenses": [
+          {
+            "id": 38,
+            "name": "CC0 1.0",
+            "attribution": {
+              "name": "Unknown Community Organization",
+              "url": null
+            },
+            "dateFrom": "2021-10-20",
+            "dateTo": null
+          }
+        ],
+        "bounds": [
+          -118.2309,
+          33.92907,
+          -118.2309,
+          33.92907
+        ],
+        "distance": null,
+        "datetimeFirst": {
+          "utc": "2022-01-14T07:54:24Z",
+          "local": "2022-01-13T23:54:24-08:00"
+        },
+        "datetimeLast": {
+          "utc": "2026-05-20T12:06:33Z",
+          "local": "2026-05-20T05:06:33-07:00"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "input_rows": 20,
+  "screen_status_counts": {
+    "exclude_or_review_low_cost": 18,
+    "insufficient_sampled_coverage": 1,
+    "secondary_metadata_review": 1
+  },
+  "coarse_region_counts": {
+    "N_W": 18,
+    "S_E": 2
+  },
+  "priority_location_ids": [],
+  "secondary_location_ids": [
+    1037394
+  ]
+}

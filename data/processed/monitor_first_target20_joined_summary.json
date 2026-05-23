@@ -1,0 +1,42 @@
+{
+  "input_rows": 57,
+  "eligibility_counts": {
+    "benchmark_candidate": 32,
+    "metadata_error": 25
+  },
+  "benchmark_candidate_location_ids": [
+    216,
+    157,
+    220,
+    221,
+    73,
+    26,
+    45,
+    54,
+    72,
+    65,
+    25,
+    68,
+    27,
+    155,
+    210,
+    69,
+    218,
+    223,
+    191,
+    213,
+    186,
+    164,
+    226,
+    219,
+    187,
+    173,
+    217,
+    212,
+    222,
+    152,
+    148,
+    135
+  ],
+  "excluded_not_monitor_location_ids": []
+}
